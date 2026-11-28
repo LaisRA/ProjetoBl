@@ -36,6 +36,7 @@ export interface PromptItem {
   categoria: PromptCategoria;
   ferramenta: string;
   corGoogle: GoogleAccent;
+  tags: string[];
   prompt: string;
   /** Opcional: liste apenas os campos entre [COLCHETES] que o usuário deve preencher no modal Personalizar */
   variaveis?: string[];
@@ -58,6 +59,7 @@ export const promptsData: PromptItem[] = [
     categoria: 'Gemini & Produtividade',
     ferramenta: 'Google AI Studio',
     corGoogle: 'blue',
+    tags: ['Dashboard', 'SaaS', 'React', 'Tailwind', 'UX', 'TypeScript'],
     prompt: `papel: >
   Você é um engenheiro front-end sênior especializado em design de dashboards SaaS,
   visualização de dados e arquitetura da informação. Você tem profundo domínio em
@@ -142,6 +144,7 @@ ancoras_conhecimento:
     categoria: 'Gestão Financeira',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['B2B', 'Vendas', 'Pesquisa', 'Mercado', 'Prospecção'],
     variaveis: [
       'NOME DA EMPRESA E URL DO SITE',
       'EX: PREPARAÇÃO PARA REUNIÃO DE VENDAS, AVALIAÇÃO DE PARCERIA, POSICIONAMENTO COMPETITIVO OU EXPANSÃO DE CONTA',
@@ -250,6 +253,7 @@ Entregue apenas o relatório finalizado na estrutura abaixo (entre 900 e 1.300 p
     categoria: 'Gemini & Produtividade',
     ferramenta: 'YouTube + Gemini',
     corGoogle: 'red',
+    tags: ['YouTube', 'Roteiro', 'Retenção', 'Conteúdo', 'CTA'],
     prompt: `Atue como um estrategista de conteúdo para YouTube especializado em retenção e engajamento de audiência.
 
 Sua tarefa é escrever um roteiro completo de vídeo para o YouTube com base nas informações abaixo:
@@ -302,6 +306,7 @@ Regras:
     categoria: 'Gemini & Produtividade',
     ferramenta: 'YouTube + Gemini',
     corGoogle: 'red',
+    tags: ['YouTube', 'Família', 'Segurança', 'Análise', 'Relatório'],
     variaveis: ['COLE AQUI O LINK DO YOUTUBE, TRANSCRIÇÃO OU RESUMO DO VÍDEO'],
     prompt: `Objetivo:
 Analise o link do vídeo do YouTube, a transcrição ou o resumo fornecido abaixo e determine se o conteúdo é apropriado para crianças. Produza um relatório factual, estruturado e de fácil leitura em português para pais e responsáveis.
@@ -398,6 +403,7 @@ Conteúdo para analisar:
     categoria: 'Google Planilhas & Excel',
     ferramenta: 'Google Planilhas',
     corGoogle: 'green',
+    tags: ['Fórmulas', 'Sheets', 'Excel', 'Cálculo'],
     prompt:
       'Atue como um especialista em Google Planilhas e Excel. Preciso de uma fórmula para [DESCREVA O QUE VOCÊ QUER CALCULAR]. Meus dados estão nas colunas [EX: A2:A100 para datas e B2:B100 para valores]. Me dê a fórmula pronta para copiar, explique como ela funciona em termos simples e aponte possíveis erros comuns.',
   },
@@ -409,6 +415,7 @@ Conteúdo para analisar:
     categoria: 'Gestão Financeira',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['Fluxo de Caixa', 'Finanças', 'Lucro', 'PME', 'Custos'],
     prompt:
       'Atue como um consultor de gestão financeira para pequenas empresas. Vou colar abaixo o resumo das minhas receitas e despesas do mês de [MÊS/ANO] do meu negócio de [SEU RAMO]. Analise os números, identifique os 3 maiores gargalos de custo, calcule minha margem de lucro aproximada e sugira um plano de ação prático para os próximos 30 dias. Dados: [COLE OS DADOS AQUI]',
   },
@@ -420,6 +427,7 @@ Conteúdo para analisar:
     categoria: 'Automação & Apps Script',
     ferramenta: 'Apps Script',
     corGoogle: 'yellow',
+    tags: ['Apps Script', 'Automação', 'Gmail', 'Trigger', 'Sheets'],
     prompt:
       'Atue como um desenvolvedor especialista em Google Apps Script. Escreva um código limpo e comentado para automatizar a seguinte tarefa no Google Workspace: [EX: enviar um e-mail automático pelo Gmail sempre que uma linha da planilha tiver o status "Atrasado"]. Inclua o passo a passo exato de onde colar o código e como configurar o acionador (trigger).',
   },
@@ -431,6 +439,7 @@ Conteúdo para analisar:
     categoria: 'Google Workspace',
     ferramenta: 'Gmail',
     corGoogle: 'red',
+    tags: ['Gmail', 'Vendas', 'Follow-up', 'Prospecção', 'E-mail'],
     prompt:
       'Escreva um e-mail comercial profissional, direto e cordial para enviar a um potencial cliente do ramo de [RAMO DO CLIENTE]. O objetivo é apresentar meu serviço de [SEU SERVIÇO] focando no benefício de [PRINCIPAL BENEFÍCIO]. Inclua 3 opções de assunto com alta taxa de abertura e uma chamada para ação simples para agendar uma conversa no Google Meet.',
   },
@@ -442,6 +451,7 @@ Conteúdo para analisar:
     categoria: 'Gestão Financeira',
     ferramenta: 'Google Planilhas',
     corGoogle: 'green',
+    tags: ['Planilha', 'Finanças', 'KPIs', 'Dashboard', 'Sheets'],
     prompt:
       'Quero criar uma planilha de controle financeiro no Google Planilhas para [USO PESSOAL OU TIPO DE EMPRESA]. Liste as abas recomendadas, o nome exato das colunas de cada aba, quais indicadores (KPIs) devem aparecer no Dashboard principal e quais gráficos funcionam melhor para visualizar esses dados.',
   },
@@ -453,6 +463,7 @@ Conteúdo para analisar:
     categoria: 'Gemini & Produtividade',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['SEO', 'Tendências', 'YouTube', 'Conteúdo', 'Pesquisa'],
     prompt:
       'Com base no tema em alta "[TEMA DO GOOGLE TRENDS]" voltado para o público de [SEU PÚBLICO-ALVO], gere: 5 ideias de vídeos para YouTube com títulos chamativos, 3 ideias de artigos para blog otimizados para SEO e 1 ideia de produto digital ou planilha que resolva a principal dor desse público.',
   },
@@ -464,6 +475,7 @@ Conteúdo para analisar:
     categoria: 'Google Workspace',
     ferramenta: 'Google Docs',
     corGoogle: 'blue',
+    tags: ['Reuniões', 'Google Docs', 'Ata', 'Produtividade'],
     prompt:
       'Transforme as anotações da reunião abaixo em uma ata executiva pronta para colar no Google Docs. Organize em: 1) Resumo em 3 linhas, 2) Decisões tomadas, 3) Lista de tarefas em tabela com as colunas [Tarefa | Responsável | Prazo]. Anotações: [COLE AS ANOTAÇÕES AQUI]',
   },
@@ -475,6 +487,7 @@ Conteúdo para analisar:
     categoria: 'Google Planilhas & Excel',
     ferramenta: 'Google Planilhas',
     corGoogle: 'green',
+    tags: ['CSV', 'Limpeza de Dados', 'Sheets', 'Excel', 'CRM'],
     prompt:
       'Organize os dados bagunçados abaixo em formato de tabela limpa (CSV separado por vírgula) pronta para colar no Google Planilhas. Padronize nomes com iniciais maiúsculas, formate datas como DD/MM/AAAA e remova duplicatas. Dados: [COLE OS DADOS AQUI]',
   },
@@ -488,6 +501,7 @@ Conteúdo para analisar:
     categoria: 'Google Planilhas & Excel',
     ferramenta: 'Google Planilhas',
     corGoogle: 'green',
+    tags: ['Fórmulas', 'Debug', 'SEERRO', 'Sheets', 'Excel'],
     prompt:
       'Atue como especialista em Google Planilhas e Excel. Minha fórmula [COLE A FÓRMULA AQUI] está retornando o erro [EX: #N/A ou #VALUE!]. O meu objetivo com ela é [EXPLIQUE O QUE ELA DEVERIA FAZER]. Me diga exatamente qual é a causa do erro, me dê a fórmula corrigida pronta para copiar e sugira como usar SEERRO para deixar a célula limpa.',
   },
@@ -499,6 +513,7 @@ Conteúdo para analisar:
     categoria: 'Google Planilhas & Excel',
     ferramenta: 'Google Planilhas',
     corGoogle: 'green',
+    tags: ['QUERY', 'SQL', 'Filtros', 'Sheets', 'Relatório'],
     prompt:
       "Crie uma fórmula QUERY do Google Planilhas para a aba chamada '[NOME DA ABA]', intervalo [EX: A1:F500]. Eu quero selecionar as colunas [EX: A, C e F], filtrar apenas onde a coluna [EX: D] for igual a '[CRITÉRIO]', e ordenar pela coluna [EX: F] do maior para o menor. Explique brevemente cada parte da fórmula.",
   },
@@ -510,6 +525,7 @@ Conteúdo para analisar:
     categoria: 'Google Planilhas & Excel',
     ferramenta: 'Google Planilhas',
     corGoogle: 'green',
+    tags: ['Formatação', 'Visual', 'Sheets', 'Alertas', 'Fórmulas'],
     prompt:
       'Quero criar uma regra de Formatação Condicional no Google Planilhas para pintar a linha inteira (de [EX: A2 até G100]) da cor [COR] sempre que [CONDIÇÃO, EX: a data na coluna E já tiver vencido e a coluna F estiver vazia]. Me dê a fórmula personalizada exata com os cifrões ($) no lugar certo e o passo a passo de onde clicar.',
   },
@@ -523,6 +539,7 @@ Conteúdo para analisar:
     categoria: 'Gestão Financeira',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['Precificação', 'Freelancer', 'Finanças', 'Margem', 'Serviços'],
     prompt:
       'Atue como um consultor financeiro para freelancers. Quero precificar meu serviço de [TIPO DE SERVIÇO]. Minha meta de faturamento mensal líquido é R$ [META MENSAL], meus custos fixos mensais são R$ [CUSTOS FIXOS] e trabalho [HORAS] horas por dia, [DIAS] dias por semana. Calcule meu valor/hora mínimo, o valor ideal com margem de segurança de [EX: 25%] e sugira 3 pacotes (Básico, Intermediário e Premium) para apresentar ao cliente.',
   },
@@ -534,6 +551,7 @@ Conteúdo para analisar:
     categoria: 'Gestão Financeira',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['Ponto de Equilíbrio', 'Metas', 'Vendas', 'Finanças', 'Custos'],
     prompt:
       'Calcule o ponto de equilíbrio do meu negócio de [SEU RAMO]. Meus custos fixos mensais somam R$ [CUSTOS FIXOS], meu ticket médio por venda é R$ [TICKET MÉDIO] e o custo variável por venda (impostos, taxas, insumos) é de [PORCENTAGEM]%. Me diga quantas vendas preciso fazer no mês para empatar, quantas preciso para lucrar R$ [META DE LUCRO] e sugira 3 ações para melhorar essa margem.',
   },
@@ -545,6 +563,7 @@ Conteúdo para analisar:
     categoria: 'Gestão Financeira',
     ferramenta: 'Gmail',
     corGoogle: 'red',
+    tags: ['Cobrança', 'WhatsApp', 'Gmail', 'Finanças', 'Atendimento'],
     prompt:
       'Escreva 3 modelos de mensagem de cobrança educada e profissional para um cliente que está com o pagamento de [SERVIÇO/PRODUTO] no valor de R$ [VALOR] atrasado há [NÚMERO] dias: 1) Lembrete amigável para WhatsApp, 2) Cobrança formal para e-mail no Gmail, 3) Mensagem firme oferecendo opção de parcelamento ou nova data limite.',
   },
@@ -558,6 +577,7 @@ Conteúdo para analisar:
     categoria: 'Google Workspace',
     ferramenta: 'Google Docs',
     corGoogle: 'blue',
+    tags: ['Proposta', 'Google Docs', 'Vendas', 'PDF', 'B2B'],
     prompt:
       'Escreva o conteúdo completo de uma proposta comercial moderna para eu diagramar no Google Docs. Meu serviço é [SEU SERVIÇO] para o cliente [NOME OU RAMO DO CLIENTE]. O problema principal que vou resolver é [DOR DO CLIENTE]. Estruture com: Capa, Diagnóstico Rápido, Escopo Detalhado, Cronograma de Entregas, Investimento (R$ [VALOR]) e Próximos Passos.',
   },
@@ -569,6 +589,7 @@ Conteúdo para analisar:
     categoria: 'Google Workspace',
     ferramenta: 'Google Forms',
     corGoogle: 'yellow',
+    tags: ['Google Forms', 'Briefing', 'Onboarding', 'Clientes'],
     prompt:
       'Crie um roteiro de formulário no Google Forms para fazer o briefing inicial de novos clientes do meu serviço de [SEU SERVIÇO]. Divida em seções lógicas, indique qual tipo de resposta usar em cada pergunta (resposta curta, múltipla escolha, upload de arquivo) e inclua uma mensagem final de boas-vindas.',
   },
@@ -580,6 +601,7 @@ Conteúdo para analisar:
     categoria: 'Google Workspace',
     ferramenta: 'Google Drive',
     corGoogle: 'green',
+    tags: ['Google Drive', 'Organização', 'Produtividade', 'Arquivos'],
     prompt:
       'Crie uma estrutura de pastas e subpastas organizada (usando numeração 01, 02, 03...) para eu implementar no meu Google Drive. Meu perfil é [EX: freelancer / pequena empresa / criadora de conteúdo] na área de [SUA ÁREA]. Inclua um padrão simples de nomenclatura de arquivos para manter tudo fácil de encontrar.',
   },
@@ -591,6 +613,7 @@ Conteúdo para analisar:
     categoria: 'Google Workspace',
     ferramenta: 'Google Agenda',
     corGoogle: 'blue',
+    tags: ['Google Agenda', 'Rotina', 'Time Blocking', 'Produtividade'],
     prompt:
       'Atue como especialista em produtividade. Organize minha semana no Google Agenda usando a técnica de Time Blocking (blocos de tempo). Eu trabalho das [HORA INÍCIO] às [HORA FIM], preciso encaixar [LISTE SUAS TAREFAS PRINCIPAIS, EX: gravação, atendimento a clientes, financeiro] e quero manter [EX: sextas à tarde livres para planejamento]. Sugira as cores para cada categoria de bloco.',
   },
@@ -604,6 +627,7 @@ Conteúdo para analisar:
     categoria: 'Automação & Apps Script',
     ferramenta: 'Apps Script',
     corGoogle: 'yellow',
+    tags: ['Apps Script', 'PDF', 'Google Docs', 'Automação', 'Contratos'],
     prompt:
       'Escreva um código em Google Apps Script que leia a última linha preenchida de uma planilha no Google Planilhas (colunas: [EX: Nome, CPF, Valor, Data]), substitua as tags {{Nome}}, {{CPF}}, {{Valor}} e {{Data}} em um modelo do Google Docs, salve uma cópia em PDF em uma pasta específica do Google Drive e insira o link do PDF de volta na planilha. Explique onde colar os IDs da pasta e do documento.',
   },
@@ -615,6 +639,7 @@ Conteúdo para analisar:
     categoria: 'Automação & Apps Script',
     ferramenta: 'Apps Script',
     corGoogle: 'yellow',
+    tags: ['Apps Script', 'Alertas', 'Contas', 'Gmail', 'Automação'],
     prompt:
       "Crie um script em Google Apps Script para uma planilha de contas a pagar com as colunas: Descrição (A), Valor (B), Vencimento (C) e Status (D). O script deve rodar todo dia às 8h, verificar quais linhas têm Status diferente de 'Pago' e vencem nos próximos 2 dias, e enviar um único e-mail organizado para [MEU E-MAIL] listando essas contas.",
   },
@@ -626,6 +651,7 @@ Conteúdo para analisar:
     categoria: 'Automação & Apps Script',
     ferramenta: 'Apps Script',
     corGoogle: 'yellow',
+    tags: ['Apps Script', 'Menu', 'Sheets', 'Automação', 'UX'],
     prompt:
       "Escreva a função onOpen() em Google Apps Script para criar um menu personalizado chamado '[NOME DO MENU]' na barra superior do Google Planilhas, com os botões '[BOTÃO 1]' (que chama a função funcao1) e '[BOTÃO 2]' (que chama a função funcao2), incluindo uma janela de confirmação antes de executar.",
   },
@@ -639,6 +665,7 @@ Conteúdo para analisar:
     categoria: 'Gemini & Produtividade',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['Conteúdo', 'Redes Sociais', 'Instagram', 'LinkedIn', 'SEO'],
     prompt:
       'A partir do tema/roteiro abaixo, crie um pacote de conteúdo 1 para 5 mantendo um tom didático e prático: 1) Resumo otimizado para artigo de blog, 2) Roteiro curto de até 45 segundos para Reels/Shorts com gancho forte, 3) Carrossel de 6 slides para Instagram, 4) Post direto para LinkedIn, 5) 3 ideias de títulos clicáveis para YouTube. Conteúdo base: [COLE SEU TEXTO OU TEMA AQUI]',
   },
@@ -650,6 +677,7 @@ Conteúdo para analisar:
     categoria: 'Gemini & Produtividade',
     ferramenta: 'Google AI Studio',
     corGoogle: 'blue',
+    tags: ['AI Studio', 'Apps', 'Vibe Coding', 'Produto', 'Frontend'],
     prompt:
       'Atue como Product Manager e Engenheiro Front-end. Quero criar um aplicativo web gratuito e estático no Google AI Studio para [DESCREVA A IDEIA DO APP]. Transforme minha ideia em um prompt detalhado e pronto para colar no AI Studio, especificando: telas necessárias, funcionalidades principais, uso de localStorage (sem backend pago), layout responsivo com modo claro/escuro e estrutura de dados.',
   },
@@ -661,6 +689,7 @@ Conteúdo para analisar:
     categoria: 'Gemini & Produtividade',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['Freelancer', 'Serviços', 'Vendas', 'IA', 'Prospecção'],
     prompt:
       'Eu sei usar [LISTE SUAS HABILIDADES, EX: Google Planilhas, Gemini, Canva, Google Workspace] e quero prestar serviços como freelancer para [TIPO DE CLIENTE, EX: pequenos comércios, dentistas, infoprodutores]. Liste 5 serviços práticos que posso oferecer, o problema que cada um resolve, uma faixa de preço sugerida no Brasil e um texto curto de abordagem para oferecer o serviço.',
   },
@@ -676,6 +705,7 @@ Conteúdo para analisar:
     categoria: 'Gemini & Produtividade',
     ferramenta: 'Gemini',
     corGoogle: 'blue',
+    tags: ['Tag 1', 'Tag 2', 'Tag 3'],
     prompt:
       'Escreva o seu prompt aqui usando [COLCHETES] nas partes que o usuário deve personalizar.',
   },

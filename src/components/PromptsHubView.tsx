@@ -29,17 +29,10 @@ interface PromptsHubViewProps {
 }
 
 type CategoryFilter = 'Todos' | PromptCategoria | 'Favoritos';
+type SortOption = 'recentes' | 'az' | 'variaveis';
 
 const FAVORITES_STORAGE_KEY = 'laisraniele_prompt_favorites';
 const GEMINI_APP_URL = 'https://gemini.google.com/app';
-
-/**
- * ============================================================================
- * LINK DE AFILIADA DO GOOGLE WORKSPACE (BANNER DO HUB DE PROMPTS)
- * ============================================================================
- * Já conectado ao seu link oficial definido em `src/data/posts.ts`.
- * Caso queira usar uma URL diferente apenas neste banner, substitua abaixo:
- */
 const WORKSPACE_AFFILIATE_URL = LINKS_SOCIAIS.workspaceAfiliado;
 
 function normalizeText(value: string): string {
@@ -87,7 +80,6 @@ function isLongField(label: string): boolean {
   );
 }
 
-
 async function copyToClipboard(text: string): Promise<boolean> {
   try {
     await navigator.clipboard.writeText(text);
@@ -115,7 +107,7 @@ function WorkspaceAffiliateCard() {
     <aside
       data-reveal=""
       aria-labelledby="prompts-workspace-banner"
-      className="overflow-hidden rounded-2xl border border-[#E4E4E7] bg-[#FFFFFF] dark:border-[#2A243D] dark:bg-[#161321]"
+      className="overflow-hidden rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] dark:border-[#2A243D] dark:bg-[#161321]"
     >
       <div aria-hidden="true" className="grid h-[3px] w-full grid-cols-4">
         <span className="bg-[#4285F4]" />
@@ -365,6 +357,12 @@ export function PromptsHubView({
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] =
     useState<CategoryFilter>('Todos');
+  const [selectedTool, setSelectedTool] = useState<string>('Todos');
+  const [selectedTag, setSelectedTag] = useState<string | null>(null);
+  const [tagSearch, setTagSearch] = useState('');
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [sortBy, setSortBy] = useState<SortOption>('recentes');
+
   const [favoriteIds, setFavoriteIds] = useState<string[]>(() => {
     if (typeof window === 'undefined') return [];
     try {
@@ -390,6 +388,29 @@ export function PromptsHubView({
     return promptsData.find((item) => item.id === sharedPromptId) ?? null;
   }, [sharedPromptId]);
 
+  const allTools = useMemo(() => {
+    const unique = Array.from(new Set(promptsData.map((item) => item.ferramenta)));
+    return unique.sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  }, []);
+
+  const allTags = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const item of promptsData) {
+      for (const tag of item.tags) {
+        counts.set(tag, (counts.get(tag) ?? 0) + 1);
+      }
+    }
+    return Array.from(counts.keys()).sort((a, b) =>
+      a.localeCompare(b, 'pt-BR')
+    );
+  }, []);
+
+  const visibleSidebarTags = useMemo(() => {
+    const q = normalizeText(tagSearch.trim());
+    if (!q) return allTags;
+    return allTags.filter((tag) => normalizeText(tag).includes(q));
+  }, [allTags, tagSearch]);
+
   useEffect(() => {
     try {
       window.localStorage.setItem(
@@ -413,6 +434,32 @@ export function PromptsHubView({
     setFavoriteIds((prev) =>
       prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
     );
+  };
+
+  const handleToggleTag = (tag: string) => {
+    setSelectedTag((prev) => (prev === tag ? null : tag));
+  };
+
+  const handleSelectCategoryChip = (categoria: CategoryFilter) => {
+    if (categoria === 'Favoritos') {
+      setSelectedCategory('Favoritos');
+      setOnlyFavorites(true);
+    } else {
+      setSelectedCategory(categoria);
+      setOnlyFavorites(false);
+    }
+  };
+
+  const handleToggleOnlyFavorites = () => {
+    setOnlyFavorites((prev) => {
+      const next = !prev;
+      if (next) {
+        setSelectedCategory('Favoritos');
+      } else if (selectedCategory === 'Favoritos') {
+        setSelectedCategory('Todos');
+      }
+      return next;
+    });
   };
 
   const handleCopyPrompt = async (item: PromptItem) => {
@@ -441,35 +488,83 @@ export function PromptsHubView({
     }
   };
 
+  const hasActiveFilters =
+    searchQuery.trim() !== '' ||
+    selectedCategory !== 'Todos' ||
+    selectedTool !== 'Todos' ||
+    selectedTag !== null ||
+    onlyFavorites ||
+    sortBy !== 'recentes';
+
   const filteredPrompts = useMemo(() => {
     const query = normalizeText(searchQuery.trim());
 
-    return promptsData.filter((item) => {
-      if (sharedPrompt && item.id === sharedPrompt.id && !query && selectedCategory === 'Todos') {
+    const list = promptsData.filter((item) => {
+      if (
+        sharedPrompt &&
+        item.id === sharedPrompt.id &&
+        !hasActiveFilters
+      ) {
         return false;
       }
 
-      if (selectedCategory === 'Favoritos') {
+      if (onlyFavorites || selectedCategory === 'Favoritos') {
         if (!favoriteIds.includes(item.id)) return false;
-      } else if (
+      }
+
+      if (
         selectedCategory !== 'Todos' &&
+        selectedCategory !== 'Favoritos' &&
         item.categoria !== selectedCategory
       ) {
+        return false;
+      }
+
+      if (selectedTool !== 'Todos' && item.ferramenta !== selectedTool) {
+        return false;
+      }
+
+      if (selectedTag && !item.tags.includes(selectedTag)) {
         return false;
       }
 
       if (!query) return true;
 
       const haystack = normalizeText(
-        `${item.titulo} ${item.descricao} ${item.ferramenta} ${item.categoria} ${item.prompt}`
+        `${item.titulo} ${item.descricao} ${item.ferramenta} ${item.categoria} ${item.tags.join(' ')} ${item.prompt}`
       );
       return haystack.includes(query);
     });
-  }, [searchQuery, selectedCategory, favoriteIds, sharedPrompt]);
+
+    if (sortBy === 'az') {
+      return [...list].sort((a, b) => a.titulo.localeCompare(b.titulo, 'pt-BR'));
+    }
+    if (sortBy === 'variaveis') {
+      return [...list].sort(
+        (a, b) => extractVariables(b).length - extractVariables(a).length
+      );
+    }
+    return list;
+  }, [
+    searchQuery,
+    selectedCategory,
+    selectedTool,
+    selectedTag,
+    onlyFavorites,
+    sortBy,
+    favoriteIds,
+    sharedPrompt,
+    hasActiveFilters,
+  ]);
 
   const resetFilters = () => {
     setSearchQuery('');
     setSelectedCategory('Todos');
+    setSelectedTool('Todos');
+    setSelectedTag(null);
+    setTagSearch('');
+    setOnlyFavorites(false);
+    setSortBy('recentes');
   };
 
   const categories: CategoryFilter[] = [
@@ -479,11 +574,11 @@ export function PromptsHubView({
   ];
 
   const firstBatch =
-    filteredPrompts.length > 12
-      ? filteredPrompts.slice(0, 12)
+    filteredPrompts.length > 9
+      ? filteredPrompts.slice(0, 9)
       : filteredPrompts;
   const secondBatch =
-    filteredPrompts.length > 12 ? filteredPrompts.slice(12) : [];
+    filteredPrompts.length > 9 ? filteredPrompts.slice(9) : [];
 
   const renderPromptCard = (item: PromptItem, index: number) => (
     <PromptCard
@@ -492,13 +587,15 @@ export function PromptsHubView({
       isFavorited={favoriteIds.includes(item.id)}
       isCopied={copiedId === item.id}
       isShared={sharedId === item.id}
+      selectedTag={selectedTag}
       variableCount={extractVariables(item).length}
       geminiUrl={GEMINI_APP_URL}
-      revealDelay={`${(index % 4) * 0.1}s`}
+      revealDelay={`${(index % 3) * 0.08}s`}
       onToggleFavorite={toggleFavorite}
       onShare={handleSharePrompt}
       onCopy={handleCopyPrompt}
       onCustomize={setCustomizingPrompt}
+      onSelectTag={handleToggleTag}
     />
   );
 
@@ -514,7 +611,7 @@ export function PromptsHubView({
     : false;
 
   return (
-    <div className="mx-auto max-w-7xl px-4 pt-5 pb-10 sm:px-6 sm:pt-6">
+    <div className="mx-auto max-w-[1380px] px-4 pt-5 pb-12 sm:px-6 sm:pt-6">
       {/* Back navigation */}
       <div className="mb-3">
         <button
@@ -644,15 +741,32 @@ export function PromptsHubView({
               />
             </div>
 
+            {sharedPrompt.tags.length > 0 && (
+              <div className="mt-3 flex flex-wrap items-center gap-1.5">
+                {sharedPrompt.tags.map((tag) => (
+                  <button
+                    key={tag}
+                    type="button"
+                    onClick={() => handleToggleTag(tag)}
+                    className={`inline-flex items-center rounded-md px-2 py-0.5 text-[11px] font-medium transition-colors cursor-pointer ${
+                      selectedTag === tag
+                        ? 'bg-[#7C3AED] text-white dark:bg-[#8B5CF6]'
+                        : 'bg-[#EDE9FE]/85 text-[#6D28D9] hover:bg-[#DDD6FE] dark:bg-[#8B5CF6]/18 dark:text-[#C4B5FD] dark:hover:bg-[#8B5CF6]/30'
+                    }`}
+                  >
+                    {tag}
+                  </button>
+                ))}
+              </div>
+            )}
+
             <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2.5 border-t border-[#E4E4E7]/80 pt-3 dark:border-[#2A243D]/80">
               <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
                   onClick={() => handleCopyPrompt(sharedPrompt)}
                   className={`inline-flex h-9 items-center gap-1.5 rounded-lg px-4 text-xs sm:text-sm font-semibold text-white transition-colors duration-150 whitespace-nowrap cursor-pointer ${
-                    isSharedCopied
-                      ? 'bg-[#10B981]'
-                      : 'btn-cta-gradient'
+                    isSharedCopied ? 'bg-[#10B981]' : 'btn-cta-gradient'
                   }`}
                 >
                   {isSharedCopied ? (
@@ -668,16 +782,16 @@ export function PromptsHubView({
                   )}
                 </button>
 
-                {sharedVariableCount > 0 && (
-                  <button
-                    type="button"
-                    onClick={() => setCustomizingPrompt(sharedPrompt)}
-                    className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#E4E4E7] bg-[#FFFFFF] px-3.5 text-xs sm:text-sm font-medium text-[#18181B] transition-colors hover:border-[#7C3AED]/60 hover:text-[#7C3AED] dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#C4B5FD] whitespace-nowrap cursor-pointer"
-                  >
-                    <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Personalizar</span>
-                  </button>
-                )}
+                <button
+                  type="button"
+                  onClick={() => setCustomizingPrompt(sharedPrompt)}
+                  className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#E4E4E7] bg-[#FFFFFF] px-3.5 text-xs sm:text-sm font-medium text-[#18181B] transition-colors hover:border-[#7C3AED]/60 hover:text-[#7C3AED] dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#C4B5FD] whitespace-nowrap cursor-pointer"
+                >
+                  <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>
+                    {sharedVariableCount > 0 ? 'Personalizar' : 'Ver completo'}
+                  </span>
+                </button>
               </div>
 
               <a
@@ -695,27 +809,94 @@ export function PromptsHubView({
         </section>
       )}
 
-      {/* Compact Header / Hero */}
-      <section className="max-w-3xl">
-        <p className="hero-enter hero-delay-1 text-[11px] sm:text-xs font-medium text-[#7C3AED] dark:text-[#C4B5FD]">
-          Diretório Prático · Gemini · Google Workspace · Planilhas &amp; Finanças
-        </p>
-        <h1 className="hero-enter hero-delay-2 mt-1 font-display text-2xl sm:text-3xl font-bold leading-[1.15] tracking-tight text-[#18181B] dark:text-[#F3F4F6]">
-          Hub de Prompts da{' '}
-          <span className="notranslate text-gradient-animated">
-            Lais Raniele
-          </span>
-        </h1>
-        <p className="hero-enter hero-delay-3 mt-1.5 text-xs sm:text-sm leading-relaxed text-[#52525B] dark:text-[#9CA3AF]">
-          Prompts prontos e testados para copiar, personalizar com seus dados e
-          colar direto no Gemini, Google Planilhas, Gmail, Docs e Apps Script.
-        </p>
+      {/* Top Directory Header Bar (Title + Count + Subtitle) */}
+      <section className="hero-enter hero-delay-1 flex flex-col gap-1.5 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <div className="flex flex-wrap items-baseline gap-2.5">
+            <h1 className="font-display text-2xl sm:text-[28px] font-bold leading-tight tracking-tight text-[#18181B] dark:text-[#F3F4F6]">
+              Hub de Prompts
+            </h1>
+            <span className="text-xs sm:text-sm font-medium text-[#71717A] tabular-nums dark:text-[#9CA3AF]">
+              {filteredPrompts.length}{' '}
+              {filteredPrompts.length === 1 ? 'encontrado' : 'encontrados'}
+            </span>
+          </div>
+          <p className="mt-1 text-xs sm:text-sm text-[#52525B] dark:text-[#9CA3AF]">
+            Prompts prontos para copiar, personalizar e colar no Gemini, Google
+            Planilhas, Docs, Gmail e Apps Script.
+          </p>
+        </div>
+
+        <a
+          href={GEMINI_APP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hidden lg:inline-flex h-9 items-center gap-1.5 rounded-lg border border-[#E4E4E7] bg-[#FFFFFF] px-3.5 text-xs font-semibold text-[#18181B] transition-colors hover:border-[#7C3AED]/60 hover:text-[#7C3AED] dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#F3F4F6] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#C4B5FD] whitespace-nowrap shrink-0"
+        >
+          <Sparkles className="h-3.5 w-3.5 text-[#7C3AED] dark:text-[#C4B5FD]" aria-hidden="true" />
+          <span>Abrir Gemini</span>
+          <ExternalLink className="h-3 w-3 opacity-75" aria-hidden="true" />
+        </a>
       </section>
 
-      {/* Real-Time Search & Category Filters */}
+      {/* Full-Width Horizontal Category Strip */}
       <section
-        aria-label="Busca e filtros de prompts"
-        className="hero-enter hero-delay-4 mt-4 flex flex-col gap-3 border-y border-[#E4E4E7] py-3.5 dark:border-[#2A243D]"
+        aria-label="Categorias de prompts"
+        className="hero-enter hero-delay-2 mt-4"
+      >
+        <div
+          role="tablist"
+          aria-label="Filtrar prompts por categoria"
+          className="no-scrollbar flex flex-nowrap items-center gap-2 overflow-x-auto pb-1 lg:flex-wrap lg:overflow-visible lg:pb-0"
+        >
+          {categories.map((categoria) => {
+            const isActive =
+              categoria === 'Favoritos'
+                ? onlyFavorites || selectedCategory === 'Favoritos'
+                : !onlyFavorites && selectedCategory === categoria;
+            const isFavTab = categoria === 'Favoritos';
+            const displayLabel =
+              categoria === 'Todos' ? 'Todas as Categorias' : categoria;
+
+            return (
+              <button
+                key={categoria}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                onClick={() => handleSelectCategoryChip(categoria)}
+                className={`inline-flex h-8 items-center gap-1.5 rounded-full px-3.5 text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
+                  isActive
+                    ? 'bg-[#7C3AED] text-white shadow-xs dark:bg-[#8B5CF6]'
+                    : 'border border-[#E4E4E7] bg-[#FFFFFF] text-[#3F3F46] hover:border-[#7C3AED]/50 hover:text-[#18181B] dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#D4D4D8] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#F3F4F6]'
+                }`}
+              >
+                {isFavTab && (
+                  <Star
+                    className={`h-3 w-3 ${
+                      isActive
+                        ? 'fill-white text-white'
+                        : 'text-[#D97706] dark:text-[#FDE047]'
+                    }`}
+                    aria-hidden="true"
+                  />
+                )}
+                <span>{displayLabel}</span>
+                {isFavTab && favoriteIds.length > 0 && (
+                  <span className="tabular-nums opacity-85">
+                    ({favoriteIds.length})
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Mobile-Only Search Bar */}
+      <section
+        aria-label="Busca mobile de prompts"
+        className="mt-3 lg:hidden"
       >
         <div className="relative">
           <Search
@@ -741,102 +922,303 @@ export function PromptsHubView({
             </button>
           )}
         </div>
+      </section>
 
-        <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-2.5">
-          <div
-            role="tablist"
-            aria-label="Filtrar prompts por categoria"
-            className="no-scrollbar flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0"
-          >
-            {categories.map((categoria) => {
-              const isActive = selectedCategory === categoria;
-              const isFavTab = categoria === 'Favoritos';
-              return (
+      {/* Desktop 2-Column Directory Layout (Left Sidebar + 3-Column Prompt Grid) */}
+      <div className="mt-5 lg:grid lg:grid-cols-[252px_minmax(0,1fr)] lg:items-start lg:gap-6">
+        {/* Desktop Left Filter Sidebar */}
+        <aside
+          aria-label="Filtros laterais do Hub de Prompts"
+          className="hidden lg:block lg:sticky lg:top-20"
+        >
+          <div className="rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] p-4 dark:border-[#2A243D] dark:bg-[#161321]">
+            {/* Sidebar Header */}
+            <div className="flex items-center justify-between gap-2 pb-3 border-b border-[#E4E4E7]/80 dark:border-[#2A243D]/80">
+              <span className="text-[11px] font-semibold tracking-wider text-[#71717A] dark:text-[#9CA3AF]">
+                FILTROS
+              </span>
+              {hasActiveFilters && (
                 <button
-                  key={categoria}
                   type="button"
-                  role="tab"
-                  aria-selected={isActive}
-                  onClick={() => setSelectedCategory(categoria)}
-                  className={`inline-flex h-8 items-center gap-1.5 rounded-lg px-3 text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
-                    isActive
-                      ? 'bg-[#7C3AED] text-white dark:bg-[#8B5CF6]'
-                      : 'border border-[#E4E4E7] bg-[#FFFFFF] text-[#52525B] hover:border-[#7C3AED]/50 hover:text-[#18181B] dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#9CA3AF] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#F3F4F6]'
+                  onClick={resetFilters}
+                  className="inline-flex items-center gap-1 text-xs font-medium text-[#52525B] transition-colors hover:text-[#7C3AED] dark:text-[#9CA3AF] dark:hover:text-[#C4B5FD] cursor-pointer"
+                >
+                  <X className="h-3 w-3" aria-hidden="true" />
+                  <span>Limpar</span>
+                </button>
+              )}
+            </div>
+
+            <div className="mt-3.5 space-y-4">
+              {/* Search */}
+              <div>
+                <label
+                  htmlFor="desktop-prompt-search"
+                  className="block text-xs font-semibold text-[#18181B] dark:text-[#F3F4F6]"
+                >
+                  Buscar
+                </label>
+                <div className="relative mt-1.5">
+                  <input
+                    id="desktop-prompt-search"
+                    type="search"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    placeholder="Buscar prompts..."
+                    className="h-9 w-full rounded-lg border border-[#E4E4E7] bg-[#FAFAFC] pr-8 pl-3 text-xs text-[#18181B] placeholder:text-[#71717A] transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/75 dark:focus:border-[#8B5CF6]"
+                  />
+                  {searchQuery && (
+                    <button
+                      type="button"
+                      onClick={() => setSearchQuery('')}
+                      aria-label="Limpar busca"
+                      className="absolute top-1/2 right-2 -translate-y-1/2 text-[#71717A] hover:text-[#18181B] dark:text-[#9CA3AF] dark:hover:text-[#F3F4F6] cursor-pointer"
+                    >
+                      <X className="h-3.5 w-3.5" aria-hidden="true" />
+                    </button>
+                  )}
+                </div>
+              </div>
+
+              {/* Favorites Toggle */}
+              <div className="flex items-center justify-between gap-2 pt-0.5">
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#18181B] dark:text-[#F3F4F6]">
+                  <Star
+                    className="h-3.5 w-3.5 text-[#D97706] dark:text-[#FDE047]"
+                    aria-hidden="true"
+                  />
+                  <span>Somente favoritos</span>
+                </span>
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={onlyFavorites}
+                  aria-label="Mostrar somente prompts favoritos"
+                  onClick={handleToggleOnlyFavorites}
+                  className={`relative inline-flex h-5 w-9 shrink-0 items-center rounded-full transition-colors duration-150 cursor-pointer ${
+                    onlyFavorites
+                      ? 'bg-[#7C3AED] dark:bg-[#8B5CF6]'
+                      : 'bg-[#E4E4E7] dark:bg-[#2A243D]'
                   }`}
                 >
-                  {isFavTab && (
-                    <Star
-                      className={`h-3 w-3 ${
-                        isActive ? 'fill-white text-white' : 'text-[#D97706] dark:text-[#FDE047]'
-                      }`}
-                      aria-hidden="true"
-                    />
-                  )}
-                  <span>{categoria}</span>
-                  {isFavTab && favoriteIds.length > 0 && (
-                    <span className="tabular-nums opacity-85">
-                      ({favoriteIds.length})
-                    </span>
-                  )}
+                  <span
+                    className={`inline-block h-3.5 w-3.5 rounded-full bg-white shadow-xs transition-transform duration-150 ${
+                      onlyFavorites ? 'translate-x-4.5' : 'translate-x-1'
+                    }`}
+                  />
                 </button>
-              );
-            })}
-          </div>
-
-          <span className="text-xs text-[#52525B] tabular-nums dark:text-[#9CA3AF]">
-            {filteredPrompts.length}{' '}
-            {filteredPrompts.length === 1
-              ? 'prompt encontrado'
-              : 'prompts encontrados'}
-          </span>
-        </div>
-      </section>
-
-      {/* Compact Prompts Directory Grid */}
-      <section aria-label="Lista de prompts" className="mt-5 space-y-5">
-        {filteredPrompts.length > 0 ? (
-          <>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {firstBatch.map(renderPromptCard)}
-            </div>
-
-            {/* Discreet Affiliate Banner */}
-            <WorkspaceAffiliateCard />
-
-            {secondBatch.length > 0 && (
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                {secondBatch.map(renderPromptCard)}
               </div>
-            )}
-          </>
-        ) : (
-          <>
-            <div className="rounded-2xl border border-[#E4E4E7] bg-[#FFFFFF] px-6 py-12 text-center dark:border-[#2A243D] dark:bg-[#161321]">
-              <p className="font-display text-lg font-semibold text-[#18181B] dark:text-[#F3F4F6]">
-                {selectedCategory === 'Favoritos' && !searchQuery
-                  ? 'Você ainda não salvou nenhum prompt nos favoritos.'
-                  : 'Nenhum prompt encontrado para essa busca.'}
-              </p>
-              <p className="mt-2 text-sm text-[#52525B] dark:text-[#9CA3AF]">
-                {selectedCategory === 'Favoritos' && !searchQuery
-                  ? 'Clique no ícone de estrela em qualquer card para guardar seus prompts preferidos aqui.'
-                  : 'Tente buscar por “fórmula”, “fluxo de caixa”, “Gmail”, “Apps Script” ou limpe os filtros.'}
-              </p>
-              <button
-                type="button"
-                onClick={resetFilters}
-                className="mt-5 inline-flex h-10 items-center rounded-lg bg-[#7C3AED] px-4 text-sm font-medium text-white transition-colors hover:bg-[#6D28D9] dark:bg-[#8B5CF6] dark:hover:bg-[#7C3AED] cursor-pointer"
-              >
-                {selectedCategory === 'Favoritos' && !searchQuery
-                  ? 'Ver todos os prompts'
-                  : 'Limpar filtros'}
-              </button>
-            </div>
 
-            <WorkspaceAffiliateCard />
-          </>
-        )}
-      </section>
+              {/* Tool Filter Select */}
+              <div>
+                <label
+                  htmlFor="desktop-tool-filter"
+                  className="block text-xs font-semibold text-[#18181B] dark:text-[#F3F4F6]"
+                >
+                  Ferramenta
+                </label>
+                <select
+                  id="desktop-tool-filter"
+                  value={selectedTool}
+                  onChange={(e) => setSelectedTool(e.target.value)}
+                  className="mt-1.5 h-9 w-full rounded-lg border border-[#E4E4E7] bg-[#FAFAFC] px-2.5 text-xs text-[#18181B] transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:focus:border-[#8B5CF6] cursor-pointer"
+                >
+                  <option value="Todos">Todos</option>
+                  {allTools.map((tool) => (
+                    <option key={tool} value={tool}>
+                      {tool}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {/* Category Filter Select */}
+              <div>
+                <label
+                  htmlFor="desktop-category-filter"
+                  className="block text-xs font-semibold text-[#18181B] dark:text-[#F3F4F6]"
+                >
+                  Categoria
+                </label>
+                <select
+                  id="desktop-category-filter"
+                  value={
+                    selectedCategory === 'Favoritos' ? 'Todos' : selectedCategory
+                  }
+                  onChange={(e) => {
+                    setOnlyFavorites(false);
+                    setSelectedCategory(e.target.value as CategoryFilter);
+                  }}
+                  className="mt-1.5 h-9 w-full rounded-lg border border-[#E4E4E7] bg-[#FAFAFC] px-2.5 text-xs text-[#18181B] transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:focus:border-[#8B5CF6] cursor-pointer"
+                >
+                  <option value="Todos">Todos</option>
+                  {PROMPT_CATEGORIAS.map((cat) => (
+                    <option key={cat} value={cat}>
+                      {cat}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              {/* Sort Select */}
+              <div>
+                <label
+                  htmlFor="desktop-sort-filter"
+                  className="block text-xs font-semibold text-[#18181B] dark:text-[#F3F4F6]"
+                >
+                  Ordenar por
+                </label>
+                <select
+                  id="desktop-sort-filter"
+                  value={sortBy}
+                  onChange={(e) => setSortBy(e.target.value as SortOption)}
+                  className="mt-1.5 h-9 w-full rounded-lg border border-[#E4E4E7] bg-[#FAFAFC] px-2.5 text-xs text-[#18181B] transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:focus:border-[#8B5CF6] cursor-pointer"
+                >
+                  <option value="recentes">Mais Recentes</option>
+                  <option value="az">Ordem Alfabética (A–Z)</option>
+                  <option value="variaveis">Mais Personalizáveis</option>
+                </select>
+              </div>
+
+              {/* Tags Filter Cloud */}
+              <div className="pt-1 border-t border-[#E4E4E7]/80 dark:border-[#2A243D]/80">
+                <label
+                  htmlFor="desktop-tag-search"
+                  className="block text-xs font-semibold text-[#18181B] dark:text-[#F3F4F6]"
+                >
+                  Tags
+                </label>
+                <div className="relative mt-1.5">
+                  <Search
+                    className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-[#71717A] dark:text-[#9CA3AF]"
+                    aria-hidden="true"
+                  />
+                  <input
+                    id="desktop-tag-search"
+                    type="search"
+                    value={tagSearch}
+                    onChange={(e) => setTagSearch(e.target.value)}
+                    placeholder="Pesquisar tags..."
+                    className="h-8 w-full rounded-lg border border-[#E4E4E7] bg-[#FAFAFC] pr-2.5 pl-8 text-xs text-[#18181B] placeholder:text-[#71717A] transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/75 dark:focus:border-[#8B5CF6]"
+                  />
+                </div>
+
+                <div className="code-scroll mt-2.5 flex max-h-56 flex-wrap gap-1.5 overflow-y-auto pr-1">
+                  {visibleSidebarTags.length > 0 ? (
+                    visibleSidebarTags.map((tag) => {
+                      const isSelected = selectedTag === tag;
+                      return (
+                        <button
+                          key={tag}
+                          type="button"
+                          onClick={() => handleToggleTag(tag)}
+                          aria-pressed={isSelected}
+                          className={`inline-flex items-center rounded-md border px-2 py-0.5 text-[11px] font-medium transition-colors duration-150 cursor-pointer ${
+                            isSelected
+                              ? 'border-[#7C3AED] bg-[#7C3AED] text-white dark:border-[#8B5CF6] dark:bg-[#8B5CF6]'
+                              : 'border-[#DDD6FE] bg-[#F5F3FF] text-[#6D28D9] hover:border-[#7C3AED]/60 hover:bg-[#EDE9FE] dark:border-[#8B5CF6]/30 dark:bg-[#8B5CF6]/12 dark:text-[#C4B5FD] dark:hover:bg-[#8B5CF6]/25'
+                          }`}
+                        >
+                          {tag}
+                        </button>
+                      );
+                    })
+                  ) : (
+                    <p className="text-[11px] text-[#71717A] dark:text-[#9CA3AF]">
+                      Nenhuma tag encontrada.
+                    </p>
+                  )}
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        {/* Main Right Column: Active Filter Bar + 3-Column Card Grid */}
+        <section aria-label="Lista de prompts" className="min-w-0 space-y-5">
+          {/* Active Tag / Tool Indicator */}
+          {(selectedTag || selectedTool !== 'Todos') && (
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="text-[#52525B] dark:text-[#9CA3AF]">
+                Filtrando por:
+              </span>
+              {selectedTag && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedTag(null)}
+                  className="inline-flex items-center gap-1 rounded-md bg-[#7C3AED] px-2.5 py-1 text-[11px] font-medium text-white transition-colors hover:bg-[#6D28D9] dark:bg-[#8B5CF6] cursor-pointer"
+                >
+                  <span>Tag: {selectedTag}</span>
+                  <X className="h-3 w-3" aria-hidden="true" />
+                </button>
+              )}
+              {selectedTool !== 'Todos' && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedTool('Todos')}
+                  className="inline-flex items-center gap-1 rounded-md border border-[#E4E4E7] bg-[#FFFFFF] px-2.5 py-1 text-[11px] font-medium text-[#18181B] transition-colors hover:border-[#7C3AED]/60 dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#F3F4F6] cursor-pointer"
+                >
+                  <span>Ferramenta: {selectedTool}</span>
+                  <X className="h-3 w-3" aria-hidden="true" />
+                </button>
+              )}
+            </div>
+          )}
+
+          {filteredPrompts.length > 0 ? (
+            <>
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                {firstBatch.map(renderPromptCard)}
+              </div>
+
+              {/* Discreet Affiliate Banner */}
+              <WorkspaceAffiliateCard />
+
+              {secondBatch.length > 0 && (
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                  {secondBatch.map(renderPromptCard)}
+                </div>
+              )}
+
+              <p className="pt-2 text-center text-xs text-[#71717A] dark:text-[#9CA3AF]">
+                Você chegou ao fim da lista
+              </p>
+            </>
+          ) : (
+            <>
+              <div className="rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] px-6 py-12 text-center dark:border-[#2A243D] dark:bg-[#161321]">
+                <p className="font-display text-lg font-semibold text-[#18181B] dark:text-[#F3F4F6]">
+                  {(onlyFavorites || selectedCategory === 'Favoritos') &&
+                  !searchQuery &&
+                  !selectedTag
+                    ? 'Você ainda não salvou nenhum prompt nos favoritos.'
+                    : 'Nenhum prompt encontrado para essa combinação de filtros.'}
+                </p>
+                <p className="mt-2 text-sm text-[#52525B] dark:text-[#9CA3AF]">
+                  {(onlyFavorites || selectedCategory === 'Favoritos') &&
+                  !searchQuery &&
+                  !selectedTag
+                    ? 'Clique no ícone de estrela em qualquer card para guardar seus prompts preferidos aqui.'
+                    : 'Tente buscar por “fórmula”, “fluxo de caixa”, “Gmail”, “Apps Script” ou limpe os filtros.'}
+                </p>
+                <button
+                  type="button"
+                  onClick={resetFilters}
+                  className="mt-5 inline-flex h-10 items-center rounded-lg bg-[#7C3AED] px-4 text-sm font-medium text-white transition-colors hover:bg-[#6D28D9] dark:bg-[#8B5CF6] dark:hover:bg-[#7C3AED] cursor-pointer"
+                >
+                  {(onlyFavorites || selectedCategory === 'Favoritos') &&
+                  !searchQuery &&
+                  !selectedTag
+                    ? 'Ver todos os prompts'
+                    : 'Limpar filtros'}
+                </button>
+              </div>
+
+              <WorkspaceAffiliateCard />
+            </>
+          )}
+        </section>
+      </div>
 
       {/* Personalizar Modal */}
       {customizingPrompt && (
