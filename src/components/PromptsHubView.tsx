@@ -236,69 +236,71 @@ function CustomizePromptModal({ promptItem, onClose }: CustomizeModalProps) {
         {/* Modal Scrollable Body */}
         <div className="flex-1 space-y-6 overflow-y-auto px-5 py-5 sm:px-6">
           {/* Variable Form Inputs */}
-          <div>
-            <div className="flex items-center justify-between gap-2">
-              <p className="text-xs font-semibold text-[#18181B] dark:text-[#F3F4F6]">
-                Preencha os campos ({filledCount}/{variables.length})
-              </p>
-              {filledCount > 0 && (
-                <button
-                  type="button"
-                  onClick={() => setValues({})}
-                  className="inline-flex items-center gap-1 text-xs font-medium text-[#52525B] transition-colors hover:text-[#7C3AED] dark:text-[#9CA3AF] dark:hover:text-[#C4B5FD] cursor-pointer"
-                >
-                  <RotateCcw className="h-3 w-3" aria-hidden="true" />
-                  <span>Limpar campos</span>
-                </button>
-              )}
-            </div>
+          {variables.length > 0 && (
+            <div>
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-xs font-semibold text-[#18181B] dark:text-[#F3F4F6]">
+                  Preencha os campos ({filledCount}/{variables.length})
+                </p>
+                {filledCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setValues({})}
+                    className="inline-flex items-center gap-1 text-xs font-medium text-[#52525B] transition-colors hover:text-[#7C3AED] dark:text-[#9CA3AF] dark:hover:text-[#C4B5FD] cursor-pointer"
+                  >
+                    <RotateCcw className="h-3 w-3" aria-hidden="true" />
+                    <span>Limpar campos</span>
+                  </button>
+                )}
+              </div>
 
-            <div className="mt-3 space-y-3.5">
-              {variables.map((variable, index) => {
-                const inputId = `prompt-var-${index}`;
-                const long = isLongField(variable);
-                return (
-                  <div key={variable}>
-                    <label
-                      htmlFor={inputId}
-                      className="block font-mono text-xs font-medium text-[#6D28D9] dark:text-[#C4B5FD]"
-                    >
-                      [{variable}]
-                    </label>
-                    {long ? (
-                      <textarea
-                        id={inputId}
-                        rows={3}
-                        value={values[variable] ?? ''}
-                        onChange={(e) =>
-                          setValues((prev) => ({
-                            ...prev,
-                            [variable]: e.target.value,
-                          }))
-                        }
-                        placeholder={`Digite aqui: ${variable.toLowerCase()}...`}
-                        className="mt-1.5 w-full rounded-xl border border-[#E4E4E7] bg-[#FAFAFC] px-3.5 py-2.5 text-sm text-[#18181B] placeholder:text-[#52525B]/65 transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/60 dark:focus:border-[#8B5CF6]"
-                      />
-                    ) : (
-                      <input
-                        id={inputId}
-                        type="text"
-                        value={values[variable] ?? ''}
-                        onChange={(e) =>
-                          setValues((prev) => ({
-                            ...prev,
-                            [variable]: e.target.value,
-                          }))
-                        }
-                        placeholder={`Digite aqui: ${variable.toLowerCase()}...`}
-                        className="mt-1.5 h-10 w-full rounded-xl border border-[#E4E4E7] bg-[#FAFAFC] px-3.5 text-sm text-[#18181B] placeholder:text-[#52525B]/65 transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/60 dark:focus:border-[#8B5CF6]"
-                      />
-                    )}
-                  </div>
-                );
-              })}
+              <div className="mt-3 space-y-3.5">
+                {variables.map((variable, index) => {
+                  const inputId = `prompt-var-${index}`;
+                  const long = isLongField(variable);
+                  return (
+                    <div key={variable}>
+                      <label
+                        htmlFor={inputId}
+                        className="block font-mono text-xs font-medium text-[#6D28D9] dark:text-[#C4B5FD]"
+                      >
+                        [{variable}]
+                      </label>
+                      {long ? (
+                        <textarea
+                          id={inputId}
+                          rows={3}
+                          value={values[variable] ?? ''}
+                          onChange={(e) =>
+                            setValues((prev) => ({
+                              ...prev,
+                              [variable]: e.target.value,
+                            }))
+                          }
+                          placeholder={`Digite aqui: ${variable.toLowerCase()}...`}
+                          className="mt-1.5 w-full rounded-xl border border-[#E4E4E7] bg-[#FAFAFC] px-3.5 py-2.5 text-sm text-[#18181B] placeholder:text-[#52525B]/65 transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/60 dark:focus:border-[#8B5CF6]"
+                        />
+                      ) : (
+                        <input
+                          id={inputId}
+                          type="text"
+                          value={values[variable] ?? ''}
+                          onChange={(e) =>
+                            setValues((prev) => ({
+                              ...prev,
+                              [variable]: e.target.value,
+                            }))
+                          }
+                          placeholder={`Digite aqui: ${variable.toLowerCase()}...`}
+                          className="mt-1.5 h-10 w-full rounded-xl border border-[#E4E4E7] bg-[#FAFAFC] px-3.5 text-sm text-[#18181B] placeholder:text-[#52525B]/65 transition-colors focus:border-[#7C3AED] focus:bg-[#FFFFFF] focus:outline-none dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/60 dark:focus:border-[#8B5CF6]"
+                        />
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
             </div>
-          </div>
+          )}
 
           {/* Live Preview */}
           <div>
@@ -724,7 +726,7 @@ export function PromptsHubView({
             type="search"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Buscar por fórmula, fluxo de caixa, Apps Script, Gmail, Trends..."
+            placeholder="Buscar prompt, fórmula ou tema..."
             aria-label="Buscar prompts por título, ferramenta ou palavra-chave"
             className="h-10 w-full rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] pr-10 pl-10 text-sm text-[#18181B] placeholder:text-[#52525B]/75 transition-colors focus:border-[#7C3AED] focus:outline-none dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/75 dark:focus:border-[#8B5CF6]"
           />
@@ -740,11 +742,11 @@ export function PromptsHubView({
           )}
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-2.5">
+        <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-2.5">
           <div
             role="tablist"
             aria-label="Filtrar prompts por categoria"
-            className="flex flex-wrap items-center gap-1.5"
+            className="no-scrollbar flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0"
           >
             {categories.map((categoria) => {
               const isActive = selectedCategory === categoria;

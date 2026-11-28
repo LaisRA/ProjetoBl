@@ -7,7 +7,7 @@ const SITE_NAME = 'Lais Raniele';
 const DEFAULT_TITLE = 'Lais Raniele — IA, Gestão Financeira e Automação Google';
 const DEFAULT_DESCRIPTION =
   'Tutoriais práticos de Inteligência Artificial, Gestão Financeira e Automação Comercial no Ecossistema Google, com fórmulas, prompts e scripts prontos.';
-const DEFAULT_OG_IMAGE_PATH = '/src/assets/images/og_lais_raniele_1795476967262.jpg';
+const DEFAULT_OG_IMAGE_PATH = '/og-image.jpg';
 
 const PT_MONTHS: Record<string, string> = {
   jan: '01',
@@ -112,11 +112,11 @@ export function useSeo(route: AppRoute, activePost: Post | null) {
 
     let title = DEFAULT_TITLE;
     let description = DEFAULT_DESCRIPTION;
-    let canonicalUrl = `${baseUrl}home`;
+    let canonicalUrl = baseUrl;
     let ogType: 'website' | 'article' = 'website';
     let ogImage = defaultImage;
     let ogImageAlt = DEFAULT_TITLE;
-    let pagePath = '/home';
+    let pagePath = '/';
 
     if (route.view === 'article' && activePost) {
       title = `${activePost.titulo} | ${SITE_NAME}`;
@@ -185,6 +185,8 @@ export function useSeo(route: AppRoute, activePost: Post | null) {
     upsertMeta('property', 'og:description', description);
     upsertMeta('property', 'og:url', canonicalUrl);
     upsertMeta('property', 'og:image', ogImage);
+    upsertMeta('property', 'og:image:width', '1200');
+    upsertMeta('property', 'og:image:height', '630');
     upsertMeta('property', 'og:image:alt', ogImageAlt);
 
     // Twitter / X

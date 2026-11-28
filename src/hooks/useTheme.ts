@@ -28,6 +28,16 @@ export function useTheme() {
       root.classList.remove('dark');
     }
 
+    const themeColorMeta = document.head.querySelector<HTMLMetaElement>(
+      'meta[name="theme-color"]'
+    );
+    if (themeColorMeta) {
+      themeColorMeta.setAttribute(
+        'content',
+        theme === 'dark' ? '#0D0B14' : '#FAFAFC'
+      );
+    }
+
     try {
       window.localStorage.setItem(STORAGE_KEY, theme);
     } catch {

@@ -59,7 +59,7 @@ export function HighlightedPromptText({
           return (
             <span
               key={idx}
-              className="rounded bg-[#EDE9FE] px-1 py-0.5 font-mono text-[0.9em] font-medium text-[#6D28D9] dark:bg-[#8B5CF6]/20 dark:text-[#C4B5FD]"
+              className="rounded bg-[#EDE9FE] px-1 py-0.5 font-medium text-[#6D28D9] dark:bg-[#8B5CF6]/20 dark:text-[#C4B5FD]"
             >
               {part}
             </span>
@@ -187,11 +187,17 @@ export function PromptCard({
           {item.descricao}
         </p>
 
-        {/* Compact Scrollable Prompt Preview */}
-        <div className="mt-2 h-[68px] overflow-y-auto code-scroll whitespace-pre-line rounded-lg border border-[#E4E4E7]/90 bg-[#FAFAFC] px-2.5 py-1.5 text-[11px] leading-[1.42] text-[#27272A] dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#D4D4D8]">
-          <HighlightedPromptText
-            text={item.prompt}
-            allowedVariables={item.variaveis}
+        {/* Non-scrolling 4-Line Prompt Preview with Soft Bottom Fade */}
+        <div className="relative mt-2 overflow-hidden rounded-lg border border-[#E4E4E7]/90 bg-[#FAFAFC] px-2.5 py-2 font-sans text-[11.5px] leading-[1.45] text-[#3F3F46] dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#D4D4D8]">
+          <p className="line-clamp-4 whitespace-pre-line font-sans font-normal">
+            <HighlightedPromptText
+              text={item.prompt}
+              allowedVariables={item.variaveis}
+            />
+          </p>
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-5 bg-gradient-to-t from-[#FAFAFC] via-[#FAFAFC]/75 to-transparent dark:from-[#0D0B14] dark:via-[#0D0B14]/75"
           />
         </div>
       </div>
@@ -221,16 +227,14 @@ export function PromptCard({
             )}
           </button>
 
-          {variableCount > 0 && (
-            <button
-              type="button"
-              onClick={() => onCustomize(item)}
-              className="inline-flex h-7 items-center gap-1 rounded-md border border-[#E4E4E7] bg-[#FFFFFF] px-2 text-[11px] font-medium text-[#18181B] transition-colors duration-150 hover:border-[#7C3AED]/60 hover:text-[#7C3AED] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#7C3AED] dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#C4B5FD] whitespace-nowrap shrink-0 cursor-pointer"
-            >
-              <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
-              <span>Personalizar</span>
-            </button>
-          )}
+          <button
+            type="button"
+            onClick={() => onCustomize(item)}
+            className="inline-flex h-7 items-center gap-1 rounded-md border border-[#E4E4E7] bg-[#FFFFFF] px-2 text-[11px] font-medium text-[#18181B] transition-colors duration-150 hover:border-[#7C3AED]/60 hover:text-[#7C3AED] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#7C3AED] dark:border-[#2A243D] dark:bg-[#0D0B14] dark:text-[#F3F4F6] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#C4B5FD] whitespace-nowrap shrink-0 cursor-pointer"
+          >
+            <SlidersHorizontal className="h-3 w-3" aria-hidden="true" />
+            <span>{variableCount > 0 ? 'Personalizar' : 'Ver completo'}</span>
+          </button>
         </div>
 
         <a

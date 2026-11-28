@@ -41,10 +41,10 @@ export function Header({
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-2 px-3 sm:gap-6 sm:px-6 md:gap-8">
         {/* Zone 1: Brand Logo & Wordmark */}
         <a
-          href="/home"
+          href="/"
           onClick={(e) => {
             e.preventDefault();
-            handleNav('/home');
+            handleNav('/');
           }}
           translate="no"
           className="notranslate inline-flex min-w-0 items-center gap-1.5 font-display text-lg font-bold tracking-tight text-[#18181B] transition-opacity hover:opacity-85 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7C3AED] sm:gap-2.5 sm:text-xl dark:text-[#F3F4F6] dark:focus-visible:outline-[#8B5CF6] whitespace-nowrap shrink-0"
@@ -72,11 +72,11 @@ export function Header({
           className="hidden md:flex items-center gap-7 text-sm font-medium"
         >
           <a
-            href="/home"
+            href="/"
             data-active={isTutorialsActive ? 'true' : undefined}
             onClick={(e) => {
               e.preventDefault();
-              handleNav('/home');
+              handleNav('/');
             }}
             className={`nav-link-underline whitespace-nowrap shrink-0 transition-colors duration-150 ${
               isTutorialsActive
@@ -199,10 +199,10 @@ export function Header({
         >
           <div className="flex flex-col gap-1">
             <a
-              href="/home"
+              href="/"
               onClick={(e) => {
                 e.preventDefault();
-                handleNav('/home');
+                handleNav('/');
               }}
               className={`rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
                 isTutorialsActive

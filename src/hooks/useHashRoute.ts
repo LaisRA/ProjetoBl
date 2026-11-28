@@ -10,7 +10,7 @@ export type AppRoute =
 function normalizeTargetPath(rawTarget: string): string {
   const withoutHash = rawTarget.replace(/^#/, '').trim();
   if (!withoutHash || withoutHash === '/' || withoutHash === 'home' || withoutHash === '/home') {
-    return '/home';
+    return '/';
   }
   return withoutHash.startsWith('/') ? withoutHash : `/${withoutHash}`;
 }
@@ -74,7 +74,7 @@ function parseLocationPath(pathname: string, search = ''): AppRoute {
 function getCanonicalPathForRoute(route: AppRoute): string {
   switch (route.view) {
     case 'home':
-      return '/home';
+      return '/';
     case 'prompts':
       return route.promptId
         ? `/prompts/${encodeURIComponent(route.promptId)}`
@@ -93,7 +93,7 @@ function resolveInitialRoute(): AppRoute {
     return { view: 'home' };
   }
 
-  // Gracefully migrate legacy hash URLs (e.g. /#/prompts -> /prompts, /#/ -> /home)
+  // Gracefully migrate legacy hash URLs (e.g. /#/prompts -> /prompts, /#/ -> /)
   const rawHash = window.location.hash.replace(/^#/, '').trim();
   if (rawHash.startsWith('/')) {
     const [hashPath, hashQuery = ''] = rawHash.split('?');
@@ -107,21 +107,10 @@ function resolveInitialRoute(): AppRoute {
     return parsed;
   }
 
-  const parsed = parseLocationPath(
+  return parseLocationPath(
     window.location.pathname,
     window.location.search
   );
-
-  // Normalize root "/" to "/home" cleanly without adding a history entry
-  if (window.location.pathname === '/' || window.location.pathname === '') {
-    try {
-      window.history.replaceState(null, '', '/home');
-    } catch {
-      // Ignore history errors in restricted sandboxes
-    }
-  }
-
-  return parsed;
 }
 
 export function useHashRoute() {

@@ -115,19 +115,19 @@ export default function App() {
 
       <main className="flex-1">
         {route.view === 'home' && (
-          <div className="mx-auto max-w-5xl px-4 pt-12 pb-8 sm:px-6 sm:pt-16">
+          <div className="mx-auto max-w-5xl px-4 pt-5 pb-8 sm:px-6 sm:pt-14">
             {/* Lean Editorial Hero */}
             <section className="max-w-2xl">
-              <p className="hero-enter hero-delay-1 text-xs sm:text-sm font-medium text-[#7C3AED] dark:text-[#C4B5FD]">
+              <p className="hero-enter hero-delay-1 text-[11px] sm:text-sm font-medium text-[#7C3AED] dark:text-[#C4B5FD]">
                 Ecossistema Google · IA Aplicada · Finanças &amp; Vendas
               </p>
-              <h1 className="hero-enter hero-delay-2 mt-3 font-display text-3xl sm:text-5xl font-bold leading-[1.12] tracking-tight text-[#18181B] dark:text-[#F3F4F6]">
+              <h1 className="hero-enter hero-delay-2 mt-1.5 sm:mt-3 font-display text-2xl sm:text-5xl font-bold leading-[1.14] sm:leading-[1.12] tracking-tight text-[#18181B] dark:text-[#F3F4F6]">
                 Tutoriais práticos de{' '}
                 <span className="text-gradient-animated">
                   IA, Gestão Financeira e Automação.
                 </span>
               </h1>
-              <p className="hero-enter hero-delay-3 mt-4 text-base sm:text-lg leading-relaxed text-[#52525B] dark:text-[#9CA3AF]">
+              <p className="hero-enter hero-delay-3 mt-2 sm:mt-4 text-sm sm:text-lg leading-relaxed text-[#52525B] dark:text-[#9CA3AF]">
                 Guias diretos ao ponto com fórmulas, prompts validados e scripts
                 prontos para copiar no Google Sheets, Docs, Forms, Gmail e
                 Gemini.
@@ -137,7 +137,7 @@ export default function App() {
             {/* Search & Category Controls */}
             <section
               aria-label="Busca e filtros de artigos"
-              className="hero-enter hero-delay-4 mt-10 flex flex-col gap-4 border-y border-[#E4E4E7] py-6 dark:border-[#2A243D]"
+              className="hero-enter hero-delay-4 mt-5 sm:mt-9 flex flex-col gap-3 sm:gap-4 border-y border-[#E4E4E7] py-3.5 sm:py-5 dark:border-[#2A243D]"
             >
               {/* Search Bar */}
               <div className="relative">
@@ -149,9 +149,9 @@ export default function App() {
                   type="search"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Buscar por título, fórmula, Apps Script, Gemini, CRM..."
+                  placeholder="Buscar tutorial, fórmula ou script..."
                   aria-label="Buscar tutoriais por título ou palavra-chave"
-                  className="h-11 w-full rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] pr-10 pl-10 text-sm text-[#18181B] placeholder:text-[#52525B]/75 transition-colors focus:border-[#7C3AED] focus:outline-none dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/75 dark:focus:border-[#8B5CF6]"
+                  className="h-10 sm:h-11 w-full rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] pr-10 pl-10 text-sm text-[#18181B] placeholder:text-[#52525B]/75 transition-colors focus:border-[#7C3AED] focus:outline-none dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#F3F4F6] dark:placeholder:text-[#9CA3AF]/75 dark:focus:border-[#8B5CF6]"
                 />
                 {searchQuery && (
                   <button
@@ -166,11 +166,11 @@ export default function App() {
               </div>
 
               {/* Category Filter Buttons & Count */}
-              <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-3">
                 <div
                   role="tablist"
                   aria-label="Filtrar artigos por categoria"
-                  className="flex flex-wrap items-center gap-2"
+                  className="no-scrollbar flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:gap-2 sm:overflow-visible sm:pb-0"
                 >
                   {(['Todos', ...CATEGORIAS] as const).map((categoria) => {
                     const isActive = selectedCategory === categoria;
@@ -181,7 +181,7 @@ export default function App() {
                         role="tab"
                         aria-selected={isActive}
                         onClick={() => setSelectedCategory(categoria)}
-                        className={`h-9 rounded-lg px-3.5 text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
+                        className={`h-8 sm:h-9 rounded-lg px-3 sm:px-3.5 text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                           isActive
                             ? 'bg-[#7C3AED] text-white dark:bg-[#8B5CF6]'
                             : 'border border-[#E4E4E7] bg-[#FFFFFF] text-[#52525B] hover:border-[#7C3AED]/50 hover:text-[#18181B] dark:border-[#2A243D] dark:bg-[#161321] dark:text-[#9CA3AF] dark:hover:border-[#8B5CF6]/60 dark:hover:text-[#F3F4F6]'
@@ -203,7 +203,7 @@ export default function App() {
             </section>
 
             {/* Articles Responsive Grid */}
-            <section aria-label="Lista de tutoriais" className="mt-8">
+            <section aria-label="Lista de tutoriais" className="mt-5 sm:mt-8">
               {filteredPosts.length > 0 ? (
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                   {filteredPosts.map((post, index) => (
@@ -242,7 +242,7 @@ export default function App() {
             <ArticleView
               post={activePost}
               allPosts={posts}
-              onBack={() => navigate('/home')}
+              onBack={() => navigate('/')}
               onOpenPost={openPost}
             />
           ) : (
@@ -256,7 +256,7 @@ export default function App() {
               </p>
               <button
                 type="button"
-                onClick={() => navigate('/home')}
+                onClick={() => navigate('/')}
                 className="mt-6 inline-flex h-10 items-center gap-2 rounded-lg bg-[#7C3AED] px-4 text-sm font-medium text-white transition-colors hover:bg-[#6D28D9] dark:bg-[#8B5CF6] dark:hover:bg-[#7C3AED] cursor-pointer"
               >
                 <ArrowLeft className="h-4 w-4" aria-hidden="true" />
@@ -268,18 +268,18 @@ export default function App() {
         {route.view === 'prompts' && (
           <PromptsHubView
             sharedPromptId={route.promptId}
-            onBack={() => navigate('/home')}
+            onBack={() => navigate('/')}
             onClearSharedPrompt={() => navigate('/prompts')}
           />
         )}
 
         {route.view === 'about' && (
-          <AboutView onBack={() => navigate('/home')} />
+          <AboutView onBack={() => navigate('/')} />
         )}
 
         {route.view === 'privacy' && (
           <PrivacyView
-            onBack={() => navigate('/home')}
+            onBack={() => navigate('/')}
             onResetCookies={() => setCookieResetSignal((n) => n + 1)}
           />
         )}

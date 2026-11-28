@@ -65,10 +65,10 @@ export function Footer({ onNavigate }: FooterProps) {
         <div className="flex flex-col items-start justify-between gap-4 border-t border-[#E4E4E7] pt-6 sm:flex-row sm:items-center dark:border-[#2A243D]">
           <div className="flex items-center gap-3">
             <a
-              href="/home"
+              href="/"
               onClick={(e) => {
                 e.preventDefault();
-                onNavigate('/home');
+                onNavigate('/');
               }}
               aria-label="Lais Raniele — Início"
               className="inline-flex h-8 w-8 shrink-0 items-center justify-center transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7C3AED] dark:focus-visible:outline-[#8B5CF6]"

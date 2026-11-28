@@ -288,6 +288,16 @@ html.theme-transitioning *::after {
   background-color: rgba(139, 92, 246, 0.28);
 }
 
+/* Hide scrollbars on mobile horizontal filter strips */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* ============================================================================
  * ACCESSIBILITY: REDUCED MOTION
  * ============================================================================ */

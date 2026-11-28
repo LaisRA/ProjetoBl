@@ -12,15 +12,16 @@ export function ArticleCard({ post, onOpen, revealDelay }: ArticleCardProps) {
   const revealStyle = revealDelay
     ? ({ '--reveal-delay': revealDelay } as CSSProperties)
     : undefined;
+  const compactReadTime = post.tempoLeitura.replace(/\s*de leitura$/i, '');
 
   return (
     <article
       data-reveal=""
       style={revealStyle}
-      className="card-interactive group flex flex-col justify-between rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] p-6 dark:border-[#2A243D] dark:bg-[#161321]"
+      className="card-interactive group flex flex-col justify-between rounded-xl border border-[#E4E4E7] bg-[#FFFFFF] p-5 sm:p-6 dark:border-[#2A243D] dark:bg-[#161321]"
     >
       <div>
-        <div className="mb-4 flex items-center justify-between gap-3">
+        <div className="mb-3.5 sm:mb-4 flex items-center justify-between gap-3">
           <span className="inline-block rounded-md bg-[#EDE9FE] px-2.5 py-1 text-xs font-medium text-[#6D28D9] dark:bg-[#8B5CF6]/16 dark:text-[#C4B5FD] whitespace-nowrap">
             {post.categoria}
           </span>
@@ -45,16 +46,16 @@ export function ArticleCard({ post, onOpen, revealDelay }: ArticleCardProps) {
           </a>
         </h2>
 
-        <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-[#52525B] dark:text-[#9CA3AF]">
+        <p className="mt-2.5 sm:mt-3 line-clamp-3 text-sm sm:text-[15px] leading-relaxed text-[#52525B] dark:text-[#9CA3AF]">
           {post.resumo}
         </p>
       </div>
 
-      <div className="mt-6 flex items-center justify-between gap-4 border-t border-[#E4E4E7] pt-4 dark:border-[#2A243D]">
-        <div className="flex items-center gap-2 text-xs text-[#52525B] tabular-nums dark:text-[#9CA3AF]">
+      <div className="mt-5 sm:mt-6 flex items-center justify-between gap-3 border-t border-[#E4E4E7] pt-3.5 sm:pt-4 dark:border-[#2A243D]">
+        <div className="flex min-w-0 items-center gap-1.5 text-xs text-[#52525B] tabular-nums whitespace-nowrap dark:text-[#9CA3AF]">
           <span>{post.data}</span>
           <span aria-hidden="true">·</span>
-          <span>{post.tempoLeitura}</span>
+          <span>{compactReadTime}</span>
         </div>
 
         <button
