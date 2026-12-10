@@ -1,5 +1,243 @@
 [
  {
+  "slug": "google-antigravity-do-zero-ia-gratis-agentes",
+  "cat": "IA & Google",
+  "data": "2026-12-10",
+  "min": 5,
+  "titulo": "Como usar o Google Antigravity do zero: a IA grátis do Google que executa tarefas sozinha",
+  "resumo": "Aprenda a baixar o Google Antigravity, ativar o modo Knowledge Work no primeiro acesso, usar os atalhos / e @ e criar seu primeiro painel financeiro com um prompt pronto, sem escrever código.",
+  "youtubeId": "01HZ0akjQUQ",
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Sabe aquela rotina de abrir um chat de IA, copiar a resposta, colar numa planilha, voltar no chat e repetir tudo de novo? O **Google Antigravity** foi feito para acabar com isso. Ele é um aplicativo **gratuito** do Google onde agentes de IA executam tarefas de verdade no seu computador, se conectam ao seu Google Drive e às suas planilhas e criam ferramentas inteiras enquanto você só acompanha."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Assista ao vídeo acima para ver tudo funcionando e siga o passo a passo abaixo. No final tem um **prompt pronto** para você copiar, colar e criar sua primeira automação sem escrever uma linha de código."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Chat comum x Google Antigravity: o que muda?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Um chat tradicional, como o Gemini comum, responde com texto e para por aí. O Antigravity funciona como uma **central de agentes autônomos**: você descreve o que precisa em português e o agente monta um plano, pesquisa na web, organiza pastas e entrega a solução pronta na tela."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Chat comum:** você pergunta, ele responde, e o trabalho de colocar a resposta em prática continua sendo seu.",
+     "**Google Antigravity:** você pede o resultado, o agente planeja as etapas, executa e te mostra o que fez."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: como baixar e instalar grátis"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o navegador e entre na página oficial de download do Google Antigravity (o link está na descrição do vídeo).",
+     "Lá você vai ver duas opções: a versão **IDE**, pensada para desenvolvedores, e o **Antigravity App**. Para o dia a dia, baixe o **App**.",
+     "Escolha a versão do seu sistema: **Windows**, **Mac** ou **Linux**.",
+     "Instale (leva cerca de um minuto) e faça login com a sua **conta Google** normal."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: o segredo do modo Knowledge Work"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Muita gente acha que o Antigravity é só para programadores, mas repare neste detalhe logo no primeiro acesso: quando o aplicativo perguntar qual é a sua área, escolha **Knowledge Work**, o modo de trabalho e produtividade."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com ele, a tela inicial se adapta e o app já sugere conexões diretas com **Google Agenda**, **Google Drive**, apresentações e outros plugins. É isso que transforma o Antigravity em um assistente para a sua rotina, e não só uma ferramenta de código."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: os dois atalhos mágicos do chat (/ e @)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Digitando **barra** (`/`) no chat, você aciona comandos inteligentes:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "`/plan`: mostra o plano para você revisar **antes** de o agente executar qualquer coisa.",
+     "`/browser`: o agente navega em sites por você.",
+     "`/schedule`: agenda tarefas automáticas ao longo da semana."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Já digitando **arroba** (`@`), você anexa arquivos, pastas ou ferramentas do Google direto no seu pedido. Assim o agente sabe exatamente com o que trabalhar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Dica: comece sempre pelo /plan",
+    "texto": "Nas primeiras vezes, use o `/plan` antes de deixar o agente executar. Você vê cada etapa que ele pretende seguir e pode corrigir o pedido antes que ele mexa nos seus arquivos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: prompt pronto para criar seu painel financeiro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora o comando prático que eu prometi no vídeo. Crie uma **nova conversa** no Antigravity, copie o prompt abaixo e cole no chat:"
+   },
+   {
+    "tipo": "codigo",
+    "linguagem": "Prompt Antigravity",
+    "titulo": "Painel financeiro pessoal + Google Planilhas",
+    "conteudo": "Crie um painel financeiro pessoal interativo em português, com resumo mensal por categoria, gráfico visual limpo, metas de economia e opção de exportar os dados prontos para o Google Planilhas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em segundos, o agente cria as etapas, monta o painel completo e já abre funcionando para você usar. **Zero programação.**"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Próximo passo: vídeos com o Google Flow usando 0 créditos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer ir além? Dá para conectar o **Google Flow** dentro do Antigravity e criar vídeos completos usando zero créditos de vídeo. Eu mostro o passo a passo no post [Como criar vídeos no Google Flow com 0 créditos usando o Google Antigravity](https://laisraniele.com.br/artigo/google-flow-videos-zero-creditos-antigravity/)."
+   }
+  ]
+ },
+ {
+  "slug": "google-flow-videos-zero-creditos-antigravity",
+  "cat": "IA & Google",
+  "data": "2026-12-04",
+  "min": 6,
+  "titulo": "Como criar vídeos no Google Flow com 0 créditos usando o Google Antigravity",
+  "resumo": "Monte vídeos verticais completos para TikTok, Reels e Shorts, com imagem, narração, trilha e legenda, conectando o Google Antigravity ao Google Flow e sem gastar créditos de vídeo.",
+  "youtubeId": "KxLMTei_rCU",
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Muita gente torra todos os créditos do Google Flow em poucos minutos tentando gerar um vídeo pronto. Neste tutorial eu mostro o jeito que encontrei de montar um **vídeo vertical completo**, com imagem cinematográfica, narração, trilha e legenda, **sem gastar créditos de vídeo**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Assista ao vídeo acima para ver o resultado final e siga o passo a passo abaixo. Você não precisa saber programar e não precisa abrir nenhum editor de vídeo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você vai usar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Google Antigravity:** o aplicativo gratuito do Google em que a IA trabalha direto nas pastas do seu computador. Se ainda não instalou, veja o post [Como usar o Google Antigravity do zero](https://laisraniele.com.br/artigo/google-antigravity-do-zero-ia-gratis-agentes/).",
+     "**Google Flow (via MCP):** é onde as imagens das cenas são geradas.",
+     "**Gemini:** para quebrar o pedido em blocos curtos.",
+     "**Edge TTS, Faster-Whisper e FFmpeg:** ferramentas gratuitas que o próprio Antigravity instala para fazer a narração, a legenda e o movimento das cenas."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "1. Conecte o MCP do Google Flow no Antigravity"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com o Antigravity instalado e logado na sua conta Google, peça para ele **conectar o MCP do Google Flow**. Pense no MCP como uma **ponte** que deixa o Antigravity controlar o Flow por você. No meu teste, ele confirmou a conta e o formato **vertical 9:16** antes de começar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2. O erro que faz todo mundo desistir (e como evitar)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se você joga um pedido gigante de uma vez só, a IA se perde, mistura os estilos e ainda pode gastar seus créditos sem querer. O segredo é trabalhar com a **tela dividida**: de um lado o **Gemini**, do outro o **Antigravity**."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Peça para o Gemini quebrar todo o projeto em **blocos curtos**.",
+     "Passe os blocos **um por um** para o Antigravity, esperando cada um terminar.",
+     "No **primeiro bloco**, peça para o Antigravity criar um **arquivo de regras**, como se fosse o manual do projeto. Assim ele nunca esquece o estilo visual e nunca tenta gerar vídeo pago."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Um exemplo de primeiro bloco para você adaptar ao seu nicho:"
+   },
+   {
+    "tipo": "codigo",
+    "linguagem": "Prompt Antigravity",
+    "titulo": "Bloco 1: arquivo de regras do projeto",
+    "conteudo": "Crie nesta pasta um arquivo de regras para o projeto de vídeos verticais. Regras:\n1. Formato sempre vertical 9:16.\n2. Estilo visual: [DESCREVA SEU ESTILO, EX: CINEMATOGRÁFICO, LUZ SUAVE, TONS QUENTES].\n3. Use o Google Flow só para gerar IMAGENS. Nunca gere vídeo e nunca use recursos que gastem créditos de vídeo.\n4. Salve cada arquivo numerado (cena_01, cena_02...) dentro desta pasta.\n5. Antes de qualquer etapa nova, releia este arquivo de regras.\nConfirme quando o arquivo estiver salvo e não faça mais nada por enquanto."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Quer a minha estrutura de blocos completa?",
+    "texto": "A estrutura de prompts em blocos que eu usei no Gemini está no link da descrição do vídeo. É só copiar e trocar o tema."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3. Resolvendo erros sem programar + narração grátis"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na hora de rodar o teste, apareceu um erro de **ferramenta faltando no computador**. É aqui que muita gente trava, mas você não precisa saber programar: eu só avisei o Antigravity do erro e ele mesmo resolveu."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na sequência, ele montou o **roteiro em 6 cenas** e já gravou a **narração em português** usando o **Edge TTS**, que é gratuito. No resumo da tela: créditos gastos, **zero**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4. Gere as 6 cenas verticais de uma vez no Google Flow"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Essa é a parte que economiza horas. Em vez de você gerar uma imagem, baixar, renomear e repetir seis vezes, o Antigravity dispara **as seis cenas verticais de uma vez** no Google Flow. Em poucos minutos todas caem **organizadas e numeradas** dentro da pasta."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5. Legenda automática e movimento sem editor de vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Imagem parada não segura ninguém no TikTok ou no Shorts. E é aqui que está o segredo para não gastar créditos de vídeo: em vez de gerar vídeo no Flow, você pede para o Antigravity:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Instalar o **Whisper** (Faster-Whisper) para criar a **legenda sincronizada** com a narração.",
+     "Usar o **FFmpeg** para aplicar um **movimento suave de câmera** em cada cena e colocar uma **trilha de fundo**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele edita e renderiza o arquivo final sozinho, sem você abrir um editor de vídeo. O vídeo pronto sai direto na pasta, e você pode ver o resultado completo no vídeo acima."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "6. Reutilize o sistema e produza em escala"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O melhor de tudo: depois da primeira vez, o sistema fica **pronto no seu computador**. Da próxima vez você não configura nada do zero, é só trocar a ideia do roteiro e rodar de novo para produzir **vários vídeos na semana**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Me conta nos comentários do vídeo qual tipo de vídeo ou nicho você quer automatizar primeiro!"
+   }
+  ]
+ },
+ {
   "slug": "planilhalab-app-gratuito-estudar-excel-offline",
   "cat": "Gestão Financeira",
   "data": "2026-11-26",
