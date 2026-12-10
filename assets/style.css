@@ -103,6 +103,7 @@ img{max-width:100%;height:auto}
 .cab-pagina .container{padding-top:64px;padding-bottom:56px}
 .cab-pagina h1{margin:0;font-size:clamp(36px,5vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.035em}
 .cab-pagina p{margin:14px 0 0;color:var(--texto2);font-size:18px;max-width:640px}
+.cab-pagina p.eyebrow{margin:0 0 10px;color:var(--vinho);font-size:13px}
 
 /* Artigo */
 .artigo{max-width:760px;margin:0 auto;padding:48px 24px 0}
