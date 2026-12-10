@@ -30,11 +30,13 @@ import re
 
 def rico(texto):
     """**negrito**, `código` e [rótulo](https://...) com o resto escapado."""
-    partes = re.split(r"(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\(https?://[^)\s]+\))", texto)
+    partes = re.split(r"(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\(https?://[^)\s]+\)|(?<![\w*])\*[^*\s][^*]*?\*(?![\w*]))", texto)
     saida = []
     for s in partes:
         if s.startswith("**") and s.endswith("**") and len(s) > 4:
-            saida.append(f"<strong>{e(s[2:-2])}</strong>")
+            saida.append(f"<strong>{rico(s[2:-2])}</strong>")
+        elif s.startswith("*") and s.endswith("*") and len(s) > 2 and not s.startswith("**"):
+            saida.append(f"<em>{rico(s[1:-1])}</em>")
         elif s.startswith("`") and s.endswith("`") and len(s) > 2:
             saida.append(f'<code translate="no">{e(s[1:-1])}</code>')
         else:
