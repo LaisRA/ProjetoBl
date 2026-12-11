@@ -336,3 +336,8 @@ img{max-width:100%;height:auto}
 
 .card-notion .icone-notion{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--bruma);font-size:24px;line-height:1;align-self:flex-start}
 .nota-notion{margin:-8px 0 24px;color:var(--texto2);font-size:15px;max-width:640px}
+
+/* Links para as páginas de tema do blog */
+.temas{margin:4px 0 28px;font-size:15px;color:var(--texto2)}
+.temas a{font-weight:600}
+.cab-pagina .trilha{margin-bottom:18px}

@@ -17,6 +17,25 @@ YOUTUBE = "https://www.youtube.com/@laisranieletech"
 INSTAGRAM = "https://www.instagram.com/laisdeanjos/"
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 CATEGORIAS = ["Gestão Financeira", "Automação Comercial", "IA & Google", "Google Workspace"]
+# Página de cada categoria em /blog/<slug>/: endereço, título do Google, descrição e texto de abertura
+PAGINAS_CATEGORIA = {
+    "Gestão Financeira": ("gestao-financeira", "Planilhas de finanças pessoais e controle de gastos",
+                          "Tutoriais de gestão financeira no Google Planilhas: controle de gastos, contas a pagar, planilha financeira automática e IA para analisar seu dinheiro.",
+                          "Planilhas para organizar o dinheiro da casa e do negócio: controle de gastos, contas a pagar, planilhas automáticas e IA para mostrar onde cortar."),
+    "Automação Comercial": ("automacao-comercial", "Automação para vendas e pequenos negócios com Google",
+                            "Tutoriais de automação comercial com ferramentas Google: formulário de pedidos, CRM no Google Sheets, propostas em PDF, Gems e Google Trends.",
+                            "Ferramentas grátis do Google para vender mais e perder menos tempo: pedidos, CRM, propostas automáticas, atendimento com IA e pesquisa de demanda."),
+    "IA & Google": ("ia-e-google", "Gemini e IA do Google: tutoriais passo a passo",
+                    "Tutoriais de Gemini e das IAs do Google em português: currículo, apresentações, mensagens, Antigravity, Google Flow e Gemini nas Planilhas.",
+                    "Como usar o Gemini e as outras IAs do Google no dia a dia, com pedidos prontos para copiar: currículo, apresentações, mensagens, vídeos e planilhas."),
+    "Google Workspace": ("google-workspace", "Google Planilhas, Docs, Drive e Gmail: tutoriais",
+                         "Tutoriais de Google Planilhas, Google Docs, Drive e Gmail para iniciantes: lista suspensa, sumário automático, recuperar arquivos, assinatura e mais.",
+                         "O básico bem explicado de Google Planilhas, Docs, Drive e Gmail: fórmulas, sumário, recuperar arquivos, liberar espaço, assinatura e e-mail profissional."),
+}
+
+
+def url_categoria(cat):
+    return f"/blog/{PAGINAS_CATEGORIA[cat][0]}/"
 
 e = html.escape
 
@@ -100,12 +119,24 @@ ICONE_LUA = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke=
 SETA = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 
 
-def og_imagem(imagem=None):
-    if not imagem and (RAIZ / "assets" / "og-image.jpg").exists():
-        imagem = f"{SITE}/assets/og-image.jpg"
-    if imagem:
-        return f'<meta property="og:image" content="{e(imagem)}">\n<meta name="twitter:card" content="summary_large_image">\n'
-    return ""
+def capa_og(slug=None):
+    """Imagem de compartilhamento: a capa do post (assets/og/<slug>.jpg) ou a capa geral do site."""
+    for nome in ([f"og/{slug}.jpg"] if slug else []) + ["og/site.jpg", "og-image.jpg"]:
+        if (RAIZ / "assets" / nome).exists():
+            return f"{SITE}/assets/{nome}"
+    return None
+
+
+def og_imagem(imagem=None, alt=""):
+    imagem = imagem or capa_og()
+    if not imagem:
+        return ""
+    tags = f'<meta property="og:image" content="{e(imagem)}">\n'
+    if "/assets/og/" in imagem:
+        tags += '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+    if alt:
+        tags += f'<meta property="og:image:alt" content="{e(alt)}">\n'
+    return tags + '<meta name="twitter:card" content="summary_large_image">\n'
 
 
 def json_ld(dados):
@@ -125,7 +156,7 @@ AUTORA = {
 }
 
 
-def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", imagem=None, dados=None, extra=""):
+def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", imagem=None, dados=None, extra="", robots=None):
     url = SITE + caminho
     def item(href, nome, chave):
         cur = ' aria-current="page"' if atual == chave else ""
@@ -139,14 +170,14 @@ def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", image
 <meta name="description" content="{e(descricao)}">
 <meta name="author" content="Lais Raniele">
 <meta name="theme-color" content="#F8F7F5">
-<link rel="canonical" href="{url}">
+{f'<meta name="robots" content="{robots}">' if robots else f'<meta name="robots" content="max-image-preview:large">{chr(10)}<link rel="canonical" href="{url}">'}
 <meta property="og:type" content="{tipo}">
 <meta property="og:site_name" content="Lais Raniele">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(descricao)}">
 <meta property="og:url" content="{url}">
-{og_imagem(imagem)}{extra}{"".join(json_ld(d) for d in (dados or []))}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+{og_imagem(imagem, titulo)}{extra}{"".join(json_ld(d) for d in (dados or []))}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <script>if(location.hash.indexOf('#/')===0){{location.replace(location.hash.slice(1)||'/')}}document.documentElement.classList.add('js');try{{var t=localStorage.getItem('tema');if(t==='escuro'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-tema','escuro')}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -197,6 +228,12 @@ def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", image
 </body>
 </html>
 """
+
+
+def titulo_google(p):
+    """Título da aba e do Google: curto (o Google corta perto de 60 letras). O título grande do post continua o mesmo."""
+    base = p.get("tituloSeo") or p["titulo"]
+    return f"{base} | Lais Raniele" if len(base) <= 45 else base
 
 
 def card_post(p, com_resumo=False):
@@ -312,14 +349,49 @@ def blog(posts):
 <input type="search" data-busca placeholder="Buscar tutorial, fórmula ou script" aria-label="Buscar posts"></label>
 <div class="cats" role="group" aria-label="Filtrar por categoria">{botoes}</div>
 </div>
+<nav class="temas" aria-label="Temas do blog">Ver por tema: {" · ".join(f'<a href="{url_categoria(c)}">{e(c)}</a>' for c in CATEGORIAS)}</nav>
 <p class="contagem" data-contagem aria-live="polite"></p>
 <div class="posts" data-lista-posts data-sequencia>
 {cards}
 </div>
 <p class="vazio" data-vazio hidden>Nenhum post encontrado. Tente outra palavra.</p>
 </section>"""
-    return pagina("Blog | Lais Raniele", "Todos os tutoriais de IA, gestão financeira e automação comercial com ferramentas Google.",
-                  "/blog/", conteudo, "blog")
+    return pagina("Blog de tutoriais: Google Planilhas, Gemini e IA | Lais Raniele",
+                  "Tutoriais passo a passo de Google Planilhas, Docs, Drive, Gmail e Gemini para iniciantes, com fórmulas, prompts e scripts prontos para copiar.",
+                  "/blog/", conteudo, "blog", dados=[lista_ld("Blog Lais Raniele", "/blog/", posts)])
+
+
+def lista_ld(nome, caminho, posts):
+    return {"@context": "https://schema.org", "@type": "CollectionPage", "name": nome, "url": SITE + caminho, "inLanguage": "pt-BR",
+            "mainEntity": {"@type": "ItemList", "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "url": f"{SITE}/artigo/{p['slug']}/", "name": p["titulo"]} for i, p in enumerate(posts)]}}
+
+
+def pagina_categoria(cat, posts):
+    slug, titulo, descricao, intro = PAGINAS_CATEGORIA[cat]
+    dela = [p for p in posts if p["cat"] == cat]
+    cards = "\n".join(card_post(p, True) for p in dela)
+    outras = " · ".join(f'<a href="{url_categoria(c)}">{e(c)}</a>' for c in CATEGORIAS if c != cat)
+    conteudo = f"""<section class="cab-pagina grade" style="border-top:1px solid var(--grade);border-bottom:1px solid var(--grade)">
+<div class="container entra">
+<nav class="trilha" aria-label="Você está em"><a href="/">Início</a> › <a href="/blog/">Blog</a> › <span>{e(cat)}</span></nav>
+<p class="eyebrow">{len(dela)} tutoriais</p>
+<h1>{e(cat)}</h1>
+<p>{e(intro)}</p>
+</div>
+</section>
+<section class="container">
+<div class="posts" data-sequencia>
+{cards}
+</div>
+<nav class="temas" aria-label="Outros temas">Outros temas: {outras} · <a href="/blog/">Todos os posts</a></nav>
+</section>"""
+    caminho = url_categoria(cat)
+    migalhas = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Início", "item": f"{SITE}/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"},
+        {"@type": "ListItem", "position": 3, "name": cat, "item": SITE + caminho}]}
+    return pagina(titulo if len(titulo) > 45 else f"{titulo} | Lais Raniele", descricao, caminho, conteudo, "blog", dados=[lista_ld(cat, caminho, dela), migalhas])
 
 
 def ancora(texto):
@@ -402,7 +474,7 @@ def artigo(p, anterior, proximo, posts=()):
         datas += f' · atualizado em <time datetime="{atualizado}">{data_br(atualizado)}</time>'
     conteudo = f"""<div class="progresso" aria-hidden="true"></div>
 <article class="artigo">
-<nav class="trilha" aria-label="Você está em"><a href="/">Início</a> › <a href="/blog/">Blog</a> › <span>{e(p['cat'])}</span></nav>
+<nav class="trilha" aria-label="Você está em"><a href="/">Início</a> › <a href="/blog/">Blog</a> › <a href="{url_categoria(p['cat'])}">{e(p['cat'])}</a></nav>
 <span class="etiqueta">{e(p['cat'])}</span>
 <h1>{e(p['titulo'])}</h1>
 <p class="resumo">{e(p['resumo'])}</p>
@@ -419,7 +491,8 @@ def artigo(p, anterior, proximo, posts=()):
 {relacionados(p, posts)}
 {nav}
 </article>"""
-    imagem = miniatura_video(vid) if vid else f"{SITE}/assets/og-image.jpg"
+    imagem = capa_og(p["slug"]) or (miniatura_video(vid) if vid else None)
+    imagens = [i for i in (imagem, miniatura_video(vid) if vid else None) if i]
     post_ld = {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
@@ -432,7 +505,7 @@ def artigo(p, anterior, proximo, posts=()):
         "publisher": {"@type": "Person", "@id": f"{SITE}/#lais", "name": "Lais Raniele", "url": f"{SITE}/sobre/"},
         "mainEntityOfPage": url,
         "url": url,
-        "image": imagem,
+        "image": imagens,
         "articleSection": p["cat"],
     }
     if p.get("palavras"):
@@ -443,7 +516,8 @@ def artigo(p, anterior, proximo, posts=()):
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Início", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"},
-            {"@type": "ListItem", "position": 3, "name": p["titulo"], "item": url},
+            {"@type": "ListItem", "position": 3, "name": p["cat"], "item": SITE + url_categoria(p["cat"])},
+            {"@type": "ListItem", "position": 4, "name": p["titulo"], "item": url},
         ],
     }]
     if vid:
@@ -469,7 +543,7 @@ def artigo(p, anterior, proximo, posts=()):
     extra = (f'<meta property="article:published_time" content="{iso(p["data"])}">\n'
              f'<meta property="article:modified_time" content="{iso(atualizado)}">\n'
              '<meta property="article:author" content="Lais Raniele">\n')
-    return pagina(f"{p['titulo']} | Lais Raniele", p["resumo"], f"/artigo/{p['slug']}/", conteudo, "blog",
+    return pagina(titulo_google(p), p.get("descricaoSeo") or p["resumo"], f"/artigo/{p['slug']}/", conteudo, "blog",
                   tipo="article", imagem=imagem, dados=dados, extra=extra)
 
 
@@ -569,7 +643,7 @@ def nao_encontrada():
 <script>if(location.pathname.indexOf('/prompts/')===0||location.pathname.indexOf('/hub-de-prompts/')===0)location.replace('/blog/')</script>
 <div class="acoes" style="justify-content:center"><a class="btn btn-principal" href="/blog/">Ir para o blog</a><a class="btn btn-secundario" href="/">Início</a></div>
 </div></section>"""
-    return pagina("Página não encontrada | Lais Raniele", "Página não encontrada.", "/404.html", conteudo)
+    return pagina("Página não encontrada | Lais Raniele", "Página não encontrada.", "/404.html", conteudo, robots="noindex")
 
 
 # Endereços do site antigo que continuam funcionando
@@ -621,6 +695,9 @@ def main():
     gravar("planilhas-e-modelos-gratis/index.html", paginas_extra.hub(pagina, SITE))
     for caminho, html_planilha, _ in paginas_planilha:
         gravar(caminho, html_planilha)
+    for cat in CATEGORIAS:
+        if any(p["cat"] == cat for p in posts):
+            gravar(url_categoria(cat).strip("/") + "/index.html", pagina_categoria(cat, posts))
     gravar("privacidade/index.html", privacidade())
     gravar("404.html", nao_encontrada())
     for antigo, novo in REDIRECIONA.items():
@@ -630,7 +707,8 @@ def main():
         proximo = posts[i - 1] if i > 0 else None
         gravar(f"artigo/{p['slug']}/index.html", artigo(p, anterior, proximo, posts))
     recente = max((p.get("atualizado") or p["data"]) for p in posts) if posts else None
-    urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/planilhas-e-modelos-gratis/", None), ("/sobre/", None), ("/privacidade/", None)] + [(u, None) for _, _, u in paginas_planilha] + [
+    urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/planilhas-e-modelos-gratis/", None), ("/sobre/", None), ("/privacidade/", None)] + [
+        (url_categoria(c), max(p.get("atualizado") or p["data"] for p in posts if p["cat"] == c)) for c in CATEGORIAS if any(p["cat"] == c for p in posts)] + [(u, None) for _, _, u in paginas_planilha] + [
         (f"/artigo/{p['slug']}/", p.get("atualizado") or p["data"]) for p in posts]
     gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n")

@@ -144,7 +144,9 @@
     "tipo": "paragrafo",
     "texto": "Mande um e-mail de outro endereço para o seu e-mail novo. Chegou no Gmail? Está tudo certo. Agora aproveite e [crie a sua assinatura no Gmail com o logo da empresa](https://laisraniele.com.br/artigo/como-criar-assinatura-gmail-com-imagem/)."
    }
-  ]
+  ],
+  "tituloSeo": "E-mail com domínio próprio no Gmail: passo a passo",
+  "descricaoSeo": "Crie um e-mail com o nome da sua empresa no Gmail pelo Google Workspace: cadastro, verificação do domínio, criação dos e-mails e registro MX."
  },
  {
   "slug": "como-recuperar-arquivos-excluidos-google-drive",
@@ -262,7 +264,9 @@
      "**Drive cheio?** Em vez de sair apagando tudo, veja [como liberar espaço no Google Drive e no Gmail sem perder nada](https://laisraniele.com.br/artigo/como-liberar-espaco-google-drive-gmail-sem-perder-nada/)."
     ]
    }
-  ]
+  ],
+  "tituloSeo": "Como recuperar arquivos excluídos do Google Drive",
+  "descricaoSeo": "Recupere arquivos apagados do Google Drive: onde procurar, como restaurar da lixeira, o que fazer depois dos 30 dias e como o administrador restaura."
  },
  {
   "slug": "como-liberar-espaco-google-drive-gmail-sem-perder-nada",
@@ -386,7 +390,9 @@
     "tipo": "paragrafo",
     "texto": "Apagou algo importante sem querer na limpeza? Veja [como recuperar arquivos excluídos do Google Drive](https://laisraniele.com.br/artigo/como-recuperar-arquivos-excluidos-google-drive/)."
    }
-  ]
+  ],
+  "tituloSeo": "Armazenamento do Google cheio? Como liberar espaço",
+  "descricaoSeo": "Os 15 GB grátis acabaram? Veja como liberar espaço no Gmail, no Drive e no Google Fotos sem perder nada, com pesquisas prontas para achar o que ocupa mais."
  },
  {
   "slug": "como-criar-assinatura-gmail-com-imagem",
@@ -521,7 +527,9 @@
     "tipo": "paragrafo",
     "texto": "Usa o Gmail para vender? Veja também [como escrever uma mensagem de cobrança educada com o Gemini](https://laisraniele.com.br/artigo/mensagem-de-cobranca-educada-gemini-google-docs/)."
    }
-  ]
+  ],
+  "tituloSeo": "Como criar assinatura no Gmail com imagem ou logo",
+  "descricaoSeo": "Crie e edite a assinatura do Gmail no computador, coloque sua foto ou o logo da empresa, use mais de uma assinatura e resolva o erro de assinatura longa."
  },
  {
   "slug": "gemini-google-planilhas-controle-de-gastos-sem-formulas",
@@ -661,7 +669,9 @@
     "tipo": "paragrafo",
     "texto": "Prefere uma planilha financeira completa, com abas para o ano todo? Veja [como criar uma planilha financeira automática para 2027](https://laisraniele.com.br/artigo/planilha-financeira-2027-google-sheets-automatica/). E se quiser que a IA classifique seus gastos direto nas células, leia sobre [a função IA do Gemini no Google Sheets](https://laisraniele.com.br/artigo/gemini-funcao-ai-google-sheets-financas-gratis/)."
    }
-  ]
+  ],
+  "tituloSeo": "Gemini no Google Planilhas: controle de gastos sem fórmulas",
+  "descricaoSeo": "Veja onde fica o Gemini no Google Planilhas e o pedido exato que monta sozinho um controle de gastos com total, resumo por categoria e gráfico."
  },
  {
   "slug": "curriculo-com-gemini-google-docs-passo-a-passo",
@@ -787,7 +797,9 @@
     "tipo": "paragrafo",
     "texto": "Vai precisar apresentar algum trabalho também? Veja [como criar uma apresentação com o Gemini no Google Slides](https://laisraniele.com.br/artigo/apresentacao-com-gemini-google-slides-passo-a-passo/)."
    }
-  ]
+  ],
+  "tituloSeo": "Como fazer currículo com o Gemini no Google Docs",
+  "descricaoSeo": "Peça para o Gemini montar seu currículo no Google Docs, revise antes de enviar, peça ajustes e salve em PDF. Com um modelo de pedido para copiar."
  },
  {
   "slug": "apresentacao-com-gemini-google-slides-passo-a-passo",
@@ -904,7 +916,9 @@
     "tipo": "paragrafo",
     "texto": "Gostou? O Gemini também escreve no Google Docs: veja [como fazer currículo com o Gemini no Google Docs](https://laisraniele.com.br/artigo/curriculo-com-gemini-google-docs-passo-a-passo/)."
    }
-  ]
+  ],
+  "tituloSeo": "Como criar apresentação com o Gemini no Google Slides",
+  "descricaoSeo": "Peça ao Gemini uma apresentação completa no Google Slides: o pedido, as fontes que ele consulta, o estilo, a edição dos slides e a hora de apresentar."
  },
  {
   "slug": "lista-suspensa-colorida-caixa-de-selecao-google-planilhas",
@@ -1007,7 +1021,9 @@
     "tipo": "paragrafo",
     "texto": "Quer ir além e fazer a planilha mudar de cor sozinha quando uma conta vence? Veja [como deixar contas vencidas em vermelho no Google Planilhas](https://laisraniele.com.br/artigo/contas-vencidas-em-vermelho-google-planilhas-formatacao-condicional/)."
    }
-  ]
+  ],
+  "tituloSeo": "Lista suspensa colorida e caixa de seleção no Google Planilhas",
+  "descricaoSeo": "Crie lista suspensa com cores (Pendente, Fazendo, Concluído), insira caixas de seleção e conte as tarefas concluídas com CONT.SE no Google Planilhas."
  },
  {
   "slug": "contas-vencidas-em-vermelho-google-planilhas-formatacao-condicional",
@@ -1126,7 +1142,9 @@
     "tipo": "paragrafo",
     "texto": "Quer um controle financeiro completo para o ano todo? Veja [a planilha financeira automática para 2027](https://laisraniele.com.br/artigo/planilha-financeira-2027-google-sheets-automatica/). E para status coloridos com um clique, aprenda a [criar lista suspensa colorida no Google Planilhas](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/)."
    }
-  ]
+  ],
+  "tituloSeo": "Contas vencidas em vermelho no Google Planilhas",
+  "descricaoSeo": "Monte uma planilha de contas a pagar que pinta de vermelho o que venceu e de verde o que foi pago, com formatação condicional e fórmulas prontas."
  },
  {
   "slug": "sumario-automatico-google-docs-passo-a-passo",
@@ -1224,7 +1242,9 @@
     "tipo": "paragrafo",
     "texto": "Vai apresentar o trabalho também? Veja [como criar uma apresentação com o Gemini no Google Slides](https://laisraniele.com.br/artigo/apresentacao-com-gemini-google-slides-passo-a-passo/)."
    }
-  ]
+  ],
+  "tituloSeo": "Sumário automático no Google Docs com número de página",
+  "descricaoSeo": "Crie um sumário automático no Google Docs para trabalhos e relatórios, com número de página, e atualize quando o texto mudar. Sem digitar pontinhos."
  },
  {
   "slug": "mensagem-de-cobranca-educada-gemini-google-docs",
@@ -1331,7 +1351,9 @@
     "tipo": "paragrafo",
     "texto": "Para quem vende e precisa se organizar, veja também [o CRM gratuito no Google Sheets com follow-up automático](https://laisraniele.com.br/artigo/crm-gratuito-google-sheets-follow-up-automatico-ia/)."
    }
-  ]
+  ],
+  "tituloSeo": "Mensagem de cobrança educada com o Gemini no Google Docs",
+  "descricaoSeo": "Transforme uma cobrança escrita com pressa em um texto educado com o Gemini no Google Docs e deixe o tom mais leve para mandar no WhatsApp."
  },
  {
   "slug": "formulario-de-pedidos-gemini-google-forms",
@@ -1431,7 +1453,9 @@
     "tipo": "paragrafo",
     "texto": "Quer transformar os pedidos em propostas em PDF automaticamente? Veja [o gerador automático de propostas com Forms, Docs e Gemini](https://laisraniele.com.br/artigo/gerador-automatico-propostas-pdf-forms-docs-gemini/)."
    }
-  ]
+  ],
+  "tituloSeo": "Formulário de pedidos com o Gemini no Google Forms",
+  "descricaoSeo": "Para quem vende por encomenda: peça ao Gemini um formulário de pedidos no Google Formulários e receba cada pedido organizado em uma planilha."
  },
  {
   "slug": "sparkline-grafico-dentro-da-celula-google-planilhas",
@@ -1532,7 +1556,8 @@
     "tipo": "paragrafo",
     "texto": "Gostou de deixar a planilha visual? Veja também [como criar lista suspensa colorida no Google Planilhas](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/)."
    }
-  ]
+  ],
+  "tituloSeo": "Gráfico dentro da célula no Google Planilhas (SPARKLINE)"
  },
  {
   "slug": "google-trends-como-usar-descobrir-o-que-as-pessoas-procuram",
@@ -1634,7 +1659,9 @@
     "tipo": "paragrafo",
     "texto": "Quer ir além e usar IA para interpretar as tendências? Veja [como usar o Google Trends com o Gemini para descobrir tendências dos seus clientes](https://laisraniele.com.br/artigo/google-trends-com-gemini-descobrir-tendencias-clientes-2026/)."
    }
-  ]
+  ],
+  "tituloSeo": "Como usar o Google Trends: guia para iniciantes",
+  "descricaoSeo": "Aprenda a pesquisar um produto no Google Trends, ler o gráfico de 0 a 100, comparar produtos, ver por estado e achar a época certa de vender."
  },
  {
   "slug": "google-antigravity-do-zero-ia-gratis-agentes",
@@ -1747,7 +1774,11 @@
     "tipo": "paragrafo",
     "texto": "Quer ir além? Dá para conectar o **Google Flow** dentro do Antigravity e criar vídeos completos usando zero créditos de vídeo. Eu mostro o passo a passo no post [Como criar vídeos no Google Flow com 0 créditos usando o Google Antigravity](https://laisraniele.com.br/artigo/google-flow-videos-zero-creditos-antigravity/)."
    }
-  ]
+  ],
+  "tituloSeo": "Google Antigravity do zero: como usar a IA grátis do Google",
+  "descricaoSeo": "Baixe o Google Antigravity, ative o modo Knowledge Work, use os atalhos / e @ e crie seu primeiro painel financeiro com um prompt pronto, sem código.",
+  "respostaCurta": "Baixe o **Google Antigravity** na página oficial, entre com sua conta Google e, no primeiro acesso, escolha o modo **Knowledge Work**. Depois é só descrever no chat o que você quer: use `/` para comandos como `/plan` e `@` para anexar arquivos e ferramentas do Google.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "google-flow-videos-zero-creditos-antigravity",
@@ -1872,7 +1903,11 @@
     "tipo": "paragrafo",
     "texto": "Me conta nos comentários do vídeo qual tipo de vídeo ou nicho você quer automatizar primeiro!"
    }
-  ]
+  ],
+  "tituloSeo": "Vídeos no Google Flow com 0 créditos (com Antigravity)",
+  "descricaoSeo": "Monte vídeos verticais para TikTok, Reels e Shorts com imagem, narração, trilha e legenda, ligando o Antigravity ao Google Flow sem gastar créditos.",
+  "respostaCurta": "Conecte o **MCP do Google Flow** no Google Antigravity, peça ao Gemini para quebrar o projeto em blocos curtos e passe um por vez. O Flow gera só as imagens das cenas; a narração (Edge TTS), a legenda (Faster-Whisper) e o movimento (FFmpeg) saem de ferramentas grátis, sem gastar créditos de vídeo.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "planilhalab-app-gratuito-estudar-excel-offline",
@@ -1971,7 +2006,11 @@
     "textoBotao": "Abrir PlanilhaLab grátis",
     "link": "https://planilhalab02.vercel.app/"
    }
-  ]
+  ],
+  "tituloSeo": "PlanilhaLab: app grátis e offline para estudar Excel",
+  "descricaoSeo": "Conheça o PlanilhaLab, app grátis e offline para praticar Excel com mini planilha interativa, gerador de dados, guia de fórmulas e timer de foco.",
+  "respostaCurta": "Abra [planilhalab02.vercel.app](https://planilhalab02.vercel.app/) no navegador. O app é grátis, funciona sem internet e pode ser instalado no celular ou no computador, com trilha de aulas, mini planilha com exercícios corrigidos e gerador de dados para treinar.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "planilha-financeira-2027-google-sheets-automatica",
@@ -2086,20 +2125,25 @@
     "texto": "Conheça os planos oficiais do Google Workspace pelo meu link de indicação. Eu também tenho **códigos promocionais exclusivos** — me chame no WhatsApp **(37) 99904-6824** para garantir o seu desconto.",
     "textoBotao": "Conhecer o Google Workspace",
     "link": "https://sharegoogleworkspace.advocate.impact.com/mzZ2zF7"
-   },
-   {
-    "tipo": "subtitulo",
-    "texto": "Perguntas Frequentes"
-   },
-   {
-    "tipo": "paragrafo",
-    "texto": "**Funciona no celular?** Para rodar o Apps Script pela primeira vez, você precisa de um computador. Depois que a planilha é criada, você pode abrir e lançar seus gastos normalmente pelo aplicativo do Google Sheets no celular."
-   },
-   {
-    "tipo": "paragrafo",
-    "texto": "**Posso mudar as categorias?** Sim! Basta editar os nomes dentro da lista `categorias` e `categoriasDespesa` no código antes de clicar em **Executar** novamente."
    }
-  ]
+  ],
+  "tituloSeo": "Planilha financeira 2027 automática no Google Sheets grátis",
+  "descricaoSeo": "Crie uma planilha de controle financeiro para 2027 no Google Sheets em 1 clique, com código pronto em Apps Script que gera abas, fórmulas e painel.",
+  "respostaCurta": "Abra uma planilha em branco (`sheets.new`), vá em **Extensões → Apps Script**, cole o código pronto do post e clique em **Executar**. Depois de liberar a permissão, as abas de lançamentos e o painel de 2027 aparecem prontos.",
+  "youtubeId": "8rYYrHwfhuk",
+  "dataVideo": "2026-11-25",
+  "faq": [
+   {
+    "pergunta": "Funciona no celular?",
+    "resposta": "Para rodar o Apps Script pela primeira vez, você precisa de um computador. Depois que a planilha é criada, você pode abrir e lançar seus gastos normalmente pelo aplicativo do Google Sheets no celular."
+   },
+   {
+    "pergunta": "Posso mudar as categorias?",
+    "resposta": "Sim! Basta editar os nomes dentro da lista `categorias` e `categoriasDespesa` no código antes de clicar em **Executar** novamente."
+   }
+  ],
+  "atualizado": "2026-12-11",
+  "tituloVideo": "Planilha financeira simples - so copiar e colar"
  },
  {
   "slug": "app-web-financas-pessoais-google-planilhas",
@@ -2193,7 +2237,11 @@
     "titulo": "Privacidade e evolução do seu app",
     "texto": "Como todos os dados ficam na sua própria conta do Google Drive, você não depende de aplicativos pagos nem compartilha senhas bancárias. E se quiser deixar o controle ainda mais inteligente, basta combinar essa planilha com o tutorial de análise de finanças usando Gemini."
    }
-  ]
+  ],
+  "tituloSeo": "App de finanças pessoais ligado ao Google Planilhas (grátis)",
+  "descricaoSeo": "Transforme sua planilha de gastos em um app para o celular que salva entradas, saídas e saldo em tempo real no Google Sheets. Grátis e com código pronto.",
+  "respostaCurta": "Crie a aba `Lancamentos` no Google Planilhas, cole o código do post em **Extensões → Apps Script** (arquivos `Codigo.gs` e `Index`), publique em **Implantar → Nova implantação → App da Web** e adicione o link à tela inicial do celular.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "gemini-funcao-ai-google-sheets-financas-gratis",
@@ -2294,7 +2342,10 @@
      "Leia o diagnóstico gerado pela IA e defina 1 teto de gasto por categoria para o mês seguinte."
     ]
    }
-  ]
+  ],
+  "tituloSeo": "Função =AI no Google Sheets: analise suas finanças com IA",
+  "respostaCurta": "Organize os gastos numa aba simples, sem células mescladas, e use `=AI()` com uma lista fechada de categorias para classificar cada linha. Depois some por categoria com `SOMASE` e peça à IA um resumo de onde cortar.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "gerador-automatico-propostas-pdf-forms-docs-gemini",
@@ -2371,7 +2422,11 @@
     "titulo": "Quer revisar antes de enviar para o cliente?",
     "texto": "Troque `GmailApp.sendEmail(...)` por `GmailApp.createDraft(...)` no código acima. Assim a automação cria o e-mail completo com o PDF anexado direto na sua pasta Rascunhos do Gmail para você só conferir e clicar em Enviar."
    }
-  ]
+  ],
+  "tituloSeo": "Propostas comerciais em PDF automáticas com Forms e Gemini",
+  "descricaoSeo": "Um fluxo automático que lê o formulário, usa o Gemini para personalizar a proposta, gera o PDF no Google Docs e envia pelo Gmail.",
+  "respostaCurta": "O **Google Forms** manda cada resposta para o **Google Sheets**; um script em **Apps Script** pede ao **Gemini** o diagnóstico do cliente, preenche um modelo do **Google Docs**, gera o PDF e envia pelo **Gmail**, com um acionador automático.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "como-criar-gems-gemini-automatizar-vendas-atendimento",
@@ -2439,7 +2494,10 @@
     "titulo": "Truque de produtividade no dia a dia",
     "texto": "Mantenha o arquivo de Base de Conhecimento no Google Drive (Google Docs). Sempre que você mudar um preço ou lançar uma oferta nova, basta atualizar o documento e re-sincronizar no Gem — não precisa reescrever o prompt inteiro."
    }
-  ]
+  ],
+  "tituloSeo": "Como criar Gems no Gemini para vendas e atendimento",
+  "respostaCurta": "Em `gemini.google.com`, abra o **Gerenciador de Gems**, clique em **Novo Gem**, cole as instruções prontas do post e adicione em **Conhecimento** um documento com seus produtos, preços e regras. Teste com clientes simulados antes de usar.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "crm-gratuito-google-sheets-follow-up-automatico-ia",
@@ -2510,7 +2568,10 @@
     "titulo": "Formatação condicional para leads parados (> 5 dias)",
     "conteudo": "=E(E2<>\"\"; HOJE()-E2>=5; OU(D2=\"Proposta Enviada\"; D2=\"Em Negociação\"))"
    }
-  ]
+  ],
+  "tituloSeo": "CRM grátis no Google Sheets com follow-up automático por IA",
+  "respostaCurta": "Monte a aba `CRM` com as colunas do post, cole o script em **Extensões → Apps Script** e use o menu **IA Comercial**: ele lê o contexto de cada lead com proposta enviada ou em negociação e cria rascunhos de follow-up no Gmail.",
+  "atualizado": "2026-12-11"
  },
  {
   "slug": "google-trends-com-gemini-descobrir-tendencias-clientes-2026",
@@ -2582,6 +2643,10 @@
     "titulo": "Regra prática antes de lançar um produto digital",
     "texto": "Publique primeiro 1 tutorial gratuito no YouTube e 1 artigo escrito atacando o termo com maior Score. Se o público comentar pedindo o template pronto ou tirar dúvidas sobre implementação, você acabou de validar seu próximo produto com risco zero."
    }
-  ]
+  ],
+  "tituloSeo": "Google Trends com Gemini: descubra tendências e clientes",
+  "descricaoSeo": "Use o painel de IA do Google Trends com o Gemini para validar produtos digitais, temas de vídeo e palavras-chave com procura real antes de produzir.",
+  "respostaCurta": "No Google Trends, filtre por **Brasil**, abra **Pesquisas relacionadas → Em ascensão** e exporte o CSV. Depois peça ao Gemini para separar curiosidade de intenção de compra e priorize os temas numa planilha com notas de 1 a 5.",
+  "atualizado": "2026-12-11"
  }
 ]

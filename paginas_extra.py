@@ -103,7 +103,7 @@ def comece_aqui(posts, pagina, card_post, site):
 PLANILHAS = [
     {"slug": "", "arquivo": ARQUIVO_PLANILHA, "nome": "Controle de Contas do Mês", "h1": ("Controle de Contas do", "Mês"),
      "titulo": "Planilha grátis de Controle de Contas do Mês | Lais Raniele",
-     "descricao": "Baixe grátis, sem cadastro, a planilha de controle de contas do mês: vencimentos com cores automáticas, total pago, quanto falta e quanto sobra. Para Google Planilhas e Excel.",
+     "descricao": "Baixe grátis a planilha de controle de contas do mês: vencimentos com cores automáticas, total pago, quanto falta e quanto sobra. Para Google Planilhas e Excel.",
      "intro": "Baixe grátis a planilha que mostra o que você já pagou, o que vence logo e quanto sobra da renda. Sem cadastro, para Google Planilhas e Excel.",
      "resumo": "Avisa o que vence logo, o que venceu e quanto sobra da renda.",
      "itens": [("Contas do mês", "digite a conta, o dia do vencimento e o valor. A data completa aparece sozinha."),
@@ -116,7 +116,7 @@ PLANILHAS = [
                 ("Internet", "15/12", "A vencer", ""), ("Curso de inglês", "08/12", "Vencida", "vencida")]},
     {"slug": "orcamento-mensal-50-30-20", "arquivo": "/downloads/planilha-orcamento-mensal-50-30-20.xlsx", "nome": "Orçamento Mensal 50/30/20",
      "h1": ("Orçamento Mensal", "50/30/20"), "titulo": "Planilha grátis de Orçamento Mensal 50/30/20 | Lais Raniele",
-     "descricao": "Baixe grátis, sem cadastro, a planilha de orçamento mensal com a regra 50/30/20: necessidades, desejos e poupança, com aviso de gasto estourado. Para Google Planilhas e Excel.",
+     "descricao": "Baixe grátis a planilha de orçamento mensal com a regra 50/30/20: necessidades, desejos e poupança, com aviso de gasto estourado. Para Google Planilhas e Excel.",
      "intro": "Divida a renda em necessidades, desejos e poupança e veja na hora se cada parte ficou dentro da meta. Sem cadastro, para Google Planilhas e Excel.",
      "resumo": "Divide a renda pela regra 50/30/20 e mostra o que passou da meta.",
      "itens": [("Regra 50/30/20 pronta", "digite a renda e a planilha calcula quanto vai para cada parte."),
@@ -128,8 +128,8 @@ PLANILHAS = [
      "linhas": [("Necessidades", "50%", "Acima da meta", "vencida"), ("Desejos", "30%", "Dentro da meta", "ok"),
                 ("Poupança e dívidas", "20%", "Meta batida", "ok"), ("Mercado", "R$ 680", "Estourou", "vencida"), ("Lazer", "R$ 180", "Dentro", "")]},
     {"slug": "controle-de-cartao-de-credito", "arquivo": "/downloads/planilha-controle-de-cartao-de-credito.xlsx", "nome": "Controle de Cartão de Crédito",
-     "h1": ("Controle de Cartão de", "Crédito"), "titulo": "Planilha grátis de Controle de Cartão de Crédito | Lais Raniele",
-     "descricao": "Baixe grátis, sem cadastro, a planilha de controle de cartão de crédito: compras parceladas, valor de cada fatura nos próximos 12 meses e limite livre. Para Google Planilhas e Excel.",
+     "h1": ("Controle de Cartão de", "Crédito"), "titulo": "Planilha grátis de Controle de Cartão de Crédito",
+     "descricao": "Baixe grátis a planilha de controle de cartão de crédito: compras parceladas, valor de cada fatura nos próximos 12 meses e limite livre. Para Google Planilhas e Excel.",
      "intro": "Anote as compras e as parcelas e veja quanto vai pagar em cada fatura dos próximos 12 meses. Sem cadastro, para Google Planilhas e Excel.",
      "resumo": "Mostra o valor de cada fatura dos próximos 12 meses, com as parcelas.",
      "itens": [("Parcelas no lugar certo", "a planilha descobre em qual fatura cai cada parcela, pelo dia de fechamento."),
@@ -142,7 +142,7 @@ PLANILHAS = [
                 ("Fatura fev", "12/02", "R$ 520,00", ""), ("Limite livre", "", "R$ 1.415", "ok")]},
     {"slug": "reserva-de-emergencia", "arquivo": "/downloads/planilha-reserva-de-emergencia.xlsx", "nome": "Reserva de Emergência",
      "h1": ("Reserva de", "Emergência"), "titulo": "Planilha grátis de Reserva de Emergência | Lais Raniele",
-     "descricao": "Baixe grátis, sem cadastro, a planilha de reserva de emergência: calcula a meta pelo seu custo de vida, mostra o progresso e o mês em que você chega lá. Para Google Planilhas e Excel.",
+     "descricao": "Baixe grátis a planilha de reserva de emergência: calcula a meta pelo seu custo de vida, mostra o progresso e o mês em que você chega lá. Para Google Planilhas e Excel.",
      "intro": "Descubra quanto guardar para imprevistos, acompanhe o progresso e veja em que mês você completa a reserva. Sem cadastro, para Google Planilhas e Excel.",
      "resumo": "Calcula a meta pelo seu custo de vida e mostra quando você chega lá.",
      "itens": [("Meta pelo seu custo de vida", "digite quanto gasta por mês e quantos meses quer guardar."),
@@ -155,7 +155,7 @@ PLANILHAS = [
                 ("Progresso", "", "19%", ""), ("Previsão", "", "jun/2029", "")]},
     {"slug": "controle-de-estoque", "arquivo": "/downloads/planilha-controle-de-estoque.xlsx", "nome": "Controle de Estoque",
      "h1": ("Controle de", "Estoque"), "titulo": "Planilha grátis de Controle de Estoque | Lais Raniele",
-     "descricao": "Baixe grátis, sem cadastro, a planilha de controle de estoque para pequeno negócio: entradas, saídas, estoque atual, alerta de reposição e margem. Para Google Planilhas e Excel.",
+     "descricao": "Baixe grátis a planilha de controle de estoque para pequeno negócio: entradas, saídas, estoque atual, alerta de reposição e margem. Para Google Planilhas e Excel.",
      "intro": "Cadastre os produtos, anote o que entra e o que sai e veja na hora o que precisa repor. Sem cadastro, para Google Planilhas e Excel.",
      "resumo": "Avisa o que precisa repor e mostra o valor parado no estoque.",
      "itens": [("Estoque atual sozinho", "anote as entradas e saídas e o saldo de cada produto se atualiza."),
@@ -167,8 +167,8 @@ PLANILHAS = [
      "linhas": [("Caneca", "48 un", "OK", "ok"), ("Camiseta P", "4 un", "Repor", "logo"), ("Camiseta M", "0 un", "Zerado", "vencida"),
                 ("Chaveiro", "12 un", "Repor", "logo"), ("Adesivos", "24 pct", "OK", "ok")]},
     {"slug": "fluxo-de-caixa-pequeno-negocio", "arquivo": "/downloads/planilha-fluxo-de-caixa-pequeno-negocio.xlsx", "nome": "Fluxo de Caixa para Pequeno Negócio",
-     "h1": ("Fluxo de", "Caixa"), "titulo": "Planilha grátis de Fluxo de Caixa para Pequeno Negócio | Lais Raniele",
-     "descricao": "Baixe grátis, sem cadastro, a planilha de fluxo de caixa para pequeno negócio: entradas, saídas, saldo após cada lançamento e resumo de cada mês do ano. Para Google Planilhas e Excel.",
+     "h1": ("Fluxo de", "Caixa"), "titulo": "Planilha de fluxo de caixa grátis para pequeno negócio",
+     "descricao": "Baixe grátis a planilha de fluxo de caixa para pequeno negócio: entradas, saídas, saldo após cada lançamento e resumo de cada mês do ano. Para Google Planilhas e Excel.",
      "intro": "Anote o dinheiro que entra e sai do seu negócio e veja o saldo do caixa e o resultado de cada mês. Sem cadastro, para Google Planilhas e Excel.",
      "resumo": "Mostra o saldo do caixa e o resultado de cada mês do seu negócio.",
      "itens": [("Saldo a cada lançamento", "veja quanto fica no caixa depois de cada entrada e saída."),
@@ -278,7 +278,12 @@ def _pagina_planilha(p, pagina):
     m.addEventListener('click',function(x){{if(x.target===m)fechar()}})}}
 }})();
 </script>"""
-    return pagina(p["titulo"], p["descricao"], _url(p), conteudo, "gratis")
+    site = "https://laisraniele.com.br"
+    migalhas = [{"@type": "ListItem", "position": 1, "name": "Início", "item": site + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Planilhas e modelos grátis", "item": site + HUB_URL}]
+    migalhas.append({"@type": "ListItem", "position": 3, "name": p["nome"], "item": site + _url(p)})
+    dados = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": migalhas}]
+    return pagina(p["titulo"], p["descricao"], _url(p), conteudo, "gratis", dados=dados)
 
 
 # ---------------- Página "Planilhas e modelos grátis" e cards que levam para ela

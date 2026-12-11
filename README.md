@@ -10,7 +10,9 @@ Site estático, leve e sem frameworks. A cada push na branch `main`, o GitHub Ac
 2. Troque `slug`, `cat` (Gestão Financeira, Automação Comercial ou IA & Google), `data` (AAAA-MM-DD), `min`, `titulo` e `resumo`.
 3. Opcional: `youtubeId` com o código do vídeo, e `linkTemplate` para a caixa de modelo pronto.
 4. Escreva o texto em `blocos`, com os tipos: `paragrafo`, `subtitulo`, `lista`, `codigo`, `dica` e `cta`. Nos textos vale `**negrito**`, `` `código` `` e `[link](https://...)`.
-5. Salve e faça o commit: o site atualiza sozinho em alguns minutos.
+5. Opcional para o Google: `tituloSeo` (até 60 letras, é o título que aparece na busca), `descricaoSeo` (até 155 letras) e `respostaCurta`.
+6. Para a capa de compartilhar do post: `python3 ferramentas/capas_og.py` (precisa do Pillow). Sem capa, o post usa a capa geral.
+7. Salve e faça o commit: o site atualiza sozinho em alguns minutos.
 
 Para ver no computador: `python3 build.py` e abra a pasta `dist/` com um servidor local (por exemplo `python3 -m http.server -d dist`).
 
