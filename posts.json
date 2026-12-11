@@ -1,11 +1,158 @@
 [
  {
+  "slug": "email-com-dominio-proprio-google-workspace",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 6,
+  "titulo": "Como ter e-mail com domínio próprio no Gmail pelo Google Workspace (passo a passo)",
+  "resumo": "Como criar um e-mail profissional com o nome da sua empresa usando o Gmail: cadastro no Google Workspace com o domínio que você já tem, verificação com registro TXT, criação dos e-mails e configuração do registro MX.",
+  "palavras": [
+   "e-mail com domínio próprio",
+   "e-mail profissional Gmail",
+   "Google Workspace domínio",
+   "registro MX Google Workspace",
+   "verificar domínio TXT"
+  ],
+  "respostaCurta": "Cadastre-se no **Google Workspace** informando o domínio que você já tem. No Admin Console, copie o registro **TXT** de verificação (começa com `google-site-verification=`) e cole no DNS do seu domínio. Crie os e-mails da equipe e, por último, troque o registro **MX** para `smtp.google.com`, com prioridade 1, e clique em **Ativar o Gmail**. As mudanças podem levar até 72 horas para valer.",
+  "faq": [
+   {
+    "pergunta": "Quanto tempo dura o teste grátis do Google Workspace?",
+    "resposta": "14 dias, para até 10 usuários. A forma de pagamento é cadastrada no começo, e a cobrança só vem quando o teste termina."
+   },
+   {
+    "pergunta": "Qual é o registro MX do Google Workspace?",
+    "resposta": "Um registro só: nome @ (ou em branco), prioridade 1 e valor smtp.google.com. Alguns painéis pedem um ponto no final (smtp.google.com.). Apague os registros MX antigos."
+   },
+   {
+    "pergunta": "Usei o G Suite e tenho os registros ASPMX antigos. Preciso trocar?",
+    "resposta": "Se o e-mail já funciona, não precisa. Os valores antigos, que começam com aspmx, eram usados antes de 2023. Contas novas usam só smtp.google.com."
+   },
+   {
+    "pergunta": "O domínio não verificou. O que eu faço?",
+    "resposta": "A verificação pode levar até 72 horas. Confira se colou o valor TXT completo, incluindo google-site-verification=, e não apague o registro antes de o Google confirmar. Se continuar falhando, fale com o suporte do seu registrador."
+   },
+   {
+    "pergunta": "Vou perder e-mails quando trocar o MX?",
+    "resposta": "Crie todos os e-mails no Google Workspace antes de trocar o MX e faça a troca num horário de pouco movimento. Enquanto o MX novo não vale, os e-mails continuam chegando no provedor antigo."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Um e-mail com o nome da sua empresa, tipo **contato@suaempresa.com.br**, passa outra confiança para o cliente. E dá para usar esse e-mail dentro do **Gmail** que você já conhece, com o **Google Workspace**. Eu te mostro o caminho completo."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Viu o meu vídeo antigo de G Suite?",
+    "texto": "O G Suite agora se chama **Google Workspace**, e o registro MX, que antes eram várias linhas, hoje é **uma só**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa antes de começar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Um domínio**, que é o endereço do seu site. Se ainda não tem, dá para comprar durante o cadastro do Workspace.",
+     "**Acesso ao painel do domínio**, na parte de DNS, no site onde você comprou o domínio.",
+     "**Uma forma de pagamento.** O teste dura **14 dias**, para até **10 usuários**, e a cobrança só vem no fim do teste."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: faça o cadastro no Google Workspace"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre no site do Google Workspace e comece o teste. Preencha o nome da empresa, quantas pessoas trabalham com você e seus dados de contato. Quando perguntar sobre o domínio, informe que já tem um e digite o seu. No fim, crie o seu usuário e a senha: essa conta vai administrar tudo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: copie o registro TXT de verificação"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Google precisa saber que o domínio é seu. No **Admin Console**, em **Menu > Conta > Domínios > Gerenciar domínios**, clique em **Verificar domínio** (se você acabou de se cadastrar, a ferramenta de configuração também leva a esse passo). Clique em **Começar**, escolha o seu registrador e, na parte **Registro TXT**, copie o **valor**:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "O valor começa assim",
+    "linguagem": "texto",
+    "conteudo": "google-site-verification=..."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: cole o TXT no DNS do seu domínio"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Em outra aba, entre no site onde você gerencia o domínio e abra a parte de **DNS**.",
+     "Crie um registro novo do tipo **TXT**.",
+     "Em **Nome** ou **Host**, deixe em branco ou coloque **@**.",
+     "Em **Valor**, cole o código inteiro, com o `google-site-verification=`.",
+     "Salve, volte ao Admin Console e clique em **Confirmar**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não verificou de primeira?",
+    "texto": "Pode levar até **72 horas**. Confira se colou o valor completo e **não apague o registro TXT** antes de o Google confirmar. Depois da verificação, ele pode ser removido."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: crie os e-mails antes de mexer no MX"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes de trocar o MX, crie no Admin Console todos os e-mails que você vai usar, como contato, financeiro ou o nome de cada pessoa da equipe. Assim, quando os e-mails começarem a chegar no Google, ninguém fica de fora."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: configure o registro MX"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MX é o que leva os e-mails do seu domínio para o Gmail. No DNS, **apague os registros MX antigos** e crie um novo com estes valores:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Tipo:** MX",
+     "**Nome/Host:** @ (ou em branco)",
+     "**Prioridade:** 1",
+     "**Valor/Destino:** `smtp.google.com` (alguns painéis pedem um ponto no final: `smtp.google.com.`)"
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Salve e, no Admin Console, em **Conta > Domínios > Gerenciar domínios**, clique em **Ativar o Gmail** e siga a tela."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Quando fazer a troca",
+    "texto": "Escolha um horário de pouco e-mail, como à noite ou no fim de semana. O MX novo pode levar até **72 horas** para valer e, enquanto isso, os e-mails ainda chegam no provedor antigo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como saber se deu certo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mande um e-mail de outro endereço para o seu e-mail novo. Chegou no Gmail? Está tudo certo. Agora aproveite e [crie a sua assinatura no Gmail com o logo da empresa](https://laisraniele.com.br/artigo/como-criar-assinatura-gmail-com-imagem/)."
+   }
+  ]
+ },
+ {
   "slug": "como-recuperar-arquivos-excluidos-google-drive",
   "cat": "Google Workspace",
   "data": "2026-12-11",
-  "min": 5,
+  "min": 6,
   "titulo": "Como recuperar arquivos excluídos do Google Drive (até os da lixeira esvaziada)",
-  "resumo": "Passo a passo para recuperar arquivos apagados do Google Drive pela lixeira, o que fazer depois dos 30 dias, como pedir ajuda ao Google e quando o administrador da empresa ou escola consegue restaurar.",
+  "resumo": "Passo a passo para recuperar arquivos apagados do Google Drive: onde procurar arquivos que só ficaram sem pasta, como restaurar da lixeira, o que fazer depois dos 30 dias e como o administrador da empresa ou escola restaura.",
   "palavras": [
    "recuperar arquivos excluídos Google Drive",
    "lixeira do Google Drive",
@@ -14,6 +161,10 @@
   ],
   "respostaCurta": "Abra o [Google Drive](https://drive.google.com) no computador, clique em **Lixeira** no menu da esquerda, clique com o botão direito no arquivo e escolha **Restaurar**. O arquivo fica na lixeira por **30 dias**. Depois disso ele é excluído de vez: em conta de empresa ou escola, o administrador ainda consegue restaurar por até 25 dias; em conta pessoal, o caminho é pedir ajuda ao Google pela página de ajuda do Drive.",
   "faq": [
+   {
+    "pergunta": "Não acho o arquivo na lixeira do Drive. Onde mais procurar?",
+    "resposta": "Digite is:unorganized na busca do Drive para ver arquivos que ficaram sem pasta, porque alguém apagou a pasta ou tirou você dela. Confira também se você está na Conta do Google certa."
+   },
    {
     "pergunta": "Por quanto tempo um arquivo fica na lixeira do Google Drive?",
     "resposta": "Por 30 dias. Depois disso, o Google exclui o arquivo permanentemente."
@@ -35,6 +186,24 @@
    {
     "tipo": "paragrafo",
     "texto": "Apagou um arquivo do **Google Drive** sem querer? Calma: na maioria das vezes ele ainda está lá. Eu te mostro onde procurar e o que fazer em cada situação."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Antes de tudo: o arquivo foi apagado mesmo?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Às vezes o arquivo não foi para a lixeira, ele só ficou **sem pasta**. Isso acontece quando alguém apaga a pasta onde ele estava ou tira você de uma pasta compartilhada. Para achar esses arquivos soltos, digite na busca do Drive:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Arquivos que ficaram sem pasta",
+    "linguagem": "pesquisa",
+    "conteudo": "is:unorganized"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Achou? É só mover o arquivo para uma pasta. E confira também se você está na **conta certa**: clique na sua foto, no canto de cima, e veja qual conta está aberta. Quem tem conta pessoal e conta do trabalho deve procurar nas duas."
    },
    {
     "tipo": "subtitulo",
@@ -71,7 +240,7 @@
     "tipo": "lista",
     "ordenada": false,
     "itens": [
-     "**Conta de trabalho ou escola** (Google Workspace): fale com o administrador da sua empresa ou escola. Ele tem até **25 dias** depois que a lixeira foi esvaziada para restaurar o arquivo pelo painel de administração.",
+     "**Conta de trabalho ou escola** (Google Workspace): fale com o administrador da sua empresa ou escola. Ele tem até **25 dias** depois que a lixeira foi esvaziada para restaurar, no Admin Console, em **Diretório > Usuários > Mais opções > Restaurar dados**, escolhendo o período e o aplicativo **Drive**. Essa restauração traz de volta **tudo** o que foi apagado no período escolhido, não um arquivo só, e depois os arquivos precisam ser compartilhados de novo.",
      "**Conta pessoal** (@gmail.com): entre na sua Conta do Google e abra a página de ajuda [Recuperar um arquivo excluído no Google Drive](https://support.google.com/drive/answer/1716222?hl=pt-BR). Com a conta conectada, a página mostra a opção de pedir a recuperação. Não há garantia, mas vale tentar o quanto antes."
     ]
    },
@@ -223,7 +392,7 @@
   "slug": "como-criar-assinatura-gmail-com-imagem",
   "cat": "Google Workspace",
   "data": "2026-12-11",
-  "min": 4,
+  "min": 5,
   "titulo": "Como criar assinatura no Gmail com imagem ou logo (passo a passo)",
   "resumo": "Aprenda a criar, editar e trocar a assinatura do Gmail no computador, colocar a sua foto ou o logo da empresa, ter mais de uma assinatura e resolver o erro de assinatura muito longa.",
   "palavras": [
@@ -232,11 +401,15 @@
    "logo na assinatura do Gmail",
    "como colocar assinatura no Gmail"
   ],
-  "respostaCurta": "No Gmail pelo computador, clique na engrenagem de **Configurações** e em **Ver todas as configurações**. Na aba **Geral**, vá até **Assinatura**, crie uma nova, escreva seu nome e contatos e use o ícone de imagem para colocar foto ou logo. Escolha a assinatura padrão para e-mails novos e respostas e clique em **Salvar alterações**, no fim da página.",
+  "respostaCurta": "No Gmail pelo computador, clique na engrenagem de **Configurações** e em **Ver todas as configurações**. Na aba **Geral**, vá até **Assinatura**, crie uma nova e escreva seus contatos. No ícone de imagem, coloque o logo por upload, pelo Drive ou por URL, de preferência com **70 a 100 pixels de altura**. Escolha a assinatura padrão e clique em **Salvar alterações**, no fim da página.",
   "faq": [
    {
     "pergunta": "Onde fica a assinatura no Gmail?",
     "resposta": "No computador: Configurações (a engrenagem) > Ver todas as configurações > aba Geral > seção Assinatura."
+   },
+   {
+    "pergunta": "Por que a imagem da minha assinatura não aparece?",
+    "resposta": "Se a imagem veio do Drive, ela precisa estar compartilhada como Qualquer pessoa com o link, com acesso de Leitor. Se aparece quebrada ou no tamanho errado, apague e insira de novo, ou use o upload direto do computador."
    },
    {
     "pergunta": "Por que aparece erro dizendo que a assinatura é muito longa?",
@@ -282,7 +455,24 @@
    },
    {
     "tipo": "paragrafo",
-    "texto": "Na barra de cima da caixa da assinatura tem um **ícone de imagem**. Clique nele, escolha a sua foto ou o logo e ajuste o tamanho clicando na imagem."
+    "texto": "Antes de inserir, deixe a imagem no **tamanho certo**. O Google recomenda de **70 a 100 pixels de altura** e de **300 a 400 pixels de largura** (no máximo 100 de altura por 1.000 de largura). Imagem grande demais pode quebrar a assinatura."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois, clique no **ícone de imagem**, na barra de cima da caixa da assinatura. Você tem três jeitos de colocar a imagem:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Upload, direto do computador:** o mais fácil. Escolha o arquivo do logo e pronto.",
+     "**Meu Drive:** a imagem precisa estar compartilhada como **Qualquer pessoa com o link**, com acesso de **Leitor**. Se você apagar o arquivo do Drive, ele some da assinatura.",
+     "**Endereço da web (URL):** o link de uma imagem pública, por exemplo o logo que já está no seu site."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois de inserir, clique na imagem para escolher o tamanho: **pequeno, médio, grande ou original**."
    },
    {
     "tipo": "dica",
@@ -304,6 +494,20 @@
    {
     "tipo": "paragrafo",
     "texto": "Dá para criar várias, por exemplo uma para clientes e outra mais curta para respostas. Na hora de escrever um e-mail, clique no ícone de caneta **Inserir assinatura**, na parte de baixo da janela, e escolha a que quiser."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A imagem da assinatura aparece quebrada. E agora?"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Apareceu um quadradinho, um ponto de interrogação ou o tamanho errado?** Apague a imagem e insira de novo.",
+     "**O upload não vai?** Tente numa janela anônima, com a conta conectada, ou em outro navegador.",
+     "**Conta de empresa ou escola?** Às vezes só funciona por URL, porque o administrador controla o compartilhamento de imagens.",
+     "**Tentou de um jeito e não deu?** Teste os outros dois: upload, Drive ou URL."
+    ]
    },
    {
     "tipo": "subtitulo",
