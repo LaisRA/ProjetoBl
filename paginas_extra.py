@@ -283,8 +283,33 @@ def _pagina_planilha(p, pagina):
 
 # ---------------- Página "Planilhas e modelos grátis" e cards que levam para ela
 HUB_URL = "/planilhas-e-modelos-gratis/"
-# Modelos de Docs, Apresentações e Notion entram aqui quando ficarem prontos (mesmo formato das planilhas).
-MODELOS = []
+# Modelos para o Notion: o link é a página publicada no Notion (com "Duplicar como modelo" ligado).
+# Um modelo sem link não aparece no site.
+MODELOS = [
+    {"nome": "Planner semanal com hábitos", "icone": "🗓️",
+     "resumo": "Foco da semana, tarefas por dia num quadro, controle de hábitos e revisão da semana.",
+     "link": "https://button-gerbil-dad.notion.site/Planner-semanal-43343f74195881e889c2e4985d82e625"},
+    {"nome": "Controle financeiro pessoal", "icone": "💸",
+     "resumo": "Entradas e saídas, contas a pagar, gráfico de gastos por categoria e metas de economia.",
+     "link": "https://button-gerbil-dad.notion.site/Controle-financeiro-pessoal-43343f7419588118be88f8549aa149ff"},
+    {"nome": "Organizador de conteúdo", "icone": "🎬",
+     "resumo": "Da ideia ao publicado: quadro por etapa, calendário de postagem e checklist do vídeo.",
+     "link": "https://button-gerbil-dad.notion.site/Organizador-de-conte-do-43343f7419588176ad9ddd31b283044d"},
+    {"nome": "Controle de pedidos para pequeno negócio", "icone": "🛍️",
+     "resumo": "Pedidos por etapa, quem falta pagar, calendário de entregas e mensagens prontas para o WhatsApp.",
+     "link": "https://button-gerbil-dad.notion.site/Controle-de-pedidos-para-pequeno-neg-cio-43343f74195881cbadbaf3eb4752f52f"},
+]
+MODELOS = [m for m in MODELOS if m["link"]]
+
+
+def _card_modelo(m, tag="h3"):
+    return f"""<a class="post card-gratis card-notion" href="{e(m['link'])}" target="_blank" rel="noopener" data-modelo="{e(m['nome'])}">
+<span class="icone-notion" aria-hidden="true">{m['icone']}</span>
+<span class="etiqueta" style="align-self:flex-start">Modelo · Notion</span>
+<{tag}>{e(m['nome'])}</{tag}>
+<p>{e(m['resumo'])}</p>
+<span class="mais">Duplicar grátis →</span>
+</a>"""
 
 
 def _card_planilha(p, tag="h3"):
@@ -304,7 +329,7 @@ def cartao_hub(tag="h2"):
 <div>
 <p class="eyebrow">Grátis para baixar</p>
 <{tag} style="margin:0;font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.025em">Planilhas e modelos grátis</{tag}>
-<p>{len(PLANILHAS)} planilhas prontas para usar no Google Planilhas e no Excel: {e(nomes)}. Sem cadastro.</p>
+<p>{len(PLANILHAS)} planilhas prontas para usar no Google Planilhas e no Excel: {e(nomes)}.{f" E {len(MODELOS)} modelos para o Notion." if MODELOS else ""} Sem cadastro.</p>
 </div>
 <div class="acoes"><a class="btn btn-principal" href="{HUB_URL}">Ver planilhas e modelos</a></div>
 </div>"""
@@ -328,7 +353,7 @@ def cartao_gratis_post():
     """Card pequeno no fim de cada post."""
     return f"""<a class="mini-gratis" href="{HUB_URL}">
 <span class="mini-gratis-icone" aria-hidden="true"><i></i><i></i><i></i></span>
-<span class="mini-gratis-txt"><b>Planilhas e modelos grátis</b><small>{len(PLANILHAS)} planilhas prontas para baixar, sem cadastro: contas, orçamento, cartão, reserva, estoque e caixa.</small></span>
+<span class="mini-gratis-txt"><b>Planilhas e modelos grátis</b><small>{len(PLANILHAS)} planilhas prontas para baixar, sem cadastro: contas, orçamento, cartão, reserva, estoque e caixa.{f" E {len(MODELOS)} modelos para o Notion." if MODELOS else ""}</small></span>
 <span class="mini-gratis-seta" aria-hidden="true">→</span>
 </a>"""
 
@@ -337,16 +362,18 @@ def hub(pagina, site):
     cards = "".join(_card_planilha(p) for p in PLANILHAS)
     modelos = ""
     if MODELOS:
-        modelos = f"""<div class="cab-secao"><div><p class="eyebrow">Modelos</p><h2>Docs, Apresentações e Notion</h2></div></div>
+        modelos = f"""<div class="cab-secao"><div><p class="eyebrow">Modelos</p><h2>{len(MODELOS)} modelos para o Notion</h2></div></div>
+<p class="nota-notion">Clique no modelo e depois em <b>Duplicar</b>, no canto de cima. A cópia vai para o seu Notion. Precisa de uma conta grátis no Notion.</p>
 <div class="posts">
-{"".join(_card_planilha(m) for m in MODELOS)}
+{"".join(_card_modelo(m) for m in MODELOS)}
 </div>"""
     lista_ld = [{"@type": "ListItem", "position": i + 1, "url": f"{site}{_url(p)}", "name": p["nome"]} for i, p in enumerate(PLANILHAS)]
+    lista_ld += [{"@type": "ListItem", "position": len(PLANILHAS) + i + 1, "url": m["link"], "name": f"Modelo Notion: {m['nome']}"} for i, m in enumerate(MODELOS)]
     conteudo = f"""<section class="cab-pagina grade" style="border-top:1px solid var(--grade);border-bottom:1px solid var(--grade)">
 <div class="container entra">
 <p class="eyebrow">Grátis para baixar</p>
 <h1>Planilhas e modelos <span class="serif">grátis</span></h1>
-<p>Planilhas prontas para organizar as finanças e o seu negócio. Baixe sem cadastro e use no Google Planilhas ou no Excel. Cada uma vem com uma aba que explica como usar.</p>
+<p>Planilhas prontas para organizar as finanças e o seu negócio. Baixe sem cadastro e use no Google Planilhas ou no Excel. Cada uma vem com uma aba que explica como usar.{" Tem também modelos para duplicar no Notion." if MODELOS else ""}</p>
 </div>
 </section>
 <section class="secao container">
