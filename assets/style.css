@@ -259,3 +259,25 @@ img{max-width:100%;height:auto}
 .faixa span{padding:0 .45em;font-weight:800;font-size:clamp(38px,6.5vw,84px);letter-spacing:-.03em;line-height:1;color:var(--tinta);opacity:.045;white-space:nowrap}
 .faixa span:nth-child(3n+2){font-family:var(--serif);font-style:italic;font-weight:400;color:var(--framboesa-viva);opacity:.10}
 [data-tema="escuro"] .faixa span{opacity:.07}
+/* Posts: trilha, resposta rápida, sumário, perguntas frequentes e leia também */
+.trilha{font-size:14px;color:var(--texto3);margin-bottom:28px}
+.trilha a{color:var(--texto2);font-weight:600}
+.artigo .info a{color:inherit;text-decoration:underline}
+.resposta-curta{background:var(--bruma);border-left:4px solid var(--vinho);border-radius:var(--raio);padding:18px 22px;margin:28px 0 0}
+.resposta-curta .rotulo{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--vinho);margin:0 0 6px;font-weight:600}
+.resposta-curta p{margin:0}
+.ver-no-youtube{font-size:14px;color:var(--texto3);margin:-14px 0 0}
+.sumario{background:var(--cartao);border:1px solid var(--borda);border-radius:var(--raio);padding:18px 22px;margin:28px 0}
+.sumario p{margin:0 0 8px;font-weight:700}
+.sumario ol{margin:0;padding-left:20px;color:var(--texto2)}
+.sumario li{margin:4px 0}
+.corpo h2[id],.faq h2{scroll-margin-top:90px}
+.faq h3{font-size:18px;margin:22px 0 6px}
+.faq p{margin:0}
+.relacionados{margin:40px 0 0;padding-top:24px;border-top:1px solid var(--borda)}
+.relacionados h2{font-size:22px;margin:0 0 12px}
+.relacionados ul{margin:0;padding-left:20px}
+.relacionados li{margin:6px 0}
+
+/* Esconde de verdade o que o JavaScript marca como hidden (filtro do blog, aviso de cookies, busca vazia) */
+[hidden]{display:none !important}

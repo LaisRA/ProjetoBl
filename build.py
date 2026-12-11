@@ -16,7 +16,7 @@ WHATS_CUPOM = WHATS + "?text=Ol%C3%A1%20Lais!%20Quero%20um%20c%C3%B3digo%20promo
 YOUTUBE = "https://www.youtube.com/@laisranieletech"
 INSTAGRAM = "https://www.instagram.com/laisdeanjos/"
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
-CATEGORIAS = ["Gestão Financeira", "Automação Comercial", "IA & Google"]
+CATEGORIAS = ["Gestão Financeira", "Automação Comercial", "IA & Google", "Google Workspace"]
 
 e = html.escape
 
@@ -97,13 +97,32 @@ ICONE_LUA = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke=
 SETA = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 
 
-def og_imagem():
-    if (RAIZ / "assets" / "og-image.jpg").exists():
-        return f'<meta property="og:image" content="{SITE}/assets/og-image.jpg">\n'
+def og_imagem(imagem=None):
+    if not imagem and (RAIZ / "assets" / "og-image.jpg").exists():
+        imagem = f"{SITE}/assets/og-image.jpg"
+    if imagem:
+        return f'<meta property="og:image" content="{e(imagem)}">\n<meta name="twitter:card" content="summary_large_image">\n'
     return ""
 
 
-def pagina(titulo, descricao, caminho, conteudo, atual=""):
+def json_ld(dados):
+    """Dados estruturados (schema.org) em JSON-LD, seguros para ir dentro de <script>."""
+    texto = json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
+    return '<script type="application/ld+json">' + texto.replace("</", "<\\/") + "</script>\n"
+
+
+AUTORA = {
+    "@type": "Person",
+    "@id": f"{SITE}/#lais",
+    "name": "Lais Raniele",
+    "url": f"{SITE}/sobre/",
+    "jobTitle": "Criadora de conteúdo de tecnologia e produtividade",
+    "description": "Criadora do canal @laisranieletech e do blog laisraniele.com.br, com tutoriais de Google Planilhas, Docs, Drive, Gmail e Gemini para iniciantes.",
+    "sameAs": [YOUTUBE, INSTAGRAM],
+}
+
+
+def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", imagem=None, dados=None, extra=""):
     url = SITE + caminho
     def item(href, nome, chave):
         cur = ' aria-current="page"' if atual == chave else ""
@@ -118,11 +137,13 @@ def pagina(titulo, descricao, caminho, conteudo, atual=""):
 <meta name="author" content="Lais Raniele">
 <meta name="theme-color" content="#F8F7F5">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{tipo}">
+<meta property="og:site_name" content="Lais Raniele">
+<meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(descricao)}">
 <meta property="og:url" content="{url}">
-{og_imagem()}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+{og_imagem(imagem)}{extra}{"".join(json_ld(d) for d in (dados or []))}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <script>if(location.hash.indexOf('#/')===0){{location.replace(location.hash.slice(1)||'/')}}document.documentElement.classList.add('js');try{{var t=localStorage.getItem('tema');if(t==='escuro'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-tema','escuro')}}catch(e){{}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -258,7 +279,11 @@ def home(posts):
 </section>"""
     return pagina("Lais Raniele: IA, Gestão Financeira e Automação Google",
                   "Tutoriais práticos de IA, gestão financeira e automação no Google Planilhas, Gmail e Gemini, com fórmulas, prompts e scripts prontos.",
-                  "/", conteudo, "inicio")
+                  "/", conteudo, "inicio", dados=[
+                      {"@context": "https://schema.org", "@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/",
+                       "name": "Lais Raniele", "description": "Tutoriais de IA, Google Planilhas, Docs, Drive, Gmail e Gemini para iniciantes.",
+                       "inLanguage": "pt-BR", "publisher": {"@id": f"{SITE}/#lais"}},
+                      {"@context": "https://schema.org", **AUTORA}])
 
 
 def blog(posts):
@@ -288,13 +313,69 @@ def blog(posts):
                   "/blog/", conteudo, "blog")
 
 
-def artigo(p, anterior, proximo):
-    corpo = "\n".join(bloco(b) for b in p.get("blocos", []))
+def ancora(texto):
+    """Transforma um subtítulo em id de âncora (sem acento, com hífens)."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", re.sub(r"[*`]", "", texto)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:60]
+
+
+def iso(data):
+    return f"{data}T08:00:00-03:00"
+
+
+def miniatura_video(vid):
+    return f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+
+
+def texto_puro(t):
+    """Tira a marcação **, ` e [rótulo](link) para usar o texto em dados estruturados."""
+    t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r"\1", t)
+    return re.sub(r"\*\*|`|(?<![\w*])\*(?=\S)|(?<=\S)\*(?![\w*])", "", t)
+
+
+def relacionados(p, posts):
+    """Até 3 posts da mesma categoria (os mais recentes), completando com os mais recentes do blog."""
+    outros = [x for x in posts if x["slug"] != p["slug"]]
+    mesmos = [x for x in outros if x["cat"] == p["cat"]]
+    lista = (mesmos + [x for x in outros if x not in mesmos])[:3]
+    if not lista:
+        return ""
+    itens = "".join(f'<li><a href="/artigo/{x["slug"]}/">{e(x["titulo"])}</a></li>' for x in lista)
+    return f'<aside class="relacionados" aria-labelledby="leia-tambem"><h2 id="leia-tambem">Leia também</h2><ul>{itens}</ul></aside>'
+
+
+def artigo(p, anterior, proximo, posts=()):
+    blocos = p.get("blocos", [])
+    partes = []
+    titulos = []
+    for b in blocos:
+        if b["tipo"] == "subtitulo":
+            i = ancora(b["texto"])
+            titulos.append((i, b["texto"]))
+            partes.append(f'<h2 id="{i}">{rico(b["texto"])}</h2>')
+        else:
+            partes.append(bloco(b))
+    faq = p.get("faq") or []
+    if faq:
+        titulos.append(("perguntas-frequentes", "Perguntas frequentes"))
+        partes.append('<section class="faq" aria-labelledby="perguntas-frequentes"><h2 id="perguntas-frequentes">Perguntas frequentes</h2>'
+                      + "".join(f'<h3>{rico(f["pergunta"])}</h3><p>{rico(f["resposta"])}</p>' for f in faq) + "</section>")
+    corpo = "\n".join(partes)
+    sumario = ""
+    if len(titulos) >= 4:
+        sumario = ('<nav class="sumario" aria-label="Neste post"><p>Neste post</p><ol>'
+                   + "".join(f'<li><a href="#{i}">{rico(t)}</a></li>' for i, t in titulos) + "</ol></nav>")
+    resposta = ""
+    if p.get("respostaCurta"):
+        resposta = f'<div class="resposta-curta"><p class="rotulo">Resposta rápida</p><p>{rico(p["respostaCurta"])}</p></div>'
+    url = f"{SITE}/artigo/{p['slug']}/"
+    vid = (p.get("youtubeId") or "").strip()
     video = ""
-    if p.get("youtubeId"):
-        vid = e(p["youtubeId"].strip())
-        video = (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="Vídeo: {e(p["titulo"])}" '
-                 'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>')
+    if vid:
+        video = (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e(vid)}" title="Vídeo: {e(p["titulo"])}" '
+                 'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>'
+                 f'<p class="ver-no-youtube"><a href="https://www.youtube.com/watch?v={e(vid)}" rel="noopener">Assistir no YouTube</a> · inscreva-se no canal <a href="{YOUTUBE}" rel="noopener">@laisranieletech</a></p>')
     modelo = ""
     if p.get("linkTemplate"):
         itens = "".join(f"<li>{rico(i)}</li>" for i in p.get("itensTemplate", []))
@@ -306,22 +387,80 @@ def artigo(p, anterior, proximo):
         a = f'<a href="/artigo/{anterior["slug"]}/"><small>← Post anterior</small>{e(anterior["titulo"])}</a>' if anterior else ""
         b = f'<a class="prox" href="/artigo/{proximo["slug"]}/"><small>Próximo post →</small>{e(proximo["titulo"])}</a>' if proximo else ""
         nav = f'<nav class="navegar" aria-label="Outros posts">{a}{b}</nav>'
+    atualizado = p.get("atualizado") or p["data"]
+    datas = f'<time datetime="{p["data"]}">{data_br(p["data"])}</time>'
+    if atualizado != p["data"]:
+        datas += f' · atualizado em <time datetime="{atualizado}">{data_br(atualizado)}</time>'
     conteudo = f"""<div class="progresso" aria-hidden="true"></div>
 <article class="artigo">
-<a class="voltar" href="/blog/">← Voltar para o blog</a>
+<nav class="trilha" aria-label="Você está em"><a href="/">Início</a> › <a href="/blog/">Blog</a> › <span>{e(p['cat'])}</span></nav>
 <span class="etiqueta">{e(p['cat'])}</span>
 <h1>{e(p['titulo'])}</h1>
 <p class="resumo">{e(p['resumo'])}</p>
-<p class="info">Lais Raniele · {data_br(p['data'])} · {p['min']} min de leitura</p>
+<p class="info">Por <a href="/sobre/" rel="author">Lais Raniele</a> · {datas} · {p['min']} min de leitura</p>
+{resposta}
 {video}
+{sumario}
 <div class="corpo">
 {corpo}
 {modelo}
 </div>
 <div style="margin-top:48px">{bloco_workspace("h3")}</div>
+{relacionados(p, posts)}
 {nav}
 </article>"""
-    return pagina(f"{p['titulo']} | Lais Raniele", p["resumo"], f"/artigo/{p['slug']}/", conteudo, "blog")
+    imagem = miniatura_video(vid) if vid else f"{SITE}/assets/og-image.jpg"
+    post_ld = {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": p["titulo"],
+        "description": p["resumo"],
+        "inLanguage": "pt-BR",
+        "datePublished": iso(p["data"]),
+        "dateModified": iso(atualizado),
+        "author": AUTORA,
+        "publisher": {"@type": "Person", "@id": f"{SITE}/#lais", "name": "Lais Raniele", "url": f"{SITE}/sobre/"},
+        "mainEntityOfPage": url,
+        "url": url,
+        "image": imagem,
+        "articleSection": p["cat"],
+    }
+    if p.get("palavras"):
+        post_ld["keywords"] = ", ".join(p["palavras"])
+    dados = [post_ld, {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Início", "item": f"{SITE}/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"},
+            {"@type": "ListItem", "position": 3, "name": p["titulo"], "item": url},
+        ],
+    }]
+    if vid:
+        dados.append({
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": p.get("tituloVideo") or p["titulo"],
+            "description": p["resumo"],
+            "thumbnailUrl": [miniatura_video(vid)],
+            "uploadDate": iso(p.get("dataVideo") or p["data"]),
+            "embedUrl": f"https://www.youtube.com/embed/{vid}",
+            "url": f"https://www.youtube.com/watch?v={vid}",
+            "inLanguage": "pt-BR",
+            "author": {"@id": f"{SITE}/#lais"},
+        })
+    if faq:
+        dados.append({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": texto_puro(f["pergunta"]),
+                            "acceptedAnswer": {"@type": "Answer", "text": texto_puro(f["resposta"])}} for f in faq],
+        })
+    extra = (f'<meta property="article:published_time" content="{iso(p["data"])}">\n'
+             f'<meta property="article:modified_time" content="{iso(atualizado)}">\n'
+             '<meta property="article:author" content="Lais Raniele">\n')
+    return pagina(f"{p['titulo']} | Lais Raniele", p["resumo"], f"/artigo/{p['slug']}/", conteudo, "blog",
+                  tipo="article", imagem=imagem, dados=dados, extra=extra)
 
 
 def sobre():
@@ -394,7 +533,8 @@ def sobre():
 </div>
 </section>"""
     return pagina("Sobre mim | Lais Raniele", "Conheça a Lais Raniele: criadora de conteúdo, afiliada Google Workspace e entusiasta de IA aplicada a finanças e automação.",
-                  "/sobre/", conteudo, "sobre")
+                  "/sobre/", conteudo, "sobre", tipo="profile",
+                  dados=[{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": AUTORA}])
 
 
 def privacidade():
@@ -433,6 +573,21 @@ def redirecionamento(destino):
             f'<body><a href="{destino}">Continuar</a></body></html>\n')
 
 
+def llms(posts):
+    """Resumo do site para assistentes de IA (padrão llms.txt): quem escreve, sobre o quê e os posts."""
+    linhas = ["# Lais Raniele", "",
+              "> Blog de tecnologia e produtividade em português do Brasil, para iniciantes: tutoriais passo a passo de "
+              "Google Planilhas, Google Docs, Google Apresentações, Google Forms, Drive, Gmail, Gemini e outras ferramentas de IA do Google. "
+              "Cada post acompanha um vídeo do canal @laisranieletech no YouTube.", "",
+              "Autora: Lais Raniele, criadora do canal @laisranieletech e afiliada do Google Workspace. "
+              f"Sobre: {SITE}/sobre/ · YouTube: {YOUTUBE}", ""]
+    for cat in CATEGORIAS:
+        dela = [p for p in posts if p["cat"] == cat]
+        if dela:
+            linhas += [f"## {cat}", ""] + [f"- [{p['titulo']}]({SITE}/artigo/{p['slug']}/): {p['resumo']}" for p in dela] + [""]
+    return "\n".join(linhas)
+
+
 def gravar(caminho, texto):
     destino = DIST / caminho
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -456,10 +611,13 @@ def main():
     for i, p in enumerate(posts):
         anterior = posts[i + 1] if i + 1 < len(posts) else None
         proximo = posts[i - 1] if i > 0 else None
-        gravar(f"artigo/{p['slug']}/index.html", artigo(p, anterior, proximo))
-    urls = ["/", "/blog/", "/sobre/", "/privacidade/"] + [f"/artigo/{p['slug']}/" for p in posts]
+        gravar(f"artigo/{p['slug']}/index.html", artigo(p, anterior, proximo, posts))
+    recente = max((p.get("atualizado") or p["data"]) for p in posts) if posts else None
+    urls = [("/", recente), ("/blog/", recente), ("/sobre/", None), ("/privacidade/", None)] + [
+        (f"/artigo/{p['slug']}/", p.get("atualizado") or p["data"]) for p in posts]
     gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + "".join(f"<url><loc>{SITE}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+           + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n")
+    gravar("llms.txt", llms(posts))
     gravar("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     gravar("CNAME", "laisraniele.com.br\n")
     shutil.copy(RAIZ / "ads.txt", DIST / "ads.txt")

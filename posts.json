@@ -1,5 +1,1098 @@
 [
  {
+  "slug": "gemini-google-planilhas-controle-de-gastos-sem-formulas",
+  "cat": "IA & Google",
+  "data": "2026-12-11",
+  "min": 5,
+  "titulo": "Como usar o Gemini no Google Planilhas para criar um controle de gastos (sem fórmulas)",
+  "resumo": "Veja onde fica o Gemini no Google Planilhas, o pedido exato que eu usei e como ele monta sozinho um painel de gastos com total automático, resumo por categoria e gráfico.",
+  "tituloVideo": "Pedi uma planilha pro Gemini e ele montou o painel inteiro",
+  "palavras": [
+   "Gemini no Google Planilhas",
+   "controle de gastos",
+   "planilha de gastos com IA",
+   "Google Sheets"
+  ],
+  "respostaCurta": "Abra uma planilha em branco, clique em **Gemini** no menu de cima e faça um pedido completo: o que controlar, quais colunas, quantos exemplos e o que deve aparecer no final. O Gemini mostra um plano, você clica em **Aprovar** e ele cria a tabela, o total com fórmula, o resumo por categoria e o gráfico.",
+  "faq": [
+   {
+    "pergunta": "O Gemini no Google Planilhas é grátis?",
+    "resposta": "Depende da conta. Em conta pessoal, o Gemini dentro do Planilhas vem com o plano Google AI Pro. Em conta de trabalho, ele faz parte dos planos do Google Workspace com Gemini. Na conta gratuita comum, normalmente o botão não aparece."
+   },
+   {
+    "pergunta": "Preciso saber fórmulas para usar?",
+    "resposta": "Não. Você descreve o que quer em português e o Gemini escreve as fórmulas por você. Vale clicar no total depois para ver a fórmula na barra e conferir que o número é calculado, e não digitado."
+   },
+   {
+    "pergunta": "O total atualiza sozinho quando eu mudo um valor?",
+    "resposta": "Sim. No teste do vídeo eu troquei o valor do supermercado para R$ 1.200 e o total, o resumo por categoria e as porcentagens mudaram na hora."
+   },
+   {
+    "pergunta": "Posso usar a planilha com os meus gastos de verdade?",
+    "resposta": "Pode. Apague as linhas de exemplo e lance os seus gastos. A categoria já vem com lista suspensa, então é só escolher em vez de digitar."
+   },
+   {
+    "pergunta": "A IA pode errar os cálculos?",
+    "resposta": "Pode. Confira o total e algumas somas antes de confiar nos números, principalmente na primeira vez."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Olha que coisa boa: um painel de gastos com total, categorias coloridas, resumo e gráfico, e eu **não escrevi nenhuma fórmula**. Fiz um único pedido para o **Gemini dentro do Google Planilhas** e ele montou tudo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Neste post eu mostro o passo a passo, o pedido exato que usei (é só copiar) e como conferir se a planilha está calculando certo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google com o Gemini liberado no Planilhas.",
+     "Uma planilha em branco no [Google Planilhas](https://sheets.google.com).",
+     "Uns 5 minutos, porque o Gemini leva um pouquinho para montar tudo."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não está vendo o Gemini?",
+    "texto": "O Gemini dentro dos apps do Google não aparece em toda conta. Em conta pessoal, ele vem com o plano **Google AI Pro**; em conta de trabalho, com os planos do **Google Workspace** que incluem o Gemini. Se o botão não aparece para você, é a sua conta que ainda não tem o recurso."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Onde fica o Gemini no Google Planilhas?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra uma planilha em branco. No menu lá em cima, clique em **Gemini**. Um painel abre do lado direito da tela, e é nele que você escreve o pedido."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Qual pedido fazer para o Gemini montar a planilha?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O segredo é pedir **completo**. Diga o que você quer controlar, quais colunas, quantos exemplos e o que precisa aparecer no final. Este é o pedido que eu usei no vídeo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para o Gemini",
+    "linguagem": "texto",
+    "conteudo": "Crie uma planilha de controle de gastos do mês com Data, Categoria, Descrição e Valor, com 8 exemplos inventados em reais, o total e um gráfico por categoria."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo a passo: do pedido à planilha pronta"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Cole o pedido no painel do Gemini e aperte **Enter**.",
+     "Em vez de sair escrevendo, o Gemini mostra primeiro um **plano** com as etapas. Leia e, se estiver de acordo, clique em **Aprovar**.",
+     "Agora é só assistir: ele cria o título e o layout, depois a tabela com os exemplos, o resumo por categoria, as porcentagens e o gráfico.",
+     "Se alguma célula mostrar erro no meio do caminho, calma. Ele confere tudo antes de terminar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo eu acelerei essa parte, mas na vida real leva uns minutinhos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como conferir se o total é calculado de verdade"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique na célula do **total de gastos**. Se aparecer uma fórmula na barra lá em cima, ótimo: o número é calculado, e não digitado. Os lançamentos já vêm com data, valor em reais e uma **lista suspensa** na categoria, então é só clicar e escolher."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para testar, troque um valor. Eu mudei o supermercado para **R$ 1.200**, apertei Enter, e o total, o resumo por categoria e as porcentagens mudaram sozinhos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O gráfico por categoria"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Rolando a planilha, você encontra o gráfico por categoria. De bater o olho dá para ver para onde o dinheiro está indo. Depois é só apagar os exemplos e colocar os seus gastos de verdade."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira sempre os números",
+    "texto": "A inteligência artificial também erra. Antes de usar a planilha para decidir alguma coisa, confira o total e algumas somas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Prefere uma planilha financeira completa, com abas para o ano todo? Veja [como criar uma planilha financeira automática para 2027](https://laisraniele.com.br/artigo/planilha-financeira-2027-google-sheets-automatica/). E se quiser que a IA classifique seus gastos direto nas células, leia sobre [a função IA do Gemini no Google Sheets](https://laisraniele.com.br/artigo/gemini-funcao-ai-google-sheets-financas-gratis/)."
+   }
+  ]
+ },
+ {
+  "slug": "curriculo-com-gemini-google-docs-passo-a-passo",
+  "cat": "IA & Google",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Como fazer currículo com o Gemini no Google Docs: passo a passo e modelo de pedido",
+  "resumo": "Aprenda a pedir para o Gemini montar seu currículo dentro do Google Docs, o que revisar antes de enviar, como pedir ajustes e como salvar em PDF. Com um modelo de pedido para copiar.",
+  "tituloVideo": "Currículo pronto com o Gemini no Google Docs (passo a passo)",
+  "palavras": [
+   "currículo com IA",
+   "Gemini no Google Docs",
+   "como fazer currículo",
+   "currículo em PDF"
+  ],
+  "respostaCurta": "Abra um documento em branco no Google Docs e use a caixa **Escreva com o Gemini**. Diga para qual vaga é, quanto tempo de experiência você tem e o que sabe fazer. Depois **revise tudo**, porque a IA inventa empresas, datas e números, peça ajustes na mesma caixa e baixe em **Arquivo > Baixar > Documento PDF**.",
+  "faq": [
+   {
+    "pergunta": "Qualquer pessoa consegue usar o Gemini no Google Docs?",
+    "resposta": "Não. A caixa Escreva com o Gemini depende da conta: em conta pessoal ela vem com o plano Google AI Pro, e em conta de trabalho com os planos do Google Workspace com Gemini."
+   },
+   {
+    "pergunta": "O Gemini inventa informações no currículo?",
+    "resposta": "Inventa, sim. No teste ele criou empresas, datas e até porcentagens de resultado. Troque tudo pelos seus dados reais e apague o que não for verdade antes de enviar."
+   },
+   {
+    "pergunta": "Como mudar só uma parte do currículo?",
+    "resposta": "Peça na mesma caixa do Gemini, por exemplo: deixe o resumo profissional com no máximo duas linhas. Ele mostra em vermelho o que vai sair e o texto novo, e você escolhe Aceitar ou Rejeitar."
+   },
+   {
+    "pergunta": "Por que enviar o currículo em PDF?",
+    "resposta": "Porque o PDF mantém fontes, títulos e espaçamentos iguais em qualquer computador. Um arquivo do Docs ou do Word pode desconfigurar no computador de quem recebe."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Se você trava na hora de começar o currículo, este post é para você. O currículo do vídeo, com resumo, experiência, formação e habilidades, saiu de **um único pedido** para o **Gemini dentro do Google Docs**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Eu usei uma pessoa inventada, a Ana Souza, que vai concorrer a uma vaga de assistente administrativo. Você vai fazer igual, só que com os seus dados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Onde fica o Gemini no Google Docs?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra um documento em branco no [Google Docs](https://docs.google.com). Na parte de baixo da página aparece a caixa **Escreva com o Gemini**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A caixa não apareceu?",
+    "texto": "O Gemini dentro dos apps do Google não aparece em toda conta. Em conta pessoal, ele vem com o plano **Google AI Pro**; em conta de trabalho, com os planos do **Google Workspace** que incluem o Gemini. Se o botão não aparece para você, é a sua conta que ainda não tem o recurso."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que pedir para o Gemini escrever o currículo?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Diga três coisas: **para qual vaga** é, **quanto tempo de experiência** você tem e **o que você sabe fazer**. Copie o modelo abaixo e troque o que está entre colchetes:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Modelo de pedido",
+    "linguagem": "texto",
+    "conteudo": "Crie um currículo de uma página para uma vaga de [VAGA], com meu nome [NOME], [TEMPO] de experiência em [O QUE VOCÊ FAZ]."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aperte **Enter** e espere um pouquinho. O Gemini escreve direto na página, já com títulos, fontes e espaçamento organizados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que revisar antes de enviar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esta é a parte mais importante: **leia tudo**. A inteligência artificial inventa empresas, datas e até porcentagens de resultado. Confira cada item:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Nome, cargo e contatos:** estão certinhos?",
+     "**Experiência:** troque as empresas e as datas pelas suas, de verdade.",
+     "**Resultados e números:** apague qualquer porcentagem que você não consiga comprovar.",
+     "**Tamanho:** eu pedi uma página e ele passou um pouco. Corte o que for demais."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pedir um ajuste sem reescrever tudo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer mudar alguma coisa? Peça na mesma caixa. Eu pedi para deixar o **resumo profissional mais curto, com no máximo duas linhas**. O Gemini marca em vermelho o que vai sair e mostra o texto novo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nada muda sem você deixar: clique em **Aceitar** se gostou, ou em **Rejeitar** se não gostou."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como salvar o currículo em PDF"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique em **Arquivo**.",
+     "Vá em **Baixar**.",
+     "Escolha **Documento PDF (.pdf)**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Assim o seu currículo não desconfigura no computador de quem receber."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Vai precisar apresentar algum trabalho também? Veja [como criar uma apresentação com o Gemini no Google Slides](https://laisraniele.com.br/artigo/apresentacao-com-gemini-google-slides-passo-a-passo/)."
+   }
+  ]
+ },
+ {
+  "slug": "apresentacao-com-gemini-google-slides-passo-a-passo",
+  "cat": "IA & Google",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Como criar uma apresentação com o Gemini no Google Slides (passo a passo)",
+  "resumo": "Veja como pedir para o Gemini criar uma apresentação completa no Google Apresentações: o pedido, as fontes que ele consulta, a escolha do estilo, a edição dos slides e a hora de apresentar.",
+  "tituloVideo": "Slides prontos com IA: o Gemini montou minha apresentação",
+  "palavras": [
+   "Gemini no Google Slides",
+   "apresentação com IA",
+   "Google Apresentações",
+   "slides prontos"
+  ],
+  "respostaCurta": "Abra uma apresentação nova no Google Apresentações (Google Slides), escolha **Apresentação** na tela de boas-vindas e diga ao Gemini o assunto, quantos slides e para quem é. Ele pergunta onde pode pesquisar e qual estilo você prefere, monta os slides e deixa tudo editável. Revise o texto antes de apresentar.",
+  "faq": [
+   {
+    "pergunta": "Google Slides e Google Apresentações são a mesma coisa?",
+    "resposta": "Sim. Google Apresentações é o nome do Google Slides em português."
+   },
+   {
+    "pergunta": "O Gemini lê meus arquivos do Drive para criar os slides?",
+    "resposta": "Ele pode, se você deixar. Antes de criar, ele pergunta onde pode pesquisar, e o Drive costuma vir marcado. Se não quiser que ele consulte seus arquivos, desmarque o Drive antes de clicar em Avançar."
+   },
+   {
+    "pergunta": "Dá para editar os slides que o Gemini criou?",
+    "resposta": "Dá. Os slides não são imagens travadas: clique em qualquer texto para trocar as palavras, e mude o que quiser como em qualquer apresentação."
+   },
+   {
+    "pergunta": "Quanto tempo o Gemini leva para montar a apresentação?",
+    "resposta": "Alguns minutos. No vídeo eu acelerei essa parte para não ficar longo."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Cinco slides com título, imagens e design combinando, e eu não montei nenhum deles. Pedi para o **Gemini dentro do Google Apresentações** (o Google Slides) e ele fez o trabalho pesado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É ótimo para trabalho da escola, da faculdade ou aquela reunião em que você precisa mostrar alguma coisa e não tem tempo de pensar em design."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como começar uma apresentação com o Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra uma apresentação nova no [Google Apresentações](https://slides.google.com). Na tela de boas-vindas, escolha **Apresentação** para o Gemini gerar tudo completo. O painel dele abre do lado direito."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não apareceu o Gemini?",
+    "texto": "O Gemini dentro dos apps do Google não aparece em toda conta. Em conta pessoal, ele vem com o plano **Google AI Pro**; em conta de trabalho, com os planos do **Google Workspace** que incluem o Gemini. Se o botão não aparece para você, é a sua conta que ainda não tem o recurso."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que escrever no pedido?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Diga **o assunto**, **quantos slides** você quer e **para quem é**. Este foi o pedido que eu usei:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para o Gemini",
+    "linguagem": "texto",
+    "conteudo": "Crie uma apresentação de 5 slides sobre como organizar a rotina de estudos, com linguagem simples para iniciantes."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes, privacidade e estilo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes de criar, o Gemini pergunta **onde pode pesquisar**. Repare que o **Drive** costuma vir marcado. Se você não quer que ele consulte os seus arquivos, desmarque o Drive e clique em **Avançar**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois ele faz duas perguntinhas: **qual estilo visual** você prefere e **quais tópicos** quer destacar. Marque o que combina com você e avance."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O Gemini montando os slides"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora é só assistir. Ele planeja o conteúdo, cria os slides, aplica o design e no final ainda confere o resultado. Na vida real leva alguns minutos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meu teste, saiu a capa, um slide sobre o lugar de estudo, um cronograma, pausas e revisões, e um fechamento. Clique em cada slide para ler e conferir o texto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dá para editar e apresentar?"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Editar:** clique em qualquer texto e troque as palavras do seu jeito. Não é uma imagem travada.",
+     "**Apresentar:** clique em **Apresentação de slides**, lá em cima, e use as setas do teclado para passar.",
+     "**Sair:** aperte a tecla **Esc**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Leia antes de apresentar",
+    "texto": "A IA pode errar informações. Leia todos os slides antes de mostrar para alguém."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gostou? O Gemini também escreve no Google Docs: veja [como fazer currículo com o Gemini no Google Docs](https://laisraniele.com.br/artigo/curriculo-com-gemini-google-docs-passo-a-passo/)."
+   }
+  ]
+ },
+ {
+  "slug": "lista-suspensa-colorida-caixa-de-selecao-google-planilhas",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Como criar lista suspensa colorida e caixa de seleção no Google Planilhas",
+  "resumo": "Passo a passo para criar uma lista suspensa com cores (Pendente, Fazendo, Concluído), inserir caixas de seleção e contar as tarefas concluídas com CONT.SE no Google Planilhas.",
+  "tituloVideo": "Lista suspensa colorida no Google Planilhas (passo a passo)",
+  "palavras": [
+   "lista suspensa Google Planilhas",
+   "caixa de seleção",
+   "CONT.SE",
+   "planilha de tarefas"
+  ],
+  "respostaCurta": "Selecione as células, vá em **Inserir > Lista suspensa**, escreva as opções (por exemplo Pendente, Fazendo e Concluído) e clique na bolinha ao lado de cada uma para escolher a cor. Para caixinhas de marcar, use **Inserir > Caixa de seleção**, e para contar as marcadas use `=CONT.SE(D2:D7;VERDADEIRO)`.",
+  "faq": [
+   {
+    "pergunta": "A lista suspensa do Google Planilhas é grátis?",
+    "resposta": "É. Lista suspensa, cores e caixa de seleção funcionam em qualquer conta Google, inclusive a gratuita."
+   },
+   {
+    "pergunta": "A palavra da lista aparece cortada. O que fazer?",
+    "resposta": "Alargue um pouco a coluna, arrastando a divisa entre as letras das colunas lá em cima."
+   },
+   {
+    "pergunta": "Como contar quantas caixas de seleção estão marcadas?",
+    "resposta": "Use a fórmula =CONT.SE(D2:D7;VERDADEIRO), trocando D2:D7 pelo intervalo das suas caixinhas. Caixa marcada vale VERDADEIRO, então a fórmula conta só as marcadas."
+   },
+   {
+    "pergunta": "Dá para mudar as opções da lista depois?",
+    "resposta": "Dá. Selecione as células, abra Inserir > Lista suspensa de novo e edite, apague ou acrescente opções no painel da direita."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Status coloridos, caixinhas para marcar e um contador que anda sozinho. Dá para deixar sua lista de tarefas assim no **Google Planilhas** em poucos minutos, e é **de graça**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Eu comecei com uma tabela simples: a **tarefa**, a **pessoa responsável**, o **status** e uma coluna chamada **Feito**. Pode fazer junto comigo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como criar uma lista suspensa colorida"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Selecione** as células do status: clique na primeira e arraste até a última.",
+     "Vá no menu **Inserir** e clique em **Lista suspensa**. Um painel abre do lado direito.",
+     "Escreva as opções: **Pendente**, **Fazendo** e, clicando em **Adicionar outro item**, **Concluído**.",
+     "Clique na **bolinha** ao lado de cada opção e escolha a cor: vermelho claro para Pendente, amarelo para Fazendo e verde para Concluído.",
+     "Clique no botão **Concluído** do painel."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pronto. Agora é só clicar na célula e escolher. Sem digitar, sem erro de escrita, e dá para bater o olho e ver o que está atrasado."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A palavra apareceu cortada?",
+    "texto": "Alargue um pouco a coluna e ela aparece inteira."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como inserir caixa de seleção no Google Planilhas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora o bônus. Selecione a coluna **Feito**, vá em **Inserir** e escolha **Caixa de seleção**. Um clique marca, outro clique desmarca."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como contar as tarefas concluídas automaticamente"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao lado da tabela, escreva esta fórmula. Ela olha para as caixinhas e conta só as marcadas (que valem VERDADEIRO):"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Contador de tarefas feitas",
+    "linguagem": "fórmula",
+    "conteudo": "=CONT.SE(D2:D7;VERDADEIRO)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Troque `D2:D7` pelo intervalo das suas caixas. A cada caixa que você marca, o número aumenta sozinho."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer ir além e fazer a planilha mudar de cor sozinha quando uma conta vence? Veja [como deixar contas vencidas em vermelho no Google Planilhas](https://laisraniele.com.br/artigo/contas-vencidas-em-vermelho-google-planilhas-formatacao-condicional/)."
+   }
+  ]
+ },
+ {
+  "slug": "contas-vencidas-em-vermelho-google-planilhas-formatacao-condicional",
+  "cat": "Gestão Financeira",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Contas vencidas em vermelho no Google Planilhas: formatação condicional passo a passo",
+  "resumo": "Monte uma planilha de contas a pagar que pinta de vermelho o que venceu e de verde o que já foi pago, com formatação condicional e duas fórmulas prontas para copiar.",
+  "tituloVideo": "Contas vencidas em vermelho no Google Planilhas (automático)",
+  "palavras": [
+   "formatação condicional Google Planilhas",
+   "contas a pagar",
+   "planilha de contas vencidas",
+   "HOJE()"
+  ],
+  "respostaCurta": "Selecione as linhas das contas, vá em **Formatar > Formatação condicional**, escolha **A fórmula personalizada é** e use `=E($B2<HOJE();$D2=FALSO)` com cor vermelha. Depois adicione outra regra com `=$D2=VERDADEIRO` em verde. A coluna B é o vencimento e a D é a caixa de seleção Pago.",
+  "faq": [
+   {
+    "pergunta": "O que quer dizer a fórmula =E($B2<HOJE();$D2=FALSO)?",
+    "resposta": "Ela diz: o vencimento (coluna B) é antes de hoje E a conta ainda não foi paga (a caixa da coluna D está desmarcada). Quando as duas coisas são verdade, a linha fica vermelha."
+   },
+   {
+    "pergunta": "Para que serve o cifrão ($) na fórmula?",
+    "resposta": "O cifrão trava a coluna. Assim a regra olha sempre para a coluna B e a coluna D de cada linha, e a linha inteira é pintada, não só uma célula."
+   },
+   {
+    "pergunta": "Minha tabela começa em outra linha ou coluna. Muda alguma coisa?",
+    "resposta": "Muda. As fórmulas do post são para uma tabela de A até D começando na linha 2. Se o vencimento estiver em outra coluna ou a tabela começar em outra linha, troque as letras e o número na fórmula."
+   },
+   {
+    "pergunta": "A cor muda sozinha quando a data passa?",
+    "resposta": "Muda. A função HOJE() usa a data do dia, então uma conta que vence hoje fica vermelha amanhã se você não marcar como paga."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Imagine uma planilha que pinta de **vermelho** a conta que venceu e de **verde** a que você já pagou, sozinha. É isso que a gente vai montar agora no **Google Planilhas**, com a famosa **formatação condicional**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como montar a tabela de contas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A tabela é simples, com quatro colunas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**A:** nome da conta.",
+     "**B:** data de vencimento.",
+     "**C:** valor.",
+     "**D:** Pago, com uma caixa de seleção (menu **Inserir > Caixa de seleção**)."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pintar de vermelho as contas vencidas"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Selecione todas as linhas das contas, **sem o cabeçalho**.",
+     "Vá em **Formatar** e clique em **Formatação condicional**. É ela que muda a cor de acordo com uma regra.",
+     "Em **Formatar células se**, role até o final e escolha **A fórmula personalizada é**.",
+     "Cole a fórmula abaixo.",
+     "No balde de tinta, escolha um **vermelho clarinho** e clique em **Concluído**."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Regra da conta vencida",
+    "linguagem": "fórmula",
+    "conteudo": "=E($B2<HOJE();$D2=FALSO)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ela quer dizer: **o vencimento é antes de hoje e a conta ainda não foi paga**. O cifrão serve para a linha inteira ser pintada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pintar de verde as contas pagas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique em **Adicionar outra regra**, escolha de novo **A fórmula personalizada é**, cole a fórmula abaixo, pinte de **verde claro** e conclua."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Regra da conta paga",
+    "linguagem": "fórmula",
+    "conteudo": "=$D2=VERDADEIRO"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Testando a planilha"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Paguei o aluguel? Marco a caixinha e a linha fica verde. E se eu mudar o vencimento da água para uma data que já passou, ela fica vermelha na mesma hora."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Tabela em outro lugar?",
+    "texto": "As fórmulas são para uma tabela de A até D começando na linha 2. Se a sua for diferente, troque as letras das colunas e o número da linha."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer um controle financeiro completo para o ano todo? Veja [a planilha financeira automática para 2027](https://laisraniele.com.br/artigo/planilha-financeira-2027-google-sheets-automatica/). E para status coloridos com um clique, aprenda a [criar lista suspensa colorida no Google Planilhas](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/)."
+   }
+  ]
+ },
+ {
+  "slug": "sumario-automatico-google-docs-passo-a-passo",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Como fazer sumário automático no Google Docs (com número de página)",
+  "resumo": "Aprenda a criar um sumário automático no Google Docs para trabalhos e relatórios, com número de página, e a atualizar o sumário quando o texto mudar. Sem digitar pontinhos.",
+  "tituloVideo": "Sumário automático no Google Docs (passo a passo fácil)",
+  "palavras": [
+   "sumário automático Google Docs",
+   "sumário de trabalho",
+   "índice Google Docs",
+   "Título 1"
+  ],
+  "respostaCurta": "Marque cada título do trabalho como **Título 1** (atalho **Ctrl + Alt + 1**), crie uma página em branco no começo com **Ctrl + Enter** e vá em **Inserir > Elementos de página > Sumário**, escolhendo o modelo com números de página. Quando mudar o texto, clique no sumário e na setinha redonda para atualizar.",
+  "faq": [
+   {
+    "pergunta": "Por que meu sumário aparece vazio?",
+    "resposta": "Porque o Docs só coloca no sumário o que está marcado como título. Clique em cada título do trabalho e mude de Texto normal para Título 1 (ou use Ctrl + Alt + 1)."
+   },
+   {
+    "pergunta": "Como atualizar o sumário depois de mudar o texto?",
+    "resposta": "Clique no sumário. Aparece uma setinha redonda do lado esquerdo: um clique nela e o sumário é refeito com os títulos e páginas atuais."
+   },
+   {
+    "pergunta": "Dá para ter subtítulos no sumário?",
+    "resposta": "Dá. Marque os subtítulos como Título 2 (Ctrl + Alt + 2) e eles aparecem recuados abaixo do título principal."
+   },
+   {
+    "pergunta": "O sumário do Google Docs segue as normas da ABNT?",
+    "resposta": "Ele faz a parte automática, com títulos e páginas. Fonte, recuo e numeração das seções dependem das normas que a sua escola ou faculdade pede, então confira com elas."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Chega de digitar pontinho por pontinho para montar o sumário do trabalho. O **Google Docs** faz isso sozinho, com número de página e tudo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo eu usei um trabalho sobre reciclagem, com introdução, dois tópicos e a conclusão, tudo escrito como texto normal. O segredo está em um detalhe: avisar para o Docs **o que é título**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: marque os títulos como Título 1"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique na palavra **Introdução**.",
+     "Abra a caixinha onde está escrito **Texto normal** e escolha **Título 1**.",
+     "Faça o mesmo com os outros títulos. Para ir mais rápido, clique na linha e aperte **Ctrl + Alt + 1**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Repare na barra da esquerda: os títulos já aparecem ali, e dá para clicar para pular de um para outro."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: crie uma página só para o sumário"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Coloque o cursor **antes da introdução** e aperte **Ctrl + Enter**. Assim você ganha uma página em branco só para o sumário."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: insira o sumário"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Volte para o começo do documento e vá em **Inserir > Elementos de página > Sumário**. Escolha o modelo **com números e pontinhos**. Pronto!"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como atualizar o sumário quando o texto mudar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Escreveu um tópico novo depois? Marque ele também como **Título 1**. Depois volte ao sumário e clique nele: aparece uma **setinha redonda** do lado esquerdo. Um clique, e o tópico novo entra na lista."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E cada linha do sumário é um atalho: clicou no nome, o documento vai direto para aquela parte."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira as normas",
+    "texto": "Fonte, recuo e numeração podem ter regras na sua escola ou faculdade. O Docs faz a parte chata, mas as normas são você quem confere."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Vai apresentar o trabalho também? Veja [como criar uma apresentação com o Gemini no Google Slides](https://laisraniele.com.br/artigo/apresentacao-com-gemini-google-slides-passo-a-passo/)."
+   }
+  ]
+ },
+ {
+  "slug": "mensagem-de-cobranca-educada-gemini-google-docs",
+  "cat": "IA & Google",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Como escrever uma mensagem de cobrança educada com o Gemini no Google Docs",
+  "resumo": "Transforme uma mensagem de cobrança escrita com pressa em um texto educado e profissional usando o Gemini no Google Docs, e depois deixe o tom mais leve para mandar no WhatsApp.",
+  "tituloVideo": "Como cobrar um cliente sem ser grosseiro (a IA escreve com você)",
+  "palavras": [
+   "mensagem de cobrança educada",
+   "como cobrar cliente",
+   "Gemini no Google Docs",
+   "reescrever texto com IA"
+  ],
+  "respostaCurta": "Escreva a cobrança do seu jeito no Google Docs, selecione o texto, clique no **lápis com estrelinha** do Gemini e peça: *Reescreva de forma educada, profissional e curta*. Clique em **Aceitar**. Se ficar formal demais, use **Refinar** e peça para deixar mais amigável para o WhatsApp. Leia antes de enviar.",
+  "faq": [
+   {
+    "pergunta": "Onde fica o Gemini para reescrever texto no Google Docs?",
+    "resposta": "Selecione o texto e clique no ícone de lápis com uma estrelinha que aparece ao lado. Ele só aparece em contas que têm o Gemini no Docs, como o plano Google AI Pro ou o Google Workspace com Gemini."
+   },
+   {
+    "pergunta": "Posso mudar o tom depois que o Gemini reescreveu?",
+    "resposta": "Pode. Selecione o texto de novo, clique em Refinar e diga o tom que você quer, por exemplo: deixe mais amigável, para mandar no WhatsApp."
+   },
+   {
+    "pergunta": "Funciona para outras mensagens além de cobrança?",
+    "resposta": "Funciona para qualquer texto difícil de escrever: recusar um pedido, pedir prazo, responder uma reclamação. A ideia é a mesma: escreva do seu jeito e peça o tom."
+   },
+   {
+    "pergunta": "Preciso conferir o texto antes de mandar?",
+    "resposta": "Sim. Leia tudo para ver se os valores e datas estão certos e se a mensagem continua com a sua cara."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Precisa **cobrar um cliente** e não sabe como falar sem parecer grosseira? Eu te mostro o que o **Gemini no Google Docs** faz com uma mensagem escrita no calor do momento."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: escreva do seu jeito"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra um documento no Google Docs e escreva do jeito que veio na cabeça, sem se preocupar. A minha ficou assim: *você ainda não pagou, preciso que pague logo porque estou com contas atrasadas*."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: peça para o Gemini reescrever"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Selecione** o texto.",
+     "Clique no **lápis com uma estrelinha** que aparece.",
+     "Na caixa que abre embaixo, diga como você quer o texto."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para o Gemini",
+    "linguagem": "texto",
+    "conteudo": "Reescreva de forma educada, profissional e curta."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não apareceu o lápis com estrelinha?",
+    "texto": "O Gemini dentro dos apps do Google não aparece em toda conta. Em conta pessoal, ele vem com o plano **Google AI Pro**; em conta de trabalho, com os planos do **Google Workspace** que incluem o Gemini. Se o botão não aparece para você, é a sua conta que ainda não tem o recurso."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: compare o antes e depois"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Gemini mostra o texto antigo **riscado em vermelho** e, embaixo, a versão nova, muito mais elegante. Gostou? Clique em **Aceitar** e o texto é trocado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como deixar a mensagem mais amigável para o WhatsApp"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ficou formal demais para o seu cliente? Selecione de novo, clique em **Refinar** e peça:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para mudar o tom",
+    "linguagem": "texto",
+    "conteudo": "Deixe mais amigável, para mandar no WhatsApp."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aceite outra vez, selecione, copie com **Ctrl + C** e cole na conversa."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Leia antes de enviar",
+    "texto": "Confira valores, datas e se a mensagem continua com a sua cara. Quem manda é você, a IA só ajuda a escrever."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para quem vende e precisa se organizar, veja também [o CRM gratuito no Google Sheets com follow-up automático](https://laisraniele.com.br/artigo/crm-gratuito-google-sheets-follow-up-automatico-ia/)."
+   }
+  ]
+ },
+ {
+  "slug": "formulario-de-pedidos-gemini-google-forms",
+  "cat": "Automação Comercial",
+  "data": "2026-12-11",
+  "min": 5,
+  "titulo": "Como criar um formulário de pedidos com o Gemini no Google Forms (respostas na planilha)",
+  "resumo": "Para quem vende por encomenda: peça para o Gemini criar um formulário de pedidos no Google Formulários, ajuste as perguntas e receba cada pedido organizado em uma planilha.",
+  "tituloVideo": "Formulário de pedidos pronto com IA (para quem vende por encomenda)",
+  "palavras": [
+   "formulário de pedidos Google Forms",
+   "Gemini no Google Formulários",
+   "pedidos por encomenda",
+   "Google Forms planilha"
+  ],
+  "respostaCurta": "Abra um formulário novo no Google Formulários e diga ao Gemini para que serve e quais informações você precisa (nome, telefone, produto, tamanho, data de entrega). Confira a prévia, clique em **Criar formulário**, marque as perguntas obrigatórias, ligue as respostas a uma planilha em **Respostas > Link para as Planilhas** e clique em **Publicar**.",
+  "faq": [
+   {
+    "pergunta": "Preciso do Gemini para criar um formulário de pedidos?",
+    "resposta": "Não. O Google Formulários é grátis e você pode montar as perguntas na mão. O Gemini só adianta o trabalho, criando o formulário a partir do seu pedido, e depende do plano da conta."
+   },
+   {
+    "pergunta": "Como os pedidos chegam na planilha?",
+    "resposta": "Na aba Respostas, clique em Link para as Planilhas e depois em Criar. Cada pergunta vira uma coluna e cada pedido novo entra como uma linha."
+   },
+   {
+    "pergunta": "Como obrigar o cliente a preencher o nome?",
+    "resposta": "Clique na pergunta e ligue a chave Obrigatória. Assim ninguém consegue enviar o pedido sem preencher."
+   },
+   {
+    "pergunta": "Posso pedir o telefone do cliente no formulário?",
+    "resposta": "Pode, mas avise no formulário para que o telefone vai ser usado, por exemplo, para confirmar o pedido e combinar a entrega."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Ainda anota pedido no papel ou se perde nas mensagens do WhatsApp? No vídeo, o **Gemini** montou um **formulário de pedidos** para uma loja de bolos, com sabor, tamanho e data de entrega, e cada pedido cai direto numa **planilha**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pedir para o Gemini criar o formulário"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra um formulário novo no [Google Formulários](https://forms.google.com). Se a sua conta tiver o recurso, o Gemini já aparece perguntando o que você quer criar. Escreva para que serve e quais informações você precisa. Adapte este pedido para o seu negócio:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para o Gemini",
+    "linguagem": "texto",
+    "conteudo": "Formulário de pedidos para uma loja de bolos: nome, telefone, sabor do bolo, tamanho, data de entrega e observações."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não apareceu o Gemini?",
+    "texto": "O Gemini dentro dos apps do Google não aparece em toda conta. Em conta pessoal, ele vem com o plano **Google AI Pro**; em conta de trabalho, com os planos do **Google Workspace** que incluem o Gemini. Se o botão não aparece para você, é a sua conta que ainda não tem o recurso. Sem ele, você ainda pode criar as mesmas perguntas na mão, de graça."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Confira a prévia antes de criar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique em **Criar**. Em instantes aparece uma prévia com o título e as perguntas. Role e confira: ele sugeriu sabores, tamanhos e colocou um campo de data. Troque depois pelas opções que você **vende de verdade**. Está bom? Clique em **Criar formulário**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Ajustes que fazem diferença"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Pergunta obrigatória:** clique na pergunta e ligue a chave **Obrigatória**, para ninguém enviar o pedido sem o nome.",
+     "**Cor da sua marca:** na paleta lá em cima, escolha a cor que combina com o seu negócio.",
+     "**Aviso sobre os dados:** se pede telefone, diga no formulário para que ele vai ser usado."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como receber os pedidos numa planilha"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na aba **Respostas**, clique em **Link para as Planilhas** e depois em **Criar**. Abre uma planilha com uma coluna para cada pergunta, e cada pedido novo entra como uma linha."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Publicar e enviar para os clientes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando terminar de ajustar, faça um **pedido de teste**, clique em **Publicar**, copie o link e mande para os seus clientes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer transformar os pedidos em propostas em PDF automaticamente? Veja [o gerador automático de propostas com Forms, Docs e Gemini](https://laisraniele.com.br/artigo/gerador-automatico-propostas-pdf-forms-docs-gemini/)."
+   }
+  ]
+ },
+ {
+  "slug": "sparkline-grafico-dentro-da-celula-google-planilhas",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Como fazer gráfico dentro da célula no Google Planilhas com SPARKLINE",
+  "resumo": "Use a função SPARKLINE para criar minigráficos de evolução e barras de meta dentro das células do Google Planilhas, com as fórmulas prontas para copiar.",
+  "tituloVideo": "Gráfico dentro da célula no Google Planilhas (SPARKLINE)",
+  "palavras": [
+   "SPARKLINE Google Planilhas",
+   "gráfico dentro da célula",
+   "barra de progresso planilha",
+   "minigráfico"
+  ],
+  "respostaCurta": "Digite `=SPARKLINE(B2:F2)` na célula para ver uma linha de evolução dos valores de B2 a F2. Para uma barra de meta, use `=SPARKLINE(F2;{\"charttype\"\\\"bar\";\"max\"\\H2;\"color1\"\\\"#d12948\"})`, em que F2 é o valor atual e H2 é a meta. Depois copie a célula para as outras linhas.",
+  "faq": [
+   {
+    "pergunta": "O que é a função SPARKLINE?",
+    "resposta": "É uma função do Google Planilhas que desenha um gráfico pequeno dentro de uma única célula. Serve para ver a tendência de uma linha de números sem inserir um gráfico grande."
+   },
+   {
+    "pergunta": "Por que a fórmula da barra deu erro?",
+    "resposta": "Os separadores mudam conforme a localidade da planilha. A fórmula do post é para planilhas configuradas para o Brasil. Se a sua estiver configurada para os Estados Unidos, use =SPARKLINE(F2,{\"charttype\",\"bar\";\"max\",H2;\"color1\",\"#d12948\"})."
+   },
+   {
+    "pergunta": "Dá para mudar a cor do minigráfico?",
+    "resposta": "Dá. Na barra, troque o código de cor que vem depois de color1. Na linha, acrescente a opção de cor assim: =SPARKLINE(B2:F2;{\"color\"\\\"#d12948\"})."
+   },
+   {
+    "pergunta": "O minigráfico atualiza sozinho?",
+    "resposta": "Atualiza. Mudou um número da linha, o gráfico e a barra mudam na hora."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Linhas de evolução e barras de meta, tudo **dentro de uma célula**. Sem inserir gráfico e sem arrastar caixa, só com uma fórmula do **Google Planilhas**: a **SPARKLINE**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo eu usei as vendas de uma confeitaria, de julho a novembro (colunas B a F), com a meta de cada produto na coluna H. Só números, difícil de bater o olho. Olha como fica melhor."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como criar um minigráfico de linha"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Na coluna **Evolução**, digite a fórmula abaixo, selecionando os meses do primeiro produto.",
+     "Aperte **Enter** e o gráfico aparece dentro da célula.",
+     "Copie a célula com **Ctrl + C**, selecione as de baixo e cole com **Ctrl + V**. Cada produto ganha a sua própria linha."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Linha de evolução",
+    "linguagem": "fórmula",
+    "conteudo": "=SPARKLINE(B2:F2)"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como criar uma barra de meta (progresso)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A fórmula é um pouco maior, mas é só copiar. Ela pega a venda de novembro (F2), avisa que o tipo é **barra**, usa a meta (H2) como tamanho máximo e pinta da cor que você quiser."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Barra de meta (planilha configurada para o Brasil)",
+    "linguagem": "fórmula",
+    "conteudo": "=SPARKLINE(F2;{\"charttype\"\\\"bar\";\"max\"\\H2;\"color1\"\\\"#d12948\"})"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois é copiar para as outras linhas. No teste, mudei a venda de tortas para **25**: a barra encheu na hora, porque bateu a meta, e a linha de evolução também subiu."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Deu erro na fórmula?",
+    "texto": "As fórmulas acima são para planilhas configuradas para o Brasil. Em **Arquivo > Configurações**, veja a localidade da sua planilha. Se estiver como Estados Unidos, use a versão abaixo."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Barra de meta (planilha configurada para os Estados Unidos)",
+    "linguagem": "fórmula",
+    "conteudo": "=SPARKLINE(F2,{\"charttype\",\"bar\";\"max\",H2;\"color1\",\"#d12948\"})"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gostou de deixar a planilha visual? Veja também [como criar lista suspensa colorida no Google Planilhas](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/)."
+   }
+  ]
+ },
+ {
+  "slug": "google-trends-como-usar-descobrir-o-que-as-pessoas-procuram",
+  "cat": "Automação Comercial",
+  "data": "2026-12-11",
+  "min": 5,
+  "titulo": "Como usar o Google Trends para descobrir o que as pessoas procuram (e a hora certa de vender)",
+  "resumo": "Guia para iniciantes do Google Trends: como pesquisar um produto, ler o gráfico de 0 a 100, comparar dois produtos, ver por estado, achar ideias nas pesquisas relacionadas e confirmar a época certa olhando 5 anos.",
+  "tituloVideo": "Descubra o que as pessoas estão procurando no Google (de graça)",
+  "palavras": [
+   "Google Trends",
+   "como usar o Google Trends",
+   "o que vender",
+   "tendências de busca"
+  ],
+  "respostaCurta": "Abra o [Google Trends](https://trends.google.com.br), clique em **Explorar**, deixe o Brasil selecionado e digite um produto. O gráfico vai de 0 a 100, em que 100 é o momento de maior procura, e não mostra número de pessoas. Use **Comparar** para ver dois produtos, o mapa para ver por estado e as **pesquisas relacionadas em ascensão** para ter ideias.",
+  "faq": [
+   {
+    "pergunta": "O Google Trends é grátis?",
+    "resposta": "É. Basta abrir trends.google.com.br no navegador, não precisa nem fazer login."
+   },
+   {
+    "pergunta": "O que significa o número 100 no Google Trends?",
+    "resposta": "O 100 é o ponto de maior interesse pelo termo no período e no lugar escolhidos. Os outros valores são proporcionais a ele. O gráfico não mostra a quantidade de buscas nem de pessoas."
+   },
+   {
+    "pergunta": "O Google Trends garante que um produto vai vender?",
+    "resposta": "Não. Ele mostra interesse relativo nas buscas, o que ajuda a escolher a época e o produto, mas não é garantia de venda."
+   },
+   {
+    "pergunta": "Como saber se a procura é de uma época do ano?",
+    "resposta": "Troque o período para os últimos 5 anos. Se o pico se repete todo ano na mesma época, é sazonal, e dá para se preparar com antecedência."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Dá para saber **em que época** as pessoas começam a procurar o que você vende. O Google mostra isso **de graça**, no **Google Trends**. Neste post eu te ensino a ler o que ele mostra, usando o exemplo de fim de ano: **panetone**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pesquisar um produto no Google Trends"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o [Google Trends](https://trends.google.com.br) e clique em **Explorar**.",
+     "Deixe o **Brasil** selecionado. Logo de cara ele mostra assuntos que estão crescendo.",
+     "Digite o produto e aperte **Enter**."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como ler o gráfico do Google Trends"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse gráfico **não mostra quantidade de pessoas**. Ele vai de **0 a 100**, e 100 é o momento de maior procura no período. No caso do panetone: quase nada no meio do ano, e uma subida forte quando o Natal vai chegando."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como comparar dois produtos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique em **Comparar** e escreva outro produto. Eu coloquei **chocotone**. Assim você vê qual dos dois é mais procurado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como ver a procura por estado"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Descendo a página, o mapa mostra a comparação **por estado**. Ótimo para quem entrega ou anuncia em uma região específica."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Onde achar ideias de produto e de conteúdo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui está o ouro: as **pesquisas relacionadas em ascensão**. São sabores, marcas e receitas que estão crescendo agora. Cada linha pode virar um produto novo, um post ou um vídeo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como confirmar a época certa de vender"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para ter certeza de que é uma época e não só um acaso, troque o período para os **últimos 5 anos**. O pico do panetone se repete todo fim de ano, então já dá para se preparar com antecedência."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Lembre",
+    "texto": "O Trends mostra interesse relativo nas buscas, não o número de buscas nem garantia de venda. Use como bússola, junto com o que você conhece dos seus clientes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer ir além e usar IA para interpretar as tendências? Veja [como usar o Google Trends com o Gemini para descobrir tendências dos seus clientes](https://laisraniele.com.br/artigo/google-trends-com-gemini-descobrir-tendencias-clientes-2026/)."
+   }
+  ]
+ },
+ {
   "slug": "google-antigravity-do-zero-ia-gratis-agentes",
   "cat": "IA & Google",
   "data": "2026-12-10",
