@@ -21,6 +21,9 @@ CATEGORIAS = ["Gestão Financeira", "Automação Comercial", "IA & Google", "Goo
 e = html.escape
 
 
+import paginas_extra
+
+
 def data_br(iso):
     a, m, d = iso.split("-")
     return f"{int(d):02d} {MESES[int(m) - 1]} {a}"
@@ -159,6 +162,7 @@ def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", image
 <nav class="menu" aria-label="Menu principal">
 {item("/", "Início", "inicio")}
 {item("/comece-aqui/", "Comece aqui", "comece")}
+{item("/planilhas-e-modelos-gratis/", "Grátis", "gratis")}
 {item("/blog/", "Blog", "blog")}
 {item("/sobre/", "Sobre mim", "sobre")}
 <button class="btn-icone" type="button" data-tema-botao aria-label="Modo escuro">{ICONE_LUA}</button>
@@ -174,7 +178,7 @@ def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", image
 <nav aria-label="Rodapé">
 <a href="/blog/">Blog</a>
 <a href="/comece-aqui/">Comece aqui</a>
-<a href="/planilha-gratis/">Planilhas grátis</a>
+<a href="/planilhas-e-modelos-gratis/">Planilhas e modelos grátis</a>
 <a href="/sobre/">Sobre mim</a>
 <a href="/privacidade/">Privacidade</a>
 <a href="{YOUTUBE}" rel="noopener">YouTube</a>
@@ -279,7 +283,9 @@ def home(posts):
 <div class="posts" data-sequencia>
 {ultimos}
 </div>
-</section>"""
+</section>
+
+{paginas_extra.secao_gratis_home()}"""
     return pagina("Lais Raniele: IA, Gestão Financeira e Automação Google",
                   "Tutoriais práticos de IA, gestão financeira e automação no Google Planilhas, Gmail e Gemini, com fórmulas, prompts e scripts prontos.",
                   "/", conteudo, "inicio", dados=[
@@ -408,6 +414,7 @@ def artigo(p, anterior, proximo, posts=()):
 {corpo}
 {modelo}
 </div>
+{paginas_extra.cartao_gratis_post()}
 <div style="margin-top:48px">{bloco_workspace("h3")}</div>
 {relacionados(p, posts)}
 {nav}
@@ -598,7 +605,6 @@ def gravar(caminho, texto):
 
 
 def main():
-    import paginas_extra
     posts = json.loads((RAIZ / "posts.json").read_text(encoding="utf-8"))
     posts.sort(key=lambda p: p["data"], reverse=True)
     if DIST.exists():
@@ -612,6 +618,7 @@ def main():
     gravar("sobre/index.html", sobre())
     gravar("comece-aqui/index.html", paginas_extra.comece_aqui(posts, pagina, card_post, SITE))
     paginas_planilha = paginas_extra.planilhas_gratis(pagina)
+    gravar("planilhas-e-modelos-gratis/index.html", paginas_extra.hub(pagina, SITE))
     for caminho, html_planilha, _ in paginas_planilha:
         gravar(caminho, html_planilha)
     gravar("privacidade/index.html", privacidade())
@@ -623,7 +630,7 @@ def main():
         proximo = posts[i - 1] if i > 0 else None
         gravar(f"artigo/{p['slug']}/index.html", artigo(p, anterior, proximo, posts))
     recente = max((p.get("atualizado") or p["data"]) for p in posts) if posts else None
-    urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/sobre/", None), ("/privacidade/", None)] + [(u, None) for _, _, u in paginas_planilha] + [
+    urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/planilhas-e-modelos-gratis/", None), ("/sobre/", None), ("/privacidade/", None)] + [(u, None) for _, _, u in paginas_planilha] + [
         (f"/artigo/{p['slug']}/", p.get("atualizado") or p["data"]) for p in posts]
     gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n")

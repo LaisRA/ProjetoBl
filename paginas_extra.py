@@ -80,7 +80,7 @@ def comece_aqui(posts, pagina, card_post, site):
 </div>
 </section>
 <section class="secao container trilha-zero">
-{chamada_planilha()}
+{cartao_hub()}
 <div class="etapas">
 {''.join(etapas)}
 </div>
@@ -252,7 +252,7 @@ def _pagina_planilha(p, pagina):
 </dialog>
 </section>
 <section class="secao container" style="padding-top:0">
-<h2 style="margin:0 0 20px">Mais planilhas grátis</h2>
+<div class="cab-secao"><div><h2 style="margin:0">Mais planilhas grátis</h2></div><a href="{HUB_URL}" style="font-weight:600;padding:12px 0">Ver todas →</a></div>
 <div class="posts">
 {outras}
 </div>
@@ -278,4 +278,89 @@ def _pagina_planilha(p, pagina):
     m.addEventListener('click',function(x){{if(x.target===m)fechar()}})}}
 }})();
 </script>"""
-    return pagina(p["titulo"], p["descricao"], _url(p), conteudo, "comece")
+    return pagina(p["titulo"], p["descricao"], _url(p), conteudo, "gratis")
+
+
+# ---------------- Página "Planilhas e modelos grátis" e cards que levam para ela
+HUB_URL = "/planilhas-e-modelos-gratis/"
+# Modelos de Docs, Apresentações e Notion entram aqui quando ficarem prontos (mesmo formato das planilhas).
+MODELOS = []
+
+
+def _card_planilha(p, tag="h3"):
+    return f"""<a class="post card-gratis" href="{_url(p)}">
+<span class="tipo-arquivo" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="etiqueta" style="align-self:flex-start">Planilha · Excel e Google</span>
+<{tag}>{e(p['nome'])}</{tag}>
+<p>{e(p['resumo'])}</p>
+<span class="mais">Baixar grátis →</span>
+</a>"""
+
+
+def cartao_hub(tag="h2"):
+    """Card grande que leva para a página de planilhas e modelos grátis (Comece aqui)."""
+    nomes = ", ".join(p["nome"].split(" para ")[0].lower() for p in PLANILHAS[:-1]) + " e " + PLANILHAS[-1]["nome"].split(" para ")[0].lower()
+    return f"""<div class="cartao-largo isca">
+<div>
+<p class="eyebrow">Grátis para baixar</p>
+<{tag} style="margin:0;font-size:30px;line-height:1.15;font-weight:800;letter-spacing:-.025em">Planilhas e modelos grátis</{tag}>
+<p>{len(PLANILHAS)} planilhas prontas para usar no Google Planilhas e no Excel: {e(nomes)}. Sem cadastro.</p>
+</div>
+<div class="acoes"><a class="btn btn-principal" href="{HUB_URL}">Ver planilhas e modelos</a></div>
+</div>"""
+
+
+def secao_gratis_home():
+    """Seção da página inicial com 3 cards pequenos."""
+    cards = "".join(_card_planilha(p) for p in PLANILHAS[:3])
+    return f"""<section class="secao container revela">
+<div class="cab-secao">
+<div><p class="eyebrow">Grátis para baixar</p><h2>Planilhas e modelos <span class="serif">grátis</span></h2></div>
+<a href="{HUB_URL}" style="font-weight:600;padding:12px 0">Ver todos os {len(PLANILHAS) + len(MODELOS)} →</a>
+</div>
+<div class="posts">
+{cards}
+</div>
+</section>"""
+
+
+def cartao_gratis_post():
+    """Card pequeno no fim de cada post."""
+    return f"""<a class="mini-gratis" href="{HUB_URL}">
+<span class="mini-gratis-icone" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="mini-gratis-txt"><b>Planilhas e modelos grátis</b><small>{len(PLANILHAS)} planilhas prontas para baixar, sem cadastro: contas, orçamento, cartão, reserva, estoque e caixa.</small></span>
+<span class="mini-gratis-seta" aria-hidden="true">→</span>
+</a>"""
+
+
+def hub(pagina, site):
+    cards = "".join(_card_planilha(p) for p in PLANILHAS)
+    modelos = "".join(_card_planilha(m) for m in MODELOS) if MODELOS else """<div class="aviso em-breve"><h3>Em breve: modelos de Docs, Apresentações e Notion</h3><p>Currículo, proposta comercial, recibo de serviço e planner no Notion estão a caminho. Enquanto isso, as planilhas acima já estão prontas para baixar.</p></div>"""
+    lista_ld = [{"@type": "ListItem", "position": i + 1, "url": f"{site}{_url(p)}", "name": p["nome"]} for i, p in enumerate(PLANILHAS)]
+    conteudo = f"""<section class="cab-pagina grade" style="border-top:1px solid var(--grade);border-bottom:1px solid var(--grade)">
+<div class="container entra">
+<p class="eyebrow">Grátis para baixar</p>
+<h1>Planilhas e modelos <span class="serif">grátis</span></h1>
+<p>Planilhas prontas para organizar as finanças e o seu negócio. Baixe sem cadastro e use no Google Planilhas ou no Excel. Cada uma vem com uma aba que explica como usar.</p>
+</div>
+</section>
+<section class="secao container">
+<div class="cab-secao"><div><p class="eyebrow">Planilhas</p><h2>{len(PLANILHAS)} planilhas para baixar</h2></div></div>
+<div class="posts">
+{cards}
+</div>
+</section>
+<section class="secao container" style="padding-top:0">
+<div class="cab-secao"><div><p class="eyebrow">Modelos</p><h2>Docs, Apresentações e Notion</h2></div></div>
+{modelos}
+<div class="acoes" style="justify-content:center;margin-top:36px">
+<a class="btn btn-secundario" href="/comece-aqui/">Aprender planilhas do zero</a>
+<a class="btn btn-secundario" href="/blog/">Ver os tutoriais</a>
+</div>
+</section>"""
+    dados = [{"@context": "https://schema.org", "@type": "ItemList", "name": "Planilhas e modelos grátis",
+              "description": "Planilhas grátis para baixar: contas do mês, orçamento 50/30/20, cartão de crédito, reserva de emergência, estoque e fluxo de caixa.",
+              "itemListElement": lista_ld}]
+    return pagina("Planilhas e modelos grátis para baixar | Lais Raniele",
+                  "Baixe grátis, sem cadastro, planilhas prontas para Google Planilhas e Excel: contas do mês, orçamento 50/30/20, cartão de crédito, reserva de emergência, estoque e fluxo de caixa.",
+                  HUB_URL, conteudo, "gratis", dados=dados)
