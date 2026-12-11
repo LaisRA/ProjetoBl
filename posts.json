@@ -366,6 +366,11 @@
     "texto": "Neste post eu mostro o passo a passo, o pedido exato que usei (é só copiar) e como conferir se a planilha está calculando certo."
    },
    {
+    "tipo": "dica",
+    "titulo": "Planilha pronta para copiar",
+    "texto": "Quer começar com o painel já montado? [Faça uma cópia da planilha de gastos](https://docs.google.com/spreadsheets/d/1FGfFXtgFdt2tQ4UKnSitSHjgnp0XsKxoRcLNeeQs6gI/copy) e ela abre no seu Google Drive com o total, o resumo por categoria e o gráfico funcionando."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "O que você precisa"
    },
@@ -740,6 +745,11 @@
     "texto": "Eu comecei com uma tabela simples: a **tarefa**, a **pessoa responsável**, o **status** e uma coluna chamada **Feito**. Pode fazer junto comigo."
    },
    {
+    "tipo": "dica",
+    "titulo": "Planilha pronta para copiar",
+    "texto": "Prefere praticar em cima de uma tabela pronta? [Faça uma cópia da lista de tarefas](https://docs.google.com/spreadsheets/d/1yYY1w3sT1OfVsNMF2gpqxlKIGHWwuYJksw7xc6h-5_E/copy) com a lista suspensa colorida, as caixinhas e o contador."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "Como criar uma lista suspensa colorida"
    },
@@ -836,6 +846,11 @@
    {
     "tipo": "subtitulo",
     "texto": "Como montar a tabela de contas"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Planilha pronta para copiar",
+    "texto": "[Faça uma cópia da planilha de contas a pagar](https://docs.google.com/spreadsheets/d/1Er2MZB2DCQ-AXI6NIaVrnbyi4WjcS-nIWx3lDH8k2sg/copy) e ela já vem com as duas regras de cor e os totais de falta pagar e já pago."
    },
    {
     "tipo": "paragrafo",
@@ -1255,6 +1270,11 @@
    {
     "tipo": "paragrafo",
     "texto": "No vídeo eu usei as vendas de uma confeitaria, de julho a novembro (colunas B a F), com a meta de cada produto na coluna H. Só números, difícil de bater o olho. Olha como fica melhor."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Planilha pronta para copiar",
+    "texto": "[Faça uma cópia da planilha de vendas](https://docs.google.com/spreadsheets/d/1f8G2nVRtjw7m09_jCnYjEH_6T_EU9bGs3qY3_YbzFTE/copy) com a linha de evolução e a barra de meta já prontas. É só trocar pelos seus números."
    },
    {
     "tipo": "subtitulo",
