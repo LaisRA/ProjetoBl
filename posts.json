@@ -1,5 +1,662 @@
 [
  {
+  "slug": "alias-de-email-google-workspace-gmail",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 6,
+  "titulo": "Alias de e-mail: o que é, para que serve e como criar no Google Workspace e no Gmail",
+  "tituloSeo": "Alias de e-mail: como criar no Google Workspace e no Gmail",
+  "resumo": "Alias é um segundo endereço que entrega na mesma caixa de entrada. Veja como criar um alias no Google Workspace (até 30 por pessoa, sem custo) e como enviar e-mails por ele no Gmail.",
+  "descricaoSeo": "Alias é um segundo endereço que cai na mesma caixa de entrada. Crie até 30 por pessoa no Google Workspace, sem custo, e envie por ele no Gmail.",
+  "palavras": [
+   "alias de e-mail",
+   "alias Google Workspace",
+   "e-mail alternativo",
+   "Enviar e-mail como Gmail",
+   "e-mail profissional"
+  ],
+  "youtubeId": "aqWRt5GAedc",
+  "dataVideo": "2024-08-23",
+  "tituloVideo": "Como criar e para que serve o alias de e-mail",
+  "respostaCurta": "No **Google Admin Console**, vá em **Diretório > Usuários**, abra a pessoa, clique em **Adicionar e-mails alternativos**, digite o nome do alias e clique em **Salvar**. Cada pessoa pode ter até **30 aliases sem custo**, e a mudança pode levar até 24 horas. Para responder pelo alias, adicione o endereço no Gmail em **Configurações > Ver todas as configurações > Contas > Enviar e-mail como**.",
+  "faq": [
+   {
+    "pergunta": "Alias de e-mail custa alguma coisa no Google Workspace?",
+    "resposta": "Não. Cada pessoa pode ter até 30 aliases sem custo extra. Para mais do que isso, o Google indica criar outra conta e colocar os aliases nela."
+   },
+   {
+    "pergunta": "Dá para entrar na conta usando o alias?",
+    "resposta": "Não. O alias não é uma Conta do Google: ele só recebe e-mails na caixa de quem é dono dele. Para entrar, a pessoa usa o e-mail principal."
+   },
+   {
+    "pergunta": "Duas pessoas podem receber o mesmo alias?",
+    "resposta": "Não, o alias entrega para uma pessoa só. Para um endereço que a equipe toda acompanha, como contato@, use um grupo ou a delegação do Gmail."
+   },
+   {
+    "pergunta": "Quanto tempo o alias demora para funcionar?",
+    "resposta": "Pode levar até 24 horas, mas costuma ser mais rápido."
+   },
+   {
+    "pergunta": "Posso usar o Gmail grátis para enviar como meu e-mail do Yahoo ou Outlook?",
+    "resposta": "Até o fim de 2026, sim, pelo Enviar e-mail como. O Google avisa que, a partir de janeiro de 2027, o Gmail deixa de aceitar endereços de outros provedores, como Yahoo e Outlook, nessa opção. Aliases do Google Workspace e outros endereços do Gmail continuam funcionando."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Sabe aquele **vendas@suaempresa.com.br** ou **contato@suaempresa.com.br** que cai direto na sua caixa de entrada, sem você precisar entrar em outra conta? Isso é um **alias de e-mail**. É o jeito mais simples de deixar o atendimento com cara profissional sem pagar uma conta a mais para cada endereço."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o assunto do meu vídeo mais assistido do canal. Aqui embaixo eu deixo o passo a passo por escrito, já conferido com a ajuda oficial do Google."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é um alias de e-mail"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Alias é um **endereço a mais** que entrega na caixa de entrada de uma pessoa que já existe. Exemplo: a conta é **lais@suaempresa.com.br**, e o alias é **financeiro@suaempresa.com.br**. Quem escreve para o financeiro cai na caixa da Lais."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Não é uma conta nova.** Ninguém faz login com o alias, e ele não tem Drive próprio.",
+     "**Não custa nada a mais.** Cada pessoa pode ter até **30 aliases** sem custo extra.",
+     "**Entrega para uma pessoa só.** Para um endereço da equipe toda, o melhor é um grupo."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Para que serve um alias"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Separar assuntos: **vendas@**, **financeiro@**, **suporte@**, tudo na mesma caixa, e você filtra por endereço.",
+     "Não mostrar o seu e-mail pessoal no site, no Instagram ou na nota fiscal.",
+     "Manter um endereço antigo funcionando quando alguém muda de nome ou de função."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como criar um alias no Google Workspace"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem cria o alias é a pessoa que administra o Workspace da empresa. Se for você, siga estes passos:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Entre no **Google Admin Console** com a conta de administrador.",
+     "Vá em **Menu > Diretório > Usuários**.",
+     "Clique no nome da pessoa que vai receber os e-mails.",
+     "À esquerda, logo abaixo do nome, clique em **Adicionar e-mails alternativos**.",
+     "Clique em **E-mail alternativo** e digite o nome do alias, que é a parte antes do @. Se tiver mais de um domínio, escolha qual.",
+     "Clique em **Salvar**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Mandou um teste e não chegou?",
+    "texto": "O Google avisa que a mudança pode levar **até 24 horas**, mas normalmente é bem mais rápido. Espere um pouco antes de refazer."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ainda não tem e-mail com o nome da sua empresa? Primeiro veja [como ter e-mail com domínio próprio no Gmail pelo Google Workspace](https://laisraniele.com.br/artigo/email-com-dominio-proprio-google-workspace/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como responder e enviar e-mails pelo alias no Gmail"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Receber pelo alias já funciona sozinho. Para **enviar** com ele no campo De, cada pessoa configura no próprio Gmail:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o Gmail no computador.",
+     "Clique na engrenagem de **Configurações** e depois em **Ver todas as configurações**.",
+     "Abra a guia **Contas** (ou **Contas e importação**).",
+     "Em **Enviar e-mail como**, clique em **Adicionar outro endereço de e-mail**.",
+     "Digite o seu nome e o endereço do alias e clique em **Próxima etapa**. Dependendo da configuração, marque ou desmarque **Tratar como alias**.",
+     "Confirme e pronto. Na hora de escrever, clique na linha **De** e escolha o alias."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Quer que o alias seja o endereço de sempre?",
+    "texto": "Na mesma seção **Enviar e-mail como**, clique em **Tornar padrão** ao lado dele. Assim, todo e-mail novo já sai pelo alias."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para fechar com chave de ouro, coloque o nome da empresa e a sua foto no rodapé: veja [como criar assinatura no Gmail com imagem](https://laisraniele.com.br/artigo/como-criar-assinatura-gmail-com-imagem/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cuidados antes de criar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Não dá para criar um alias com o mesmo nome de uma conta que já existe na empresa.",
+     "O alias não é secreto: outras pessoas da organização podem vê-lo na pesquisa.",
+     "Se você usa o **Enviar e-mail como** com um e-mail do Yahoo ou do Outlook, o Google avisa que isso deixa de funcionar em **janeiro de 2027**. Aliases do Workspace não são afetados."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Fontes oficiais",
+    "texto": "Conferi este passo a passo na ajuda do Google: [adicionar um alias no Google Workspace](https://support.google.com/a/answer/33327?hl=pt-BR) e [enviar e-mails de outro endereço no Gmail](https://support.google.com/mail/answer/22370?hl=pt-BR)."
+   }
+  ]
+ },
+ {
+  "slug": "como-traduzir-pdf-google-tradutor-documentos",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 5,
+  "titulo": "Como traduzir PDF de graça com o Google Tradutor e editar no Google Docs",
+  "tituloSeo": "Como traduzir PDF de graça com o Google Tradutor",
+  "resumo": "Traduza um PDF inteiro de graça no Google Tradutor (até 10 MB e 300 páginas) e, se precisar editar o texto, abra o PDF no Google Docs e use Ferramentas > Traduzir documento.",
+  "descricaoSeo": "Traduza um PDF inteiro de graça no Google Tradutor, até 10 MB e 300 páginas, ou abra no Google Docs para editar e traduzir o texto.",
+  "palavras": [
+   "traduzir PDF",
+   "Google Tradutor documento",
+   "traduzir PDF grátis",
+   "editar PDF Google Docs",
+   "traduzir documento Google Docs"
+  ],
+  "respostaCurta": "Abra o **Google Tradutor** no computador, clique em **Documentos**, escolha os idiomas, clique em **Procurar no computador** e envie o PDF. Depois clique em **Ver tradução** ou **Fazer o download da tradução**. O arquivo pode ter até **10 MB** e **300 páginas**. Para editar o texto, abra o PDF no Drive com **Abrir com > Documentos Google** e use **Ferramentas > Traduzir documento**.",
+  "faq": [
+   {
+    "pergunta": "O Google Tradutor traduz PDF de graça?",
+    "resposta": "Traduz. No computador, a opção Documentos aceita PDF, Word (.docx), PowerPoint (.pptx) e Excel (.xlsx) de até 10 MB."
+   },
+   {
+    "pergunta": "Qual o limite de páginas para traduzir PDF no Google Tradutor?",
+    "resposta": "O PDF pode ter no máximo 300 páginas e 10 MB. Se for maior, divida o arquivo em partes."
+   },
+   {
+    "pergunta": "Dá para traduzir PDF pelo celular?",
+    "resposta": "A tradução de arquivos não aparece no celular nem em telas pequenas. Use o navegador do computador, ou copie o texto e cole no app do Tradutor."
+   },
+   {
+    "pergunta": "Por que não aparece Traduzir documento no Google Docs?",
+    "resposta": "Provavelmente o arquivo está aberto no formato do Word. Vá em Arquivo > Salvar como Documentos Google e a opção aparece no menu Ferramentas."
+   },
+   {
+    "pergunta": "A tradução sai perfeita?",
+    "resposta": "Nem sempre. O próprio Google avisa que traduções feitas por IA podem ter erros. Revise nomes, números e termos técnicos antes de enviar para alguém."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Chegou um PDF em inglês, espanhol ou outro idioma e você precisa entender rápido? Dá para **traduzir o arquivo inteiro de graça**, sem instalar nada, com o **Google Tradutor**. E se você ainda quiser **editar** o texto, o **Google Docs** resolve. Eu te mostro os dois caminhos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Caminho 1: traduzir o PDF inteiro no Google Tradutor"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o caminho mais rápido, e você não precisa converter nada."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "No computador, abra o **Google Tradutor** no navegador.",
+     "Lá em cima, clique em **Documentos**.",
+     "Escolha o idioma de destino. Para o Google descobrir o idioma original sozinho, deixe em **Detectar idioma**.",
+     "Clique em **Procurar no computador** e escolha o PDF.",
+     "Clique em **Ver tradução** ou em **Fazer o download da tradução**. O nome do botão muda um pouco conforme o arquivo."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Limites do Google Tradutor",
+    "texto": "O arquivo pode ter até **10 MB**, e o PDF até **300 páginas**. Também funciona com **.docx**, **.pptx** e **.xlsx**. No celular essa opção não aparece, então use o computador."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Caminho 2: editar e traduzir o PDF no Google Docs"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Use esse quando você precisa **mexer no texto**, como corrigir uma palavra, tirar um trecho ou copiar partes para outro documento."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Envie o PDF para o **Google Drive**.",
+     "Clique com o botão direito no arquivo, vá em **Abrir com** e escolha **Documentos Google**. O Drive transforma o PDF em texto que dá para editar.",
+     "Com o documento aberto, vá em **Ferramentas > Traduzir documento**.",
+     "Dê um nome para a cópia, escolha o idioma e clique em **Traduzir**.",
+     "A tradução abre numa janela nova e também fica salva no seu Drive."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de converter, confira o arquivo",
+    "texto": "Para o Drive transformar o PDF em texto, o arquivo precisa ter **até 2 MB**, estar na posição certa e ter letras nítidas. Negrito, itálico e tamanho da letra costumam ficar, mas **tabelas, colunas e notas de rodapé** podem se perder. Por isso, revise o resultado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois de traduzir, quer deixar o documento organizado? Veja [como criar sumário automático no Google Docs](https://laisraniele.com.br/artigo/sumario-automatico-google-docs-passo-a-passo/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Qual caminho escolher"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Só quer ler ou mandar para alguém:** Google Tradutor. É mais rápido e aceita arquivos maiores, até 10 MB.",
+     "**Precisa editar o texto:** Google Docs. Dá para corrigir tudo antes de baixar de novo em PDF, em **Arquivo > Fazer download**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Revise antes de enviar",
+    "texto": "O próprio Google avisa que traduções feitas por IA **podem ter erros**. Confira nomes, valores e termos técnicos, principalmente em contrato e documento oficial."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Fontes oficiais",
+    "texto": "Conferi na ajuda do Google: [traduzir documentos no Google Tradutor](https://support.google.com/translate/answer/2534559?hl=pt-BR), [converter PDF em texto no Drive](https://support.google.com/drive/answer/176692?hl=pt-BR) e [traduzir documentos no Google Docs](https://support.google.com/docs/answer/187189?hl=pt-BR)."
+   }
+  ]
+ },
+ {
+  "slug": "como-compartilhar-google-agenda-com-equipe",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 5,
+  "titulo": "Como compartilhar o Google Agenda com a equipe (e escolher o que cada pessoa vê)",
+  "tituloSeo": "Como compartilhar o Google Agenda com a equipe",
+  "resumo": "Passo a passo para compartilhar o Google Agenda com pessoas específicas, escolher entre os 5 níveis de permissão, parar de compartilhar e quando (não) deixar a agenda pública.",
+  "descricaoSeo": "Compartilhe o Google Agenda com a equipe em poucos cliques e escolha o que cada pessoa vê: só livre ou ocupado, detalhes ou edição.",
+  "palavras": [
+   "compartilhar Google Agenda",
+   "Google Agenda equipe",
+   "permissões Google Agenda",
+   "agenda compartilhada",
+   "Google Calendar compartilhar"
+  ],
+  "respostaCurta": "No computador, abra o **Google Agenda**, passe o mouse na agenda em **Minhas agendas**, clique nos **três pontinhos** e em **Configurações e compartilhamento**. Em **Compartilhado com**, clique em **Adicionar participantes e grupos**, digite o e-mail, escolha a permissão e clique em **Enviar**. A pessoa recebe um link por e-mail para adicionar a agenda.",
+  "faq": [
+   {
+    "pergunta": "Quem recebe minha agenda compartilhada vê meus compromissos particulares?",
+    "resposta": "Depende da permissão. Com Ver apenas os níveis disponível/ocupado, a pessoa só vê que você está ocupada, sem nome nem detalhes. Nas permissões de alterar sem ver particulares, os eventos particulares aparecem só como ocupado."
+   },
+   {
+    "pergunta": "A pessoa não recebeu o e-mail do compartilhamento. E agora?",
+    "resposta": "Confira se o endereço está certo e peça para ela olhar o spam e a lixeira. Se não achar, remova a pessoa da lista e adicione de novo."
+   },
+   {
+    "pergunta": "Como paro de compartilhar minha agenda?",
+    "resposta": "Em Configurações e compartilhamento, na parte Compartilhado com, clique em Remover ao lado da pessoa ou do grupo."
+   },
+   {
+    "pergunta": "Posso compartilhar a agenda de outra pessoa?",
+    "resposta": "Só se ela tiver te dado a permissão Fazer alterações e gerenciar o compartilhamento. Em contas de empresa, o administrador também define se dá para compartilhar com gente de fora."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem nunca marcou reunião em cima de outro compromisso porque não sabia que a pessoa estava ocupada? Com o **Google Agenda compartilhado**, a equipe vê os seus horários e você decide **quanto** cada pessoa enxerga: só livre ou ocupado, os detalhes, ou até editar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como compartilhar o Google Agenda com uma pessoa ou com a equipe"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "No computador, abra o **Google Agenda**.",
+     "No menu da esquerda, em **Minhas agendas**, passe o mouse sobre a agenda que quer compartilhar.",
+     "Clique nos **três pontinhos** e depois em **Configurações e compartilhamento**.",
+     "No menu da esquerda, clique em **Compartilhado com**.",
+     "Clique em **Adicionar participantes e grupos** e digite o e-mail da pessoa ou do grupo da equipe.",
+     "Escolha a permissão e clique em **Enviar**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A pessoa recebe um e-mail com um link. É só ela clicar para a sua agenda aparecer na lista dela."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Dica para equipe",
+    "texto": "Se a sua empresa tem um grupo de e-mail, como **equipe@suaempresa.com.br**, compartilhe com o **grupo**. Quem entrar no grupo depois já ganha acesso, sem você repetir o passo a passo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As 5 permissões do Google Agenda, em português claro"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Ver apenas os níveis disponível/ocupado (ocultar detalhes):** a pessoa só vê que você está ocupada, sem nome do compromisso. Bom para clientes e para quem só marca reunião com você.",
+     "**Ver detalhes do evento:** vê nome, horário, local e descrição de tudo. Bom para quem trabalha junto com você.",
+     "**Fazer alterações (ver eventos particulares como disponíveis/ocupados):** cria e muda compromissos, mas os particulares aparecem só como ocupado.",
+     "**Fazer alterações e ver detalhes do evento:** edita e também vê com quem a agenda está compartilhada.",
+     "**Fazer alterações e gerenciar o compartilhamento:** controle total, inclusive para compartilhar com outras pessoas. Dê só para quem você confia de verdade, como um sócio ou uma assistente."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Na dúvida, comece pelo mínimo",
+    "texto": "Dê a permissão menor primeiro e aumente se precisar. Tirar acesso depois que alguém já viu um compromisso não desfaz o que foi visto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como parar de compartilhar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra de novo **Configurações e compartilhamento** da agenda.",
+     "Em **Compartilhado com**, clique em **Remover** ao lado da pessoa ou do grupo."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Deixar a agenda pública: quando vale a pena"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em **Autorizações de acesso a eventos**, existe a opção **Disponibilizar ao público**. Cuidado: uma agenda pública pode ser encontrada na internet e aparecer em resultados de pesquisa. Para a maioria dos pequenos negócios, compartilhar com pessoas específicas é o mais seguro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em conta de empresa, a opção costuma ser **Disponibilizar para** o nome da empresa, e aí só quem é da organização vê."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Usa o Google Workspace na empresa? Aproveite e crie endereços como agenda@ ou vendas@ sem pagar a mais: veja [o que é alias de e-mail e como criar](https://laisraniele.com.br/artigo/alias-de-email-google-workspace-gmail/)."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Fonte oficial",
+    "texto": "Conferi na ajuda do Google: [compartilhar o Google Agenda com outras pessoas](https://support.google.com/calendar/answer/37082?hl=pt-BR)."
+   }
+  ]
+ },
+ {
+  "slug": "gemini-notebook-notebooklm-resumo-em-audio",
+  "cat": "IA & Google",
+  "data": "2026-12-11",
+  "min": 6,
+  "titulo": "Gemini Notebook (antigo NotebookLM): como transformar PDFs e links em podcast com o Resumo em Áudio",
+  "tituloSeo": "Gemini Notebook (NotebookLM): transforme PDF em podcast",
+  "resumo": "O NotebookLM agora se chama Gemini Notebook. Veja como enviar PDFs e links, gerar um Resumo em Áudio em português, escolher entre os 4 formatos e compartilhar.",
+  "descricaoSeo": "O NotebookLM agora é Gemini Notebook. Envie PDFs e links, gere um Resumo em Áudio em português, escolha o formato e compartilhe o podcast.",
+  "palavras": [
+   "NotebookLM",
+   "Gemini Notebook",
+   "resumo em áudio",
+   "transformar PDF em podcast",
+   "IA do Google para estudar"
+  ],
+  "youtubeId": "UdNhbfENtOY",
+  "dataVideo": "2026-07-13",
+  "tituloVideo": "Transforme qualquer coisa em podcast com o NotebookLM",
+  "respostaCurta": "Abra o **Gemini Notebook** (o antigo NotebookLM), crie um notebook e envie suas fontes, como PDFs, links ou textos. No painel **Estúdio**, escolha **Resumo em Áudio**, selecione o formato, o idioma (tem **português do Brasil**) e, se quiser, escreva o foco. O áudio é gerado em segundo plano em alguns minutos e pode ser ouvido, baixado ou compartilhado por link.",
+  "faq": [
+   {
+    "pergunta": "NotebookLM e Gemini Notebook são a mesma coisa?",
+    "resposta": "São. Em 16 de julho de 2026, o Google anunciou que o NotebookLM passou a se chamar Gemini Notebook. Os notebooks e links antigos continuam funcionando."
+   },
+   {
+    "pergunta": "O Resumo em Áudio funciona em português?",
+    "resposta": "Funciona. Dá para gerar em mais de 80 idiomas, incluindo português do Brasil. Por padrão, ele usa o idioma da sua Conta do Google."
+   },
+   {
+    "pergunta": "Quais formatos de Resumo em Áudio existem?",
+    "resposta": "Quatro: Deep Dive (o padrão, uma conversa entre dois apresentadores), The Brief (um apresentador, menos de dois minutos), The Critique (avalia um material, como um texto seu) e The Debate (dois pontos de vista). Dá para escolher a duração também, mas por enquanto só em inglês."
+   },
+   {
+    "pergunta": "Posso baixar o áudio?",
+    "resposta": "Pode. Além de baixar o arquivo, dá para compartilhar um link do áudio ou o notebook inteiro. O link público funciona em contas pessoais."
+   },
+   {
+    "pergunta": "O áudio pode ter erros?",
+    "resposta": "Pode. O Google avisa que o áudio e as vozes são gerados por IA e podem ter imprecisões. Use como apoio e confira o que for importante nas fontes."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Imagina pegar aquela apostila em PDF, um artigo ou o manual de um produto e ouvir tudo explicado como um **podcast**, no carro ou lavando louça. É isso que o **Resumo em Áudio** faz."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Mudou de nome",
+    "texto": "Em **16 de julho de 2026**, o Google anunciou que o **NotebookLM** passou a se chamar **Gemini Notebook**. É a mesma ferramenta. No meu vídeo, gravado uns dias antes, ainda aparece o nome antigo, mas o passo a passo é o mesmo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o Gemini Notebook"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É um caderno com IA do Google que trabalha **só com as fontes que você envia**: PDFs, links, textos, documentos do Drive. Em vez de responder com o que acha na internet, ele resume, explica e responde perguntas em cima do **seu** material. Por isso é ótimo para estudar, preparar aula ou entender documento grande."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como transformar PDF em podcast com o Resumo em Áudio"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o **Gemini Notebook** e crie um **notebook novo**.",
+     "Envie as **fontes**: PDF, link de site, texto colado ou arquivo do Drive.",
+     "No painel **Estúdio**, escolha **Resumo em Áudio**.",
+     "Escolha o **formato**, o **idioma** e, se quiser, escreva o **foco**, por exemplo: explique para quem está começando, ou fale só do capítulo 3.",
+     "Pronto. O áudio é criado **em segundo plano** e leva alguns minutos. Enquanto isso, você pode continuar usando o notebook."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os 4 formatos de Resumo em Áudio"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Deep Dive** (o padrão): dois apresentadores conversam e ligam os assuntos das fontes. É o que parece podcast.",
+     "**The Brief**: um apresentador só, com os pontos principais em **menos de dois minutos**.",
+     "**The Critique**: dois apresentadores avaliam um material seu, como um texto ou uma proposta, e dão sugestões.",
+     "**The Debate**: dois apresentadores defendem pontos de vista diferentes sobre o tema."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Ideia para o seu negócio",
+    "texto": "Envie o PDF do seu catálogo ou a sua tabela de preços e gere um **The Brief**. Em dois minutos você ouve como o seu material está sendo entendido, e dá para usar como roteiro de vídeo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como compartilhar ou baixar o áudio"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Link:** no player, clique em **Compartilhar** e escolha quem acessa. Em conta pessoal, dá para liberar para qualquer pessoa com o link.",
+     "**O notebook inteiro:** compartilhe o notebook, e a pessoa ouve o áudio no painel Estúdio.",
+     "**Baixar:** faça o download do arquivo de áudio e mande por onde quiser."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Use com cuidado",
+    "texto": "O áudio e as vozes são **gerados por IA** e podem ter erros. Use para estudar e ter ideias, e confira nas fontes o que for importante."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gostou de usar IA do Google no dia a dia? Veja também [como criar Gems no Gemini para automatizar vendas e atendimento](https://laisraniele.com.br/artigo/como-criar-gems-gemini-automatizar-vendas-atendimento/) e [como fazer currículo com o Gemini no Google Docs](https://laisraniele.com.br/artigo/curriculo-com-gemini-google-docs-passo-a-passo/)."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Fontes oficiais",
+    "texto": "Conferi na [ajuda do Google sobre Resumos em Áudio](https://support.google.com/notebooklm/answer/16212820?hl=pt-BR) e no [anúncio do Google sobre o novo nome](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/)."
+   }
+  ]
+ },
+ {
+  "slug": "procv-google-planilhas-passo-a-passo",
+  "cat": "Gestão Financeira",
+  "data": "2026-12-11",
+  "min": 6,
+  "titulo": "PROCV no Google Planilhas: como buscar preço, cliente ou produto automaticamente (passo a passo)",
+  "tituloSeo": "PROCV no Google Planilhas: passo a passo com exemplos",
+  "resumo": "Aprenda a usar o PROCV no Google Planilhas para buscar o preço de um produto ou os dados de um cliente sozinho. Sintaxe explicada, exemplo pronto e como resolver os erros #N/A e #REF!.",
+  "descricaoSeo": "Use o PROCV no Google Planilhas para buscar preço de produto ou dados de cliente sozinho. Sintaxe explicada, exemplo pronto e solução dos erros #N/A.",
+  "palavras": [
+   "PROCV Google Planilhas",
+   "PROCV",
+   "VLOOKUP",
+   "PROCV erro #N/A",
+   "buscar valor em outra tabela"
+  ],
+  "respostaCurta": "Use `=PROCV(chave; intervalo; coluna; FALSO)`. Exemplo: `=PROCV(A2; Produtos!A:C; 3; FALSO)` procura o produto de A2 na primeira coluna da aba Produtos e devolve o valor da **3ª coluna** (o preço). O **FALSO** faz a busca exata. Se aparecer **#N/A**, o item não foi encontrado: confira espaços sobrando e se a chave está na primeira coluna do intervalo.",
+  "faq": [
+   {
+    "pergunta": "Por que o PROCV dá erro #N/A?",
+    "resposta": "Porque não achou a chave. Os motivos mais comuns são espaço sobrando antes ou depois do texto, número salvo como texto ou a chave não estar na primeira coluna do intervalo. Para trocar o erro por uma mensagem, use SEERRO ou SENÃODISP."
+   },
+   {
+    "pergunta": "O que significa o FALSO no final do PROCV?",
+    "resposta": "Que a busca é exata. Sem ele, o PROCV usa a busca aproximada, que só funciona com a primeira coluna em ordem crescente e pode trazer o valor errado. O Google recomenda usar FALSO."
+   },
+   {
+    "pergunta": "O PROCV procura para a esquerda?",
+    "resposta": "Não. A chave precisa estar na primeira coluna do intervalo, e o resultado vem de uma coluna à direita dela. Se precisar, mude a ordem das colunas ou comece o intervalo na coluna da chave."
+   },
+   {
+    "pergunta": "PROCV com vírgula ou ponto e vírgula?",
+    "resposta": "Em planilhas configuradas para o Brasil, o separador é ponto e vírgula. Se a sua estiver com outro local, o Planilhas pode pedir vírgula. Ajuste em Arquivo > Configurações da planilha."
+   },
+   {
+    "pergunta": "O PROCV traz mais de um resultado?",
+    "resposta": "Não, ele devolve só a primeira linha que encontrar. Se o mesmo código aparece duas vezes, só o primeiro vale."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Você digita o nome do produto e o preço aparece sozinho. Digita o código do cliente e o telefone vem junto. Isso é o **PROCV** (em inglês, VLOOKUP), uma das fórmulas mais úteis de planilha, e no **Google Planilhas** ela é de graça."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que o PROCV faz"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele **procura um valor na primeira coluna de uma tabela** e devolve o que está **na mesma linha**, em outra coluna. Pensa numa tabela de produtos: você procura pelo nome e pede o preço."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como montar a fórmula"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Estrutura do PROCV",
+    "linguagem": "fórmula",
+    "conteudo": "=PROCV(chave_de_pesquisa; intervalo; índice; FALSO)"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**chave_de_pesquisa:** o que você quer achar, como o nome do produto ou a célula onde ele está.",
+     "**intervalo:** a tabela onde vai procurar. A chave precisa estar na **primeira coluna** desse intervalo.",
+     "**índice:** o número da coluna que tem a resposta, contando a partir da primeira coluna do intervalo (a primeira é 1).",
+     "**FALSO:** busca exata. Use sempre, a não ser que você saiba exatamente por que quer a aproximada."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: buscar o preço do produto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Imagine uma aba chamada **Produtos** com o nome na coluna A, a categoria na B e o preço na C. Na sua aba de vendas, o nome do produto está em A2. Para trazer o preço:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Preço automático",
+    "linguagem": "fórmula",
+    "conteudo": "=PROCV(A2; Produtos!A:C; 3; FALSO)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Leia assim: procure o que está em **A2** na coluna A da aba Produtos e me traga o que está na **3ª coluna**, que é o preço. Depois, arraste a fórmula para baixo e cada linha busca o seu."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Vai copiar a fórmula para outro lugar?",
+    "texto": "Trave a tabela com cifrão, por exemplo `Produtos!$A$2:$C$100`. Assim o intervalo não anda quando você arrasta."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como resolver os erros mais comuns"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**#N/A:** não achou. Confira **espaço sobrando** no texto (use **Dados > Limpeza de dados > Cortar espaços em branco**), número salvo como texto e se a chave está na primeira coluna.",
+     "**#REF!:** o índice é maior que o número de colunas do intervalo. Se o intervalo é A:C, o índice vai no máximo até 3.",
+     "**#VALUE!:** o índice foi escrito como texto ou é menor que 1.",
+     "**#NAME?:** normalmente falta aspas. Texto digitado direto na fórmula vai entre aspas, como \"Caderno\"."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para mostrar uma mensagem no lugar do erro, envolva a fórmula com **SEERRO**:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Sem erro aparecendo",
+    "linguagem": "fórmula",
+    "conteudo": "=SEERRO(PROCV(A2; Produtos!A:C; 3; FALSO); \"Produto não cadastrado\")"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Busca com dois critérios",
+    "texto": "O PROCV não aceita dois critérios direto. O truque que o próprio Google ensina é criar uma **coluna auxiliar** juntando os dois campos com `&`, como `=B2&C2`, e procurar por ela."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer que a planilha avise sozinha o que está atrasado? Veja [como deixar contas vencidas em vermelho no Google Planilhas](https://laisraniele.com.br/artigo/contas-vencidas-em-vermelho-google-planilhas-formatacao-condicional/). E para escolher o produto numa lista, sem erro de digitação, use [lista suspensa colorida](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/)."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Fonte oficial",
+    "texto": "Conferi na [ajuda do Google sobre a função PROCV](https://support.google.com/docs/answer/3093318?hl=pt-BR)."
+   }
+  ]
+ },
+ {
   "slug": "email-com-dominio-proprio-google-workspace",
   "cat": "Google Workspace",
   "data": "2026-12-11",
