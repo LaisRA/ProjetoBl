@@ -281,3 +281,40 @@ img{max-width:100%;height:auto}
 
 /* Esconde de verdade o que o JavaScript marca como hidden (filtro do blog, aviso de cookies, busca vazia) */
 [hidden]{display:none !important}
+
+/* Comece aqui (trilha Planilhas do zero) e página da planilha grátis */
+.isca{margin-bottom:40px}
+.etapas{display:grid;gap:28px}
+.etapa h3{font-size:24px;margin:0 0 4px}
+.etapa > p{margin:0 0 14px;color:var(--texto2)}
+.passos{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.passo{display:flex;gap:16px;align-items:center;background:var(--cartao);border:1px solid var(--borda);border-radius:var(--raio);padding:16px 20px;color:var(--tinta);transition:border-color .2s ease,transform .2s ease}
+.passo:hover{border-color:var(--framboesa);transform:translateY(-2px);text-decoration:none}
+.passo .num{font-family:var(--mono);font-size:15px;font-weight:500;color:var(--vinho);background:var(--bruma);border-radius:999px;min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center}
+.passo .txt{display:flex;flex-direction:column;gap:2px}
+.passo small{color:var(--texto2);font-size:14px}
+.isca-grade{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.lista-check{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:12px;color:var(--texto2)}
+.lista-check li{padding-left:30px;position:relative}
+.lista-check li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--bruma);box-shadow:inset 0 0 0 5px var(--framboesa)}
+.lista-check b{color:var(--tinta)}
+.mini-planilha{background:var(--cartao);border:1px solid var(--borda);border-radius:18px;overflow:hidden;font-family:var(--mono);font-size:13px}
+.mini-planilha .lin{display:grid;grid-template-columns:1fr 60px 100px;gap:10px;padding:10px 16px;border-top:1px solid var(--borda);color:var(--texto2)}
+.mini-planilha .lin b{font-weight:500;text-align:right;color:var(--tinta)}
+.mini-planilha .ok{background:rgba(30,140,70,.10)}
+.mini-planilha .logo{background:rgba(230,170,20,.16)}
+.mini-planilha .vencida{background:rgba(209,42,71,.12)}
+.mini-planilha .vencida b{color:var(--framboesa)}
+.form-email{background:var(--cartao);border:1px solid var(--borda);border-radius:24px;padding:30px;box-shadow:0 24px 48px rgba(28,27,26,.06)}
+.form-email h2{font-size:26px;margin:0 0 16px}
+.miudo{font-size:13px;color:var(--texto3);margin:14px 0 0}
+@media (max-width:860px){.isca-grade{grid-template-columns:1fr}}
+@media (max-width:480px){.menu a{padding:8px 10px;font-size:14px}}
+.botoes-baixar{display:grid;gap:10px}
+.botoes-baixar .btn{justify-content:center}
+.modal-pix{position:fixed;inset:0;margin:auto;width:min(460px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;border:1px solid var(--borda);border-radius:24px;padding:30px;background:var(--bruma);color:var(--tinta);box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.modal-pix::backdrop{background:rgba(20,19,18,.6)}
+.modal-pix h2{font-size:22px;margin:0 40px 8px 0}
+.modal-pix > p{margin:0 0 16px;color:var(--texto2)}
+.modal-pix .miudo{margin:12px 0 0}
+.modal-fechar{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:999px;border:1px solid var(--borda);background:var(--cartao);color:var(--tinta);font-size:22px;line-height:1;cursor:pointer}

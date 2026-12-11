@@ -158,6 +158,7 @@ def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", image
 <a class="marca" href="/"><b>Lais Raniele</b><span>a IA pode ser fácil</span></a>
 <nav class="menu" aria-label="Menu principal">
 {item("/", "Início", "inicio")}
+{item("/comece-aqui/", "Comece aqui", "comece")}
 {item("/blog/", "Blog", "blog")}
 {item("/sobre/", "Sobre mim", "sobre")}
 <button class="btn-icone" type="button" data-tema-botao aria-label="Modo escuro">{ICONE_LUA}</button>
@@ -172,6 +173,8 @@ def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", image
 <span class="legenda">porque a tecnologia pode sim ser fácil!</span>
 <nav aria-label="Rodapé">
 <a href="/blog/">Blog</a>
+<a href="/comece-aqui/">Comece aqui</a>
+<a href="/planilha-gratis/">Planilha grátis</a>
 <a href="/sobre/">Sobre mim</a>
 <a href="/privacidade/">Privacidade</a>
 <a href="{YOUTUBE}" rel="noopener">YouTube</a>
@@ -595,15 +598,20 @@ def gravar(caminho, texto):
 
 
 def main():
+    import paginas_extra
     posts = json.loads((RAIZ / "posts.json").read_text(encoding="utf-8"))
     posts.sort(key=lambda p: p["data"], reverse=True)
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
     shutil.copytree(RAIZ / "assets", DIST / "assets")
+    if (RAIZ / "downloads").exists():
+        shutil.copytree(RAIZ / "downloads", DIST / "downloads")
     gravar("index.html", home(posts))
     gravar("blog/index.html", blog(posts))
     gravar("sobre/index.html", sobre())
+    gravar("comece-aqui/index.html", paginas_extra.comece_aqui(posts, pagina, card_post, SITE))
+    gravar("planilha-gratis/index.html", paginas_extra.planilha_gratis(pagina))
     gravar("privacidade/index.html", privacidade())
     gravar("404.html", nao_encontrada())
     for antigo, novo in REDIRECIONA.items():
@@ -613,7 +621,7 @@ def main():
         proximo = posts[i - 1] if i > 0 else None
         gravar(f"artigo/{p['slug']}/index.html", artigo(p, anterior, proximo, posts))
     recente = max((p.get("atualizado") or p["data"]) for p in posts) if posts else None
-    urls = [("/", recente), ("/blog/", recente), ("/sobre/", None), ("/privacidade/", None)] + [
+    urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/planilha-gratis/", None), ("/sobre/", None), ("/privacidade/", None)] + [
         (f"/artigo/{p['slug']}/", p.get("atualizado") or p["data"]) for p in posts]
     gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n")
