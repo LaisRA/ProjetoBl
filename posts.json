@@ -1,5 +1,325 @@
 [
  {
+  "slug": "como-recuperar-arquivos-excluidos-google-drive",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 5,
+  "titulo": "Como recuperar arquivos excluídos do Google Drive (até os da lixeira esvaziada)",
+  "resumo": "Passo a passo para recuperar arquivos apagados do Google Drive pela lixeira, o que fazer depois dos 30 dias, como pedir ajuda ao Google e quando o administrador da empresa ou escola consegue restaurar.",
+  "palavras": [
+   "recuperar arquivos excluídos Google Drive",
+   "lixeira do Google Drive",
+   "arquivo apagado Drive",
+   "restaurar arquivo Drive"
+  ],
+  "respostaCurta": "Abra o [Google Drive](https://drive.google.com) no computador, clique em **Lixeira** no menu da esquerda, clique com o botão direito no arquivo e escolha **Restaurar**. O arquivo fica na lixeira por **30 dias**. Depois disso ele é excluído de vez: em conta de empresa ou escola, o administrador ainda consegue restaurar por até 25 dias; em conta pessoal, o caminho é pedir ajuda ao Google pela página de ajuda do Drive.",
+  "faq": [
+   {
+    "pergunta": "Por quanto tempo um arquivo fica na lixeira do Google Drive?",
+    "resposta": "Por 30 dias. Depois disso, o Google exclui o arquivo permanentemente."
+   },
+   {
+    "pergunta": "Esvaziei a lixeira. Ainda dá para recuperar?",
+    "resposta": "Em conta de trabalho ou escola, peça ao administrador: ele tem até 25 dias depois que a lixeira foi esvaziada para restaurar. Em conta pessoal, entre na sua Conta do Google, abra a página de ajuda Recuperar um arquivo excluído no Google Drive e use a opção de pedir a recuperação. Não há garantia de que o arquivo volte."
+   },
+   {
+    "pergunta": "Apagar um arquivo do Drive libera espaço na hora?",
+    "resposta": "Não. Enquanto está na lixeira, o arquivo continua ocupando o seu espaço. Ele só deixa de contar quando a lixeira é esvaziada."
+   },
+   {
+    "pergunta": "Programas que prometem recuperar arquivos do Google Drive funcionam?",
+    "resposta": "Os arquivos do Drive ficam nos servidores do Google, não no seu computador. Programas de recuperação de disco não alcançam o que foi apagado de lá. Desconfie de quem cobra para recuperar."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Apagou um arquivo do **Google Drive** sem querer? Calma: na maioria das vezes ele ainda está lá. Eu te mostro onde procurar e o que fazer em cada situação."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como restaurar um arquivo da lixeira do Google Drive"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o [Google Drive](https://drive.google.com) no computador.",
+     "No menu da esquerda, clique em **Lixeira**. Todos os arquivos que você excluiu aparecem ali.",
+     "Não achou? Ordene pela data em que foi para a lixeira, para ver os mais recentes primeiro.",
+     "Clique com o **botão direito** no arquivo e escolha **Restaurar**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pronto. O arquivo volta para a pasta onde estava antes."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Fique de olho no prazo",
+    "texto": "O arquivo fica na lixeira por **30 dias**. Depois disso, o Google exclui de vez. Então, quanto antes você procurar, melhor."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passaram os 30 dias ou você esvaziou a lixeira. E agora?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui depende do tipo de conta."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Conta de trabalho ou escola** (Google Workspace): fale com o administrador da sua empresa ou escola. Ele tem até **25 dias** depois que a lixeira foi esvaziada para restaurar o arquivo pelo painel de administração.",
+     "**Conta pessoal** (@gmail.com): entre na sua Conta do Google e abra a página de ajuda [Recuperar um arquivo excluído no Google Drive](https://support.google.com/drive/answer/1716222?hl=pt-BR). Com a conta conectada, a página mostra a opção de pedir a recuperação. Não há garantia, mas vale tentar o quanto antes."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado com quem promete milagre",
+    "texto": "Os arquivos do Drive ficam nos servidores do Google. Programa de recuperação instalado no computador não alcança o que foi apagado de lá, e ninguém de fora tem acesso à sua conta para recuperar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como evitar perder arquivos de novo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Antes de esvaziar a lixeira**, dê uma olhada no que está lá.",
+     "**Arquivo importante?** Faça uma cópia em outra pasta ou baixe uma cópia no computador.",
+     "**Drive cheio?** Em vez de sair apagando tudo, veja [como liberar espaço no Google Drive e no Gmail sem perder nada](https://laisraniele.com.br/artigo/como-liberar-espaco-google-drive-gmail-sem-perder-nada/)."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "como-liberar-espaco-google-drive-gmail-sem-perder-nada",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 5,
+  "titulo": "Armazenamento do Google cheio? Como liberar espaço no Drive, Gmail e Fotos sem perder nada",
+  "resumo": "Entenda os 15 GB grátis do Google, o que acontece quando o espaço acaba e como liberar espaço no Gmail, no Drive e no Google Fotos com pesquisas prontas para achar os arquivos que mais ocupam.",
+  "palavras": [
+   "armazenamento do Google cheio",
+   "liberar espaço Google Drive",
+   "Gmail sem espaço",
+   "15 GB Google"
+  ],
+  "respostaCurta": "Os **15 GB** grátis do Google são divididos entre **Gmail, Drive e Google Fotos**. Para liberar espaço rápido, esvazie a lixeira e o spam do Gmail e as lixeiras do Drive e do Fotos. Depois, procure no Gmail os anexos grandes com `has:attachment larger:10M` e, no Drive, clique em **Armazenamento** para ver os arquivos do maior para o menor.",
+  "faq": [
+   {
+    "pergunta": "Quanto espaço grátis eu tenho no Google?",
+    "resposta": "Até 15 GB por conta, divididos entre Gmail, Google Drive e Google Fotos. Backups do WhatsApp no Android também contam."
+   },
+   {
+    "pergunta": "O que acontece quando o armazenamento do Google acaba?",
+    "resposta": "Você não consegue enviar arquivos nem criar documentos no Drive, para de enviar e receber e-mails no Gmail e as fotos param de ser salvas. O Google avisa que, se a conta ficar acima do limite por dois anos, pode excluir o conteúdo do Gmail, do Drive e do Fotos."
+   },
+   {
+    "pergunta": "Apaguei vários arquivos e o espaço não mudou. Por quê?",
+    "resposta": "Primeiro, confira se esvaziou as lixeiras: o que está nelas ainda conta. Depois de apagar muita coisa de uma vez, a contagem pode levar de 48 a 72 horas para atualizar."
+   },
+   {
+    "pergunta": "Vale a pena comprar mais espaço?",
+    "resposta": "Se depois da limpeza ainda faltar espaço, dá para aumentar pelo Google One, que soma espaço para Drive, Gmail e Fotos. Faça a limpeza antes para não pagar por arquivo que você nem usa."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Apareceu o aviso de **armazenamento cheio** no Gmail ou no Drive? Antes de pagar por mais espaço, dá para liberar bastante coisa sem perder nada importante. Vou te mostrar por onde começar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por que o espaço acaba tão rápido?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A conta gratuita do Google tem até **15 GB**, e esse espaço é **dividido entre Gmail, Google Drive e Google Fotos**. No Android, o backup do WhatsApp também entra na conta. Ou seja: e-mail com anexo, foto e vídeo, tudo come do mesmo lugar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Por que vale resolver logo",
+    "texto": "Com o espaço cheio, você para de receber e-mails e não consegue salvar arquivos nem fotos. E o Google avisa que pode excluir o conteúdo de quem passa **dois anos** acima do limite."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: esvazie as lixeiras (o jeito mais rápido)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O que está na lixeira **continua ocupando espaço**. Esvazie a **lixeira e o spam do Gmail**, a **lixeira do Drive** e a **lixeira do Google Fotos**. Confira antes se não tem nada importante lá."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: ache os e-mails mais pesados do Gmail"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na barra de pesquisa do Gmail, cole uma destas pesquisas, marque os e-mails que você não precisa mais e clique em **Excluir**:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "E-mails com anexos maiores que 10 MB",
+    "linguagem": "pesquisa",
+    "conteudo": "has:attachment larger:10M"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "PDFs maiores que 5 MB",
+    "linguagem": "pesquisa",
+    "conteudo": "filename:.pdf larger:5M"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Anexos com mais de dois anos",
+    "linguagem": "pesquisa",
+    "conteudo": "older_than:2y has:attachment"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois, lembre de esvaziar a lixeira do Gmail de novo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: veja os maiores arquivos do Drive"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o [Google Drive](https://drive.google.com) no computador.",
+     "No menu da esquerda, clique em **Armazenamento**. Os arquivos aparecem **do maior para o menor**.",
+     "Apague o que não precisa mais, ou baixe uma cópia no computador antes de apagar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Drive não acha arquivos repetidos sozinho. Uma dica: ordene por nome e procure os que têm **(1)** no nome ou começam com **Cópia de**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: confira backups antigos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Backups de celulares antigos também ocupam espaço. Você vê e apaga esses backups na página de [armazenamento do Google One](https://one.google.com/storage/management), na parte de backups. Atenção: apagar um backup é **definitivo**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Apagou e o número não mudou?",
+    "texto": "Depois de apagar muita coisa de uma vez, o espaço pode levar de **48 a 72 horas** para atualizar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Apagou algo importante sem querer na limpeza? Veja [como recuperar arquivos excluídos do Google Drive](https://laisraniele.com.br/artigo/como-recuperar-arquivos-excluidos-google-drive/)."
+   }
+  ]
+ },
+ {
+  "slug": "como-criar-assinatura-gmail-com-imagem",
+  "cat": "Google Workspace",
+  "data": "2026-12-11",
+  "min": 4,
+  "titulo": "Como criar assinatura no Gmail com imagem ou logo (passo a passo)",
+  "resumo": "Aprenda a criar, editar e trocar a assinatura do Gmail no computador, colocar a sua foto ou o logo da empresa, ter mais de uma assinatura e resolver o erro de assinatura muito longa.",
+  "palavras": [
+   "assinatura Gmail",
+   "assinatura de e-mail com imagem",
+   "logo na assinatura do Gmail",
+   "como colocar assinatura no Gmail"
+  ],
+  "respostaCurta": "No Gmail pelo computador, clique na engrenagem de **Configurações** e em **Ver todas as configurações**. Na aba **Geral**, vá até **Assinatura**, crie uma nova, escreva seu nome e contatos e use o ícone de imagem para colocar foto ou logo. Escolha a assinatura padrão para e-mails novos e respostas e clique em **Salvar alterações**, no fim da página.",
+  "faq": [
+   {
+    "pergunta": "Onde fica a assinatura no Gmail?",
+    "resposta": "No computador: Configurações (a engrenagem) > Ver todas as configurações > aba Geral > seção Assinatura."
+   },
+   {
+    "pergunta": "Por que aparece erro dizendo que a assinatura é muito longa?",
+    "resposta": "A assinatura do Gmail pode ter até 10.000 caracteres, e a imagem entra nessa conta. Use uma imagem menor ou diminua o tamanho dela."
+   },
+   {
+    "pergunta": "Posso ter mais de uma assinatura?",
+    "resposta": "Pode. Crie quantas quiser e escolha uma padrão para e-mails novos e outra para respostas. Na hora de escrever, o ícone de caneta Inserir assinatura, na parte de baixo da janela, troca a assinatura."
+   },
+   {
+    "pergunta": "A assinatura criada no computador aparece no celular?",
+    "resposta": "No app do Gmail, a assinatura é configurada à parte, nas configurações do aplicativo. Se quiser a mesma assinatura no celular, configure lá também."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma assinatura bonita no e-mail passa profissionalismo e evita que você digite seus contatos toda vez. Vou te mostrar como criar a sua no **Gmail**, com foto ou logo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como criar a assinatura no Gmail"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o [Gmail](https://mail.google.com) no computador.",
+     "No canto de cima, à direita, clique na engrenagem de **Configurações** e depois em **Ver todas as configurações**.",
+     "Na aba **Geral**, role até a parte **Assinatura** e clique em **Criar nova**. Dê um nome para ela, como Trabalho.",
+     "Na caixa de texto, escreva sua assinatura: nome, o que você faz, telefone e site.",
+     "Role até o fim da página e clique em **Salvar alterações**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Modelo simples para copiar",
+    "texto": "Seu nome · O que você faz · Telefone ou WhatsApp · Site ou Instagram. Três ou quatro linhas são suficientes."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como colocar imagem ou logo na assinatura"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na barra de cima da caixa da assinatura tem um **ícone de imagem**. Clique nele, escolha a sua foto ou o logo e ajuste o tamanho clicando na imagem."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Deu erro de assinatura muito longa?",
+    "texto": "A assinatura pode ter até **10.000 caracteres**, e a imagem conta nesse limite. Use uma imagem pequena, de preferência já redimensionada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como escolher a assinatura padrão"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Logo abaixo da caixa, em **Padrões de assinatura**, escolha qual assinatura vai em **e-mails novos** e qual vai nas **respostas e encaminhamentos**. Não esqueça de clicar em **Salvar alterações** no fim da página."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como ter mais de uma assinatura"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dá para criar várias, por exemplo uma para clientes e outra mais curta para respostas. Na hora de escrever um e-mail, clique no ícone de caneta **Inserir assinatura**, na parte de baixo da janela, e escolha a que quiser."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como editar ou apagar a assinatura"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Volte em **Configurações > Ver todas as configurações > Geral > Assinatura**, clique na assinatura, mude o que quiser (ou clique em **Excluir**) e salve."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Usa o Gmail para vender? Veja também [como escrever uma mensagem de cobrança educada com o Gemini](https://laisraniele.com.br/artigo/mensagem-de-cobranca-educada-gemini-google-docs/)."
+   }
+  ]
+ },
+ {
   "slug": "gemini-google-planilhas-controle-de-gastos-sem-formulas",
   "cat": "IA & Google",
   "data": "2026-12-11",
