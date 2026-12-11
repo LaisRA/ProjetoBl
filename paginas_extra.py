@@ -335,7 +335,12 @@ def cartao_gratis_post():
 
 def hub(pagina, site):
     cards = "".join(_card_planilha(p) for p in PLANILHAS)
-    modelos = "".join(_card_planilha(m) for m in MODELOS) if MODELOS else """<div class="aviso em-breve"><h3>Em breve: modelos de Docs, Apresentações e Notion</h3><p>Currículo, proposta comercial, recibo de serviço e planner no Notion estão a caminho. Enquanto isso, as planilhas acima já estão prontas para baixar.</p></div>"""
+    modelos = ""
+    if MODELOS:
+        modelos = f"""<div class="cab-secao"><div><p class="eyebrow">Modelos</p><h2>Docs, Apresentações e Notion</h2></div></div>
+<div class="posts">
+{"".join(_card_planilha(m) for m in MODELOS)}
+</div>"""
     lista_ld = [{"@type": "ListItem", "position": i + 1, "url": f"{site}{_url(p)}", "name": p["nome"]} for i, p in enumerate(PLANILHAS)]
     conteudo = f"""<section class="cab-pagina grade" style="border-top:1px solid var(--grade);border-bottom:1px solid var(--grade)">
 <div class="container entra">
@@ -351,9 +356,8 @@ def hub(pagina, site):
 </div>
 </section>
 <section class="secao container" style="padding-top:0">
-<div class="cab-secao"><div><p class="eyebrow">Modelos</p><h2>Docs, Apresentações e Notion</h2></div></div>
 {modelos}
-<div class="acoes" style="justify-content:center;margin-top:36px">
+<div class="acoes" style="justify-content:center;margin-top:{'36px' if MODELOS else '0'}">
 <a class="btn btn-secundario" href="/comece-aqui/">Aprender planilhas do zero</a>
 <a class="btn btn-secundario" href="/blog/">Ver os tutoriais</a>
 </div>
