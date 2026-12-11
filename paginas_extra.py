@@ -98,19 +98,123 @@ def comece_aqui(posts, pagina, card_post, site):
                   "/comece-aqui/", conteudo, "comece", dados=dados)
 
 
+# Planilhas grátis. A primeira é a página /planilha-gratis/; as outras ficam em /planilha-gratis/<slug>/.
+# Cada arquivo fica na pasta downloads/ do repositório.
+PLANILHAS = [
+    {"slug": "", "arquivo": ARQUIVO_PLANILHA, "nome": "Controle de Contas do Mês", "h1": ("Controle de Contas do", "Mês"),
+     "titulo": "Planilha grátis de Controle de Contas do Mês | Lais Raniele",
+     "descricao": "Baixe grátis, sem cadastro, a planilha de controle de contas do mês: vencimentos com cores automáticas, total pago, quanto falta e quanto sobra. Para Google Planilhas e Excel.",
+     "intro": "Baixe grátis a planilha que mostra o que você já pagou, o que vence logo e quanto sobra da renda. Sem cadastro, para Google Planilhas e Excel.",
+     "resumo": "Avisa o que vence logo, o que venceu e quanto sobra da renda.",
+     "itens": [("Contas do mês", "digite a conta, o dia do vencimento e o valor. A data completa aparece sozinha."),
+               ("Cores automáticas", "verde para paga, amarelo para o que vence em até 3 dias e vermelho para o que venceu."),
+               ("Resumo no topo", "total das contas, quanto já pagou, quanto falta e quanto sobra da renda."),
+               ("Gastos por categoria", "moradia, mercado, cartão e outras, com a porcentagem de cada uma."),
+               ("Mês seguinte em 1 minuto", "duplique a aba, troque o mês e pronto.")],
+     "janela": "contas_do_mes",
+     "linhas": [("Aluguel", "05/12", "Paga", "ok"), ("Conta de luz", "10/12", "Paga", "ok"), ("Conta de água", "12/12", "Vence logo", "logo"),
+                ("Internet", "15/12", "A vencer", ""), ("Curso de inglês", "08/12", "Vencida", "vencida")]},
+    {"slug": "orcamento-mensal-50-30-20", "arquivo": "/downloads/planilha-orcamento-mensal-50-30-20.xlsx", "nome": "Orçamento Mensal 50/30/20",
+     "h1": ("Orçamento Mensal", "50/30/20"), "titulo": "Planilha grátis de Orçamento Mensal 50/30/20 | Lais Raniele",
+     "descricao": "Baixe grátis, sem cadastro, a planilha de orçamento mensal com a regra 50/30/20: necessidades, desejos e poupança, com aviso de gasto estourado. Para Google Planilhas e Excel.",
+     "intro": "Divida a renda em necessidades, desejos e poupança e veja na hora se cada parte ficou dentro da meta. Sem cadastro, para Google Planilhas e Excel.",
+     "resumo": "Divide a renda pela regra 50/30/20 e mostra o que passou da meta.",
+     "itens": [("Regra 50/30/20 pronta", "digite a renda e a planilha calcula quanto vai para cada parte."),
+               ("Planejado x gasto real", "anote quanto pretendia gastar e quanto gastou de verdade."),
+               ("Aviso de estouro", "a linha fica vermelha quando um gasto passa do planejado."),
+               ("Metas do seu jeito", "mude as porcentagens se 50/30/20 não servir para você."),
+               ("Sobra do mês", "mostra quanto fica da renda depois de todos os gastos.")],
+     "janela": "orcamento_50_30_20",
+     "linhas": [("Necessidades", "50%", "Acima da meta", "vencida"), ("Desejos", "30%", "Dentro da meta", "ok"),
+                ("Poupança e dívidas", "20%", "Meta batida", "ok"), ("Mercado", "R$ 680", "Estourou", "vencida"), ("Lazer", "R$ 180", "Dentro", "")]},
+    {"slug": "controle-de-cartao-de-credito", "arquivo": "/downloads/planilha-controle-de-cartao-de-credito.xlsx", "nome": "Controle de Cartão de Crédito",
+     "h1": ("Controle de Cartão de", "Crédito"), "titulo": "Planilha grátis de Controle de Cartão de Crédito | Lais Raniele",
+     "descricao": "Baixe grátis, sem cadastro, a planilha de controle de cartão de crédito: compras parceladas, valor de cada fatura nos próximos 12 meses e limite livre. Para Google Planilhas e Excel.",
+     "intro": "Anote as compras e as parcelas e veja quanto vai pagar em cada fatura dos próximos 12 meses. Sem cadastro, para Google Planilhas e Excel.",
+     "resumo": "Mostra o valor de cada fatura dos próximos 12 meses, com as parcelas.",
+     "itens": [("Parcelas no lugar certo", "a planilha descobre em qual fatura cai cada parcela, pelo dia de fechamento."),
+               ("Próximas 12 faturas", "veja quanto vai pagar em cada mês, somando as parcelas antigas."),
+               ("Limite livre", "quanto do limite já está comprometido e quanto ainda sobra."),
+               ("Gastos por categoria", "mercado, casa, roupas e outras, na fatura aberta."),
+               ("Alerta de fatura alta", "o mês fica amarelo acima de 30% do limite e vermelho acima do limite.")],
+     "janela": "cartao_de_credito",
+     "linhas": [("Geladeira", "1/10", "R$ 300", ""), ("Tênis", "1/3", "R$ 120", ""), ("Fatura jan", "12/01", "R$ 644,90", "logo"),
+                ("Fatura fev", "12/02", "R$ 520,00", ""), ("Limite livre", "", "R$ 1.415", "ok")]},
+    {"slug": "reserva-de-emergencia", "arquivo": "/downloads/planilha-reserva-de-emergencia.xlsx", "nome": "Reserva de Emergência",
+     "h1": ("Reserva de", "Emergência"), "titulo": "Planilha grátis de Reserva de Emergência | Lais Raniele",
+     "descricao": "Baixe grátis, sem cadastro, a planilha de reserva de emergência: calcula a meta pelo seu custo de vida, mostra o progresso e o mês em que você chega lá. Para Google Planilhas e Excel.",
+     "intro": "Descubra quanto guardar para imprevistos, acompanhe o progresso e veja em que mês você completa a reserva. Sem cadastro, para Google Planilhas e Excel.",
+     "resumo": "Calcula a meta pelo seu custo de vida e mostra quando você chega lá.",
+     "itens": [("Meta pelo seu custo de vida", "digite quanto gasta por mês e quantos meses quer guardar."),
+               ("Barra de progresso", "veja quanto já guardou e quanto falta."),
+               ("Previsão", "a planilha mostra em que mês a reserva fica completa, pelo que você guarda por mês."),
+               ("Histórico", "anote cada depósito e cada retirada, com a data."),
+               ("Quantos meses você já tem", "mostra quantos meses de custo de vida o dinheiro guardado cobre.")],
+     "janela": "reserva_de_emergencia",
+     "linhas": [("Meta", "6 meses", "R$ 18.000", ""), ("Guardado", "", "R$ 3.400", "ok"), ("Falta", "", "R$ 14.600", "logo"),
+                ("Progresso", "", "19%", ""), ("Previsão", "", "jun/2029", "")]},
+    {"slug": "controle-de-estoque", "arquivo": "/downloads/planilha-controle-de-estoque.xlsx", "nome": "Controle de Estoque",
+     "h1": ("Controle de", "Estoque"), "titulo": "Planilha grátis de Controle de Estoque | Lais Raniele",
+     "descricao": "Baixe grátis, sem cadastro, a planilha de controle de estoque para pequeno negócio: entradas, saídas, estoque atual, alerta de reposição e margem. Para Google Planilhas e Excel.",
+     "intro": "Cadastre os produtos, anote o que entra e o que sai e veja na hora o que precisa repor. Sem cadastro, para Google Planilhas e Excel.",
+     "resumo": "Avisa o que precisa repor e mostra o valor parado no estoque.",
+     "itens": [("Estoque atual sozinho", "anote as entradas e saídas e o saldo de cada produto se atualiza."),
+               ("Alerta de reposição", "amarelo quando chega no mínimo e vermelho quando zera."),
+               ("Nome pelo código", "escolha o código do produto e o nome aparece sozinho."),
+               ("Valor em estoque", "quanto dinheiro está parado em mercadoria, pelo custo."),
+               ("Margem de cada produto", "compare o custo com o preço de venda.")],
+     "janela": "controle_de_estoque",
+     "linhas": [("Caneca", "48 un", "OK", "ok"), ("Camiseta P", "4 un", "Repor", "logo"), ("Camiseta M", "0 un", "Zerado", "vencida"),
+                ("Chaveiro", "12 un", "Repor", "logo"), ("Adesivos", "24 pct", "OK", "ok")]},
+    {"slug": "fluxo-de-caixa-pequeno-negocio", "arquivo": "/downloads/planilha-fluxo-de-caixa-pequeno-negocio.xlsx", "nome": "Fluxo de Caixa para Pequeno Negócio",
+     "h1": ("Fluxo de", "Caixa"), "titulo": "Planilha grátis de Fluxo de Caixa para Pequeno Negócio | Lais Raniele",
+     "descricao": "Baixe grátis, sem cadastro, a planilha de fluxo de caixa para pequeno negócio: entradas, saídas, saldo após cada lançamento e resumo de cada mês do ano. Para Google Planilhas e Excel.",
+     "intro": "Anote o dinheiro que entra e sai do seu negócio e veja o saldo do caixa e o resultado de cada mês. Sem cadastro, para Google Planilhas e Excel.",
+     "resumo": "Mostra o saldo do caixa e o resultado de cada mês do seu negócio.",
+     "itens": [("Saldo a cada lançamento", "veja quanto fica no caixa depois de cada entrada e saída."),
+               ("Resumo de 12 meses", "entradas, saídas, resultado e saldo no fim de cada mês."),
+               ("Por categoria", "vendas, fornecedores, aluguel, impostos e outras, no ano."),
+               ("Caixa negativo em vermelho", "você vê na hora quando o dinheiro não fecha."),
+               ("Retirada do dono", "separe o seu dinheiro do dinheiro da empresa.")],
+     "janela": "fluxo_de_caixa",
+     "linhas": [("Vendas do dia", "01/12", "+ R$ 820", "ok"), ("Embalagens", "01/12", "- R$ 180", ""), ("Aluguel da sala", "03/12", "- R$ 900", ""),
+                ("Serviço", "05/12", "+ R$ 1.200", "ok"), ("Saldo", "", "R$ 1.247", "logo")]},
+]
+
+
+def _url(p):
+    return "/planilha-gratis/" + (p["slug"] + "/" if p["slug"] else "")
+
+
 def planilha_gratis(pagina):
-    linhas = [("Aluguel", "05/12", "Paga", "ok"), ("Conta de luz", "10/12", "Paga", "ok"),
-              ("Conta de água", "12/12", "Vence logo", "logo"), ("Internet", "15/12", "A vencer", ""),
-              ("Curso de inglês", "08/12", "Vencida", "vencida")]
-    mini = "".join(f'<div class="lin {c}"><span>{e(a)}</span><span>{d}</span><b>{e(s)}</b></div>' for a, d, s, c in linhas)
+    """Compatibilidade: a página principal (Controle de Contas do Mês)."""
+    return _pagina_planilha(PLANILHAS[0], pagina)
+
+
+def planilhas_gratis(pagina):
+    """Todas as páginas de planilha: lista de (caminho do arquivo html, html, url)."""
+    return [(_url(p).strip("/") + "/index.html", _pagina_planilha(p, pagina), _url(p)) for p in PLANILHAS]
+
+
+def _pagina_planilha(p, pagina):
+    mini = "".join(f'<div class="lin {c}"><span>{e(a)}</span><span>{e(d)}</span><b>{e(s)}</b></div>' for a, d, s, c in p["linhas"])
+    itens = "".join(f"<li><b>{e(b)}:</b> {e(t)}</li>" for b, t in p["itens"])
     copia = ""
-    if LINK_COPIA_SHEETS:
+    if LINK_COPIA_SHEETS and not p["slug"]:
         copia = f'<a class="btn btn-secundario" href="{e(LINK_COPIA_SHEETS)}" rel="noopener" data-baixar="sheets">Fazer uma cópia no Google Planilhas</a>'
+    outras = "".join(f"""<a class="post" href="{_url(o)}">
+<span class="etiqueta" style="align-self:flex-start">Planilha grátis</span>
+<h3>{e(o['nome'])}</h3>
+<p>{e(o['resumo'])}</p>
+</a>""" for o in PLANILHAS if o is not p)
+    arq = p["arquivo"]
+    nome_arq = arq.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+    h1a, h1b = p["h1"]
     conteudo = f"""<section class="cab-pagina grade" style="border-top:1px solid var(--grade);border-bottom:1px solid var(--grade)">
 <div class="container entra">
 <p class="eyebrow">Planilha grátis</p>
-<h1>Controle de Contas do <span class="serif">Mês</span></h1>
-<p>Baixe grátis a planilha que mostra o que você já pagou, o que vence logo e quanto sobra da renda. Sem cadastro, para Google Planilhas e Excel.</p>
+<h1>{e(h1a)} <span class="serif">{e(h1b)}</span></h1>
+<p>{e(p['intro'])}</p>
 </div>
 </section>
 <section class="secao container">
@@ -118,14 +222,10 @@ def planilha_gratis(pagina):
 <div class="isca-texto revela">
 <h2>O que vem na planilha</h2>
 <ul class="lista-check">
-<li><b>Contas do mês:</b> digite a conta, o dia do vencimento e o valor. A data completa aparece sozinha.</li>
-<li><b>Cores automáticas:</b> verde para paga, amarelo para o que vence em até 3 dias e vermelho para o que venceu.</li>
-<li><b>Resumo no topo:</b> total das contas, quanto já pagou, quanto falta e quanto sobra da renda.</li>
-<li><b>Gastos por categoria:</b> moradia, mercado, cartão e outras, com a porcentagem de cada uma.</li>
-<li><b>Mês seguinte em 1 minuto:</b> duplique a aba, troque o mês e pronto.</li>
+{itens}
 </ul>
 <div class="mini-planilha" aria-hidden="true">
-<div class="janela-topo"><i></i><i></i><i></i><span>contas_do_mes · Planilhas</span></div>
+<div class="janela-topo"><i></i><i></i><i></i><span>{e(p['janela'])} · Planilhas</span></div>
 {mini}
 </div>
 </div>
@@ -134,7 +234,7 @@ def planilha_gratis(pagina):
 <h2>Baixe agora</h2>
 <p class="miudo" style="margin:0 0 16px">Arquivo .xlsx, abre no Excel e no Google Planilhas. Para usar no Google, envie o arquivo para o seu Drive e abra com o Planilhas. É grátis, e a doação por Pix é opcional.</p>
 <div class="botoes-baixar">
-<a class="btn btn-principal" href="{ARQUIVO_PLANILHA}" download data-baixar="xlsx" data-abre-pix>Baixar a planilha grátis</a>
+<a class="btn btn-principal" href="{arq}" download data-baixar="xlsx" data-abre-pix>Baixar a planilha grátis</a>
 {copia}
 </div>
 </div>
@@ -146,23 +246,29 @@ def planilha_gratis(pagina):
 <p>A planilha é grátis, e você baixa mesmo sem doar. Se ela te ajudou, um Pix de qualquer valor me ajuda a continuar fazendo tutoriais.</p>
 <div class="botoes-baixar">
 <a class="btn btn-principal" href="{e(LINK_DOACAO)}" target="_blank" rel="noopener" data-doar>Doar com Pix e baixar</a>
-<a class="btn btn-secundario" href="{ARQUIVO_PLANILHA}" download data-baixar="xlsx-so-baixar">Só baixar</a>
+<a class="btn btn-secundario" href="{arq}" download data-baixar="xlsx-so-baixar">Só baixar</a>
 </div>
 <p class="miudo">Doação opcional, de qualquer valor. O botão de doar abre a minha página no BotaPix em outra aba, e o download começa aqui.</p>
 </dialog>
 </section>
+<section class="secao container" style="padding-top:0">
+<h2 style="margin:0 0 20px">Mais planilhas grátis</h2>
+<div class="posts">
+{outras}
+</div>
+</section>
 <script>
 (function(){{
-  var arq="{ARQUIVO_PLANILHA}", m=document.getElementById('modal-pix'), nome='planilha-controle-de-contas-do-mes';
+  var arq="{arq}", m=document.getElementById('modal-pix'), nome='{nome_arq}';
   function ev(n,p){{if(window.gtag)window.gtag('event',n,p||{{}})}}
   function fechar(){{if(m&&m.open)m.close()}}
   var abre=document.querySelector('[data-abre-pix]');
   if(abre)abre.addEventListener('click',function(x){{
-    if(m&&m.showModal){{x.preventDefault();ev('popup_pix_aberto');m.showModal()}}
+    if(m&&m.showModal){{x.preventDefault();ev('popup_pix_aberto',{{file_name:nome}});m.showModal()}}
     else ev('file_download',{{file_name:nome,origem:'xlsx'}})}});
   var d=document.querySelector('[data-doar]');
   if(d)d.addEventListener('click',function(){{
-    ev('doacao_pix_clique');ev('file_download',{{file_name:nome,origem:'xlsx-doou'}});
+    ev('doacao_pix_clique',{{file_name:nome}});ev('file_download',{{file_name:nome,origem:'xlsx-doou'}});
     var a=document.createElement('a');a.href=arq;a.setAttribute('download','');document.body.appendChild(a);a.click();a.remove();fechar()}});
   var so=document.querySelector('[data-baixar="xlsx-so-baixar"]');
   if(so)so.addEventListener('click',function(){{ev('file_download',{{file_name:nome,origem:'xlsx-so-baixar'}});setTimeout(fechar,150)}});
@@ -172,6 +278,4 @@ def planilha_gratis(pagina):
     m.addEventListener('click',function(x){{if(x.target===m)fechar()}})}}
 }})();
 </script>"""
-    return pagina("Planilha grátis de Controle de Contas do Mês | Lais Raniele",
-                  "Baixe grátis, sem cadastro, a planilha de controle de contas do mês: vencimentos com cores automáticas, total pago, quanto falta e quanto sobra. Para Google Planilhas e Excel.",
-                  "/planilha-gratis/", conteudo, "comece")
+    return pagina(p["titulo"], p["descricao"], _url(p), conteudo, "comece")

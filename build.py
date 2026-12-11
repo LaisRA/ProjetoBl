@@ -174,7 +174,7 @@ def pagina(titulo, descricao, caminho, conteudo, atual="", tipo="website", image
 <nav aria-label="Rodapé">
 <a href="/blog/">Blog</a>
 <a href="/comece-aqui/">Comece aqui</a>
-<a href="/planilha-gratis/">Planilha grátis</a>
+<a href="/planilha-gratis/">Planilhas grátis</a>
 <a href="/sobre/">Sobre mim</a>
 <a href="/privacidade/">Privacidade</a>
 <a href="{YOUTUBE}" rel="noopener">YouTube</a>
@@ -611,7 +611,9 @@ def main():
     gravar("blog/index.html", blog(posts))
     gravar("sobre/index.html", sobre())
     gravar("comece-aqui/index.html", paginas_extra.comece_aqui(posts, pagina, card_post, SITE))
-    gravar("planilha-gratis/index.html", paginas_extra.planilha_gratis(pagina))
+    paginas_planilha = paginas_extra.planilhas_gratis(pagina)
+    for caminho, html_planilha, _ in paginas_planilha:
+        gravar(caminho, html_planilha)
     gravar("privacidade/index.html", privacidade())
     gravar("404.html", nao_encontrada())
     for antigo, novo in REDIRECIONA.items():
@@ -621,7 +623,7 @@ def main():
         proximo = posts[i - 1] if i > 0 else None
         gravar(f"artigo/{p['slug']}/index.html", artigo(p, anterior, proximo, posts))
     recente = max((p.get("atualizado") or p["data"]) for p in posts) if posts else None
-    urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/planilha-gratis/", None), ("/sobre/", None), ("/privacidade/", None)] + [
+    urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/sobre/", None), ("/privacidade/", None)] + [(u, None) for _, _, u in paginas_planilha] + [
         (f"/artigo/{p['slug']}/", p.get("atualizado") or p["data"]) for p in posts]
     gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n")
