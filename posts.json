@@ -1,5 +1,3573 @@
 [
  {
+  "slug": "10-dicas-google-planilhas-dica-de-planilha",
+  "cat": "Google Workspace",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "10 dicas de Google Planilhas para iniciantes: a série Dica de planilha completa",
+  "tituloSeo": "10 dicas de Google Planilhas para iniciantes",
+  "descricaoSeo": "As 10 dicas da série Dica de planilha: remover cópias, dividir texto, tabela, filtro, CONT.SE, SOMASE, PROCX, GOOGLETRANSLATE, proteção e histórico.",
+  "resumo": "Todas as dicas da série de Shorts Dica de planilha num só lugar, com o passo a passo curto de cada uma e as fórmulas CONT.SE, SOMASE, PROCX e GOOGLETRANSLATE prontas para copiar.",
+  "tituloVideo": "Dica de planilha nº 1 a 10",
+  "palavras": [
+   "dicas de Google Planilhas",
+   "Google Planilhas para iniciantes",
+   "CONT.SE",
+   "SOMASE",
+   "PROCX",
+   "GOOGLETRANSLATE"
+  ],
+  "respostaCurta": "São 10 truques rápidos do **Google Planilhas**: remover cópias, dividir texto em colunas, converter para tabela com **Ctrl + Alt + T**, criar filtro, contar com **CONT.SE**, somar por categoria com **SOMASE**, buscar com **PROCX**, traduzir com **GOOGLETRANSLATE**, proteger células e ver o histórico de edições de uma célula.",
+  "faq": [
+   {
+    "pergunta": "Essas dicas funcionam na conta gratuita do Google?",
+    "resposta": "Funcionam. Todas as 10 dicas usam recursos do Google Planilhas que estão na conta gratuita."
+   },
+   {
+    "pergunta": "Qual a diferença entre PROCX e PROCV?",
+    "resposta": "No PROCX você escolhe separadamente a coluna onde procurar e a coluna da resposta, então a resposta pode estar em qualquer lugar da tabela. Ele também aceita um texto para quando não encontra nada, como Não encontrado."
+   },
+   {
+    "pergunta": "Proteger páginas e intervalos deixa a planilha segura?",
+    "resposta": "Não. A proteção evita que alguém apague uma fórmula sem querer, mas quem abre a planilha ainda consegue copiar os dados. Compartilhe só com pessoas de confiança."
+   },
+   {
+    "pergunta": "O histórico de edições mostra tudo o que mudou?",
+    "resposta": "Quase tudo. Ele não mostra mudanças de formatação, linhas ou colunas adicionadas ou apagadas, nem os valores que mudaram por causa de uma fórmula."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A série **Dica de planilha** tem 10 vídeos curtos, de uns 30 segundos cada, com um truque do **Google Planilhas** por vez. Neste post eu juntei todas as dicas, com o passo a passo e as fórmulas prontas para copiar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cada dica tem a sua seção aqui embaixo. Se você chegou pelo link de um Short, é só rolar até o número da dica. Tudo funciona na conta gratuita do Google."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta do Google (a gratuita serve).",
+     "Uma planilha aberta no [Google Planilhas](https://sheets.google.com), de preferência no computador.",
+     "As fórmulas usam ponto e vírgula, o padrão das planilhas configuradas para o Brasil."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 1: remover linhas repetidas"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Selecione a tabela.",
+     "Clique em **Dados > Limpeza de dados > Remover cópias**.",
+     "Marque se a primeira linha é o cabeçalho, escolha as colunas que vão ser comparadas e clique em **Remover cópias**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A planilha mostra quantas linhas repetidas saíram e quantas ficaram. Ela considera cópia até o que muda só em maiúscula ou formatação."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 2: separar nome e sobrenome"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Deixe uma coluna vazia ao lado, para não escrever por cima de nada.",
+     "Selecione os nomes.",
+     "Clique em **Dados > Dividir texto em colunas**.",
+     "Se não separar certo, mude o **Separador** para **Espaço**. Funciona também com vírgula e ponto e vírgula."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 3: transformar dados em tabela"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique em qualquer célula dos dados.",
+     "Aperte **Ctrl + Alt + T**, ou vá em **Formatar > Converter para tabela**.",
+     "Escolha um tipo para cada coluna, como número, data, menu suspenso ou caixa de seleção."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se alguém digitar texto numa coluna de data, a planilha mostra um aviso. No Mac, o atalho é **⌘ + Option + T**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 4: ver só o que importa com o filtro"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Selecione os dados e clique em **Dados > Criar um filtro**. Aparece um ícone no topo de cada coluna.",
+     "Clique no ícone da coluna, por exemplo Categoria, deixe marcado só o que você quer ver e clique em **OK**.",
+     "Para voltar, clique em **Dados > Remover filtro**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As outras linhas ficam escondidas, nada é apagado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 5: contar o que já foi pago (CONT.SE)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Numa célula vazia, digite a fórmula abaixo. **E2:E20** é a coluna do status. A planilha conta quantas vezes aparece Pago e atualiza sozinha quando você muda uma conta."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Contar contas pagas",
+    "linguagem": "fórmula",
+    "conteudo": "=CONT.SE(E2:E20;\"Pago\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Troque Pago por Pendente para ver o que ainda falta:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Contar contas pendentes",
+    "linguagem": "fórmula",
+    "conteudo": "=CONT.SE(E2:E20;\"Pendente\")"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 6: quanto gastei em cada categoria (SOMASE)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Primeiro vem a coluna das categorias (**C2:C30**), depois a palavra entre aspas e, por último, a coluna dos valores (**D2:D30**). Ela soma só as linhas de Mercado."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Somar os gastos com mercado",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASE(C2:C30;\"Mercado\";D2:D30)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Copie a fórmula e troque Mercado por Transporte, Farmácia ou outra categoria. Quer um controle de gastos completo? Veja [como usar o Gemini no Google Planilhas para criar um controle de gastos](https://laisraniele.com.br/artigo/gemini-google-planilhas-controle-de-gastos-sem-formulas/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 7: achar o preço de um produto (PROCX)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Primeiro o que você procura (**G2**), depois a coluna onde procurar (**A2:A50**) e por último a coluna com a resposta (**C2:C50**)."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Buscar o preço",
+    "linguagem": "fórmula",
+    "conteudo": "=PROCX(G2;A2:A50;C2:C50)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No final, dá para colocar o texto que aparece quando não acha nada:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Buscar o preço com aviso de não encontrado",
+    "linguagem": "fórmula",
+    "conteudo": "=PROCX(G2;A2:A50;C2:C50;\"Não encontrado\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Diferente do PROCV, a coluna da resposta pode estar em qualquer lugar da tabela. Se você ainda usa o PROCV, veja o [PROCV no Google Planilhas passo a passo](https://laisraniele.com.br/artigo/procv-google-planilhas-passo-a-passo/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 8: traduzir texto dentro da planilha (GOOGLETRANSLATE)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique na célula com o texto e coloque entre aspas o idioma de origem e o de destino. **pt** é português, **en** é inglês e **es** é espanhol."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Traduzir de português para inglês",
+    "linguagem": "fórmula",
+    "conteudo": "=GOOGLETRANSLATE(A2;\"pt\";\"en\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Arraste a fórmula para baixo e traduza a lista inteira. Ótimo para cardápio e catálogo de produtos. Como é tradução automática, dê uma lida antes de publicar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 9: proteger células para ninguém apagar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Selecione as células.",
+     "Clique em **Dados > Proteger páginas e intervalos**.",
+     "Clique em **Adicionar uma página ou intervalo** e depois em **Definir permissões**.",
+     "Escolha **Mostrar um aviso ao editar este intervalo** ou **Restringir quem pode editar este intervalo**, e clique em **Concluído**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Proteção não é senha",
+    "texto": "Isso evita acidentes, mas não é segurança. Quem abre a planilha ainda consegue copiar os dados ou fazer uma cópia do arquivo. Compartilhe só com quem você confia."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dica nº 10: descobrir quem mudou uma célula"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique com o botão direito na célula.",
+     "Escolha **Mostrar histórico de edições**.",
+     "Veja quem mudou, quando e o valor que estava antes. Use as setinhas para voltar nas mudanças mais antigas."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Só não aparecem mudanças de formatação, linhas ou colunas apagadas ou adicionadas e resultados de fórmula."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fórmulas do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui estão todas as fórmulas da série, juntas, para copiar. Troque os intervalos pelos da sua planilha."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Dica nº 5: contar contas pagas",
+    "linguagem": "fórmula",
+    "conteudo": "=CONT.SE(E2:E20;\"Pago\")"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Dica nº 5: contar contas pendentes",
+    "linguagem": "fórmula",
+    "conteudo": "=CONT.SE(E2:E20;\"Pendente\")"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Dica nº 6: somar uma categoria",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASE(C2:C30;\"Mercado\";D2:D30)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Dica nº 7: buscar o preço",
+    "linguagem": "fórmula",
+    "conteudo": "=PROCX(G2;A2:A50;C2:C50)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Dica nº 7: buscar com aviso de não encontrado",
+    "linguagem": "fórmula",
+    "conteudo": "=PROCX(G2;A2:A50;C2:C50;\"Não encontrado\")"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Dica nº 8: traduzir texto",
+    "linguagem": "fórmula",
+    "conteudo": "=GOOGLETRANSLATE(A2;\"pt\";\"en\")"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Deu erro de fórmula?",
+    "texto": "Se a sua planilha estiver configurada para outro país, o separador pode ser vírgula em vez de ponto e vírgula. Confira em **Arquivo > Configurações**, no campo de localidade."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Lista de funções do Planilhas Google](https://support.google.com/docs/table/25273?hl=pt-BR)",
+     "[Atalhos de teclado do Planilhas Google](https://support.google.com/docs/answer/181110?hl=pt-BR)",
+     "[Proteger conteúdo no Planilhas Google](https://support.google.com/docs/answer/1218656?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "organizar-recibos-imposto-de-renda-google-drive-gemini",
+  "cat": "Gestão Financeira",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Como organizar os recibos do Imposto de Renda no Google Drive (com ajuda do Gemini)",
+  "tituloSeo": "Recibos do Imposto de Renda organizados no Google Drive",
+  "descricaoSeo": "Organize recibos e informes do Imposto de Renda no Google Drive: pastas por tipo, nome de arquivo que a busca acha e o Gemini lendo o recibo para você.",
+  "resumo": "Pastas por tipo de despesa, um jeito de nomear arquivos que deixa tudo em ordem sozinho, digitalização pelo celular e o app do Gemini lendo recibos e montando a tabela de despesas.",
+  "tituloVideo": "Organizei os recibos do Imposto de Renda no Drive (e a IA me ajudou)",
+  "palavras": [
+   "recibos Imposto de Renda",
+   "organizar documentos IR",
+   "Google Drive",
+   "Gemini ler recibo",
+   "comprovantes Imposto de Renda"
+  ],
+  "respostaCurta": "Crie no Google Drive uma pasta **Imposto de Renda**, uma pasta do ano-calendário e, dentro dela, **Rendimentos, Saúde, Educação, Previdência e Imóveis**. Comece o nome de cada arquivo pela **data ao contrário** (ano-mês-dia), depois quem emitiu e o valor. Assim tudo fica em ordem sozinho e a busca do Drive acha na hora.",
+  "faq": [
+   {
+    "pergunta": "Por quanto tempo devo guardar os recibos do Imposto de Renda?",
+    "resposta": "Guarde por pelo menos 5 anos, mesmo depois de entregar a declaração. A Receita Federal explica que, depois do prazo de entrega, a declaração ainda pode ser corrigida por 5 anos, e toda despesa que você declara precisa de comprovante."
+   },
+   {
+    "pergunta": "O Gemini dentro do Google Drive é grátis?",
+    "resposta": "Não. Para usar o Gemini no Drive, o Google pede um plano qualificado do Google Workspace ou um plano com IA do Google. Por isso eu uso o app do Gemini, que tem versão gratuita, junto com o Drive."
+   },
+   {
+    "pergunta": "Posso confiar no valor que o Gemini leu do recibo?",
+    "resposta": "Confira sempre. A IA erra ao ler valor escrito à mão e pode confundir um 8 com um 3. Em documento que vai para a Receita, o seu olho tem que passar por cima."
+   },
+   {
+    "pergunta": "Qual é o prazo da declaração de 2027?",
+    "resposta": "A Receita Federal divulga o prazo e as regras no começo do ano. Quando eu gravei o vídeo, isso ainda não tinha saído. Confira no site oficial da Receita quando for publicado."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Todo ano é a mesma cena: a declaração aberta e você procurando aquele recibo de consulta de abril. Com a organização deste post, eu acho qualquer comprovante em segundos no **Google Drive**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E no fim eu mostro o **Gemini** lendo um recibo amassado e montando a tabela das despesas. Um aviso logo de cara: eu **não falo de datas**. A Receita Federal divulga o prazo e as regras da declaração no começo do ano. Organize agora e confira o prazo no site da Receita quando ele sair."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta do Google com o [Google Drive](https://drive.google.com).",
+     "O app do Google Drive no celular, para digitalizar os papéis.",
+     "O app do [Gemini](https://gemini.google.com), que tem versão gratuita.",
+     "Seus recibos, informes de rendimento e comprovantes."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: crie as pastas que resolvem"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Drive, clique em **Novo > Nova pasta** e crie uma pasta chamada **Imposto de Renda**. Dentro dela, crie uma pasta do ano a que os documentos se referem, o ano-calendário. Dentro dessa, crie cinco pastas:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Estrutura de pastas",
+    "linguagem": "texto",
+    "conteudo": "Imposto de Renda\n  Ano-calendário 2026\n    Rendimentos\n    Saúde\n    Educação\n    Previdência\n    Imóveis"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: o nome do arquivo que muda tudo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse passo faz o Drive trabalhar para você. Comece o nome pela **data ao contrário**: ano, mês e dia, separados por traço. Depois escreva quem emitiu e o valor. Fica assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Modelo de nome de arquivo",
+    "linguagem": "texto",
+    "conteudo": "2026-03-15 Clínica Bem Estar R$ 250"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com a data na frente, os arquivos se colocam em ordem sozinhos quando você ordena por nome."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: digitalize com o celular"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Recibo de papel desbota e some, então digitalize na hora. No app do Google Drive no Android, toque em **Câmera**, no canto inferior direito, e fotografe o recibo. Se tiver mais de uma página, toque em **Adicionar**. Depois toque em **Concluído**, dê o nome no padrão acima, escolha **.pdf**, toque em **Local** para escolher a pasta certa e em **Salvar**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não achou o botão Digitalizar?",
+    "texto": "No vídeo eu falo em tocar no mais e escolher Digitalizar. Na ajuda oficial do Google, no Android, o botão é **Câmera**, no canto inferior direito. O nome pode mudar conforme a versão do app."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Achando qualquer coisa em segundos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na busca do Drive, lá em cima, digite só **clínica**. Ele traz tudo daquela clínica, de todos os anos. Para afinar, use os filtros que aparecem na barra de pesquisa: **Tipo**, para mostrar só PDF, e **Data de modificação**, para ver um período."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A IA lendo o recibo para você"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o [gemini.google.com](https://gemini.google.com), clique em **Adicionar arquivos**, envie a foto do recibo (mesmo amassado) e peça:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Prompt para ler um recibo",
+    "linguagem": "texto",
+    "conteudo": "Leia este recibo e me diga a data, o nome e o CNPJ de quem emitiu, o nome do paciente e o valor pago."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele devolve tudo organizado, e você só confere com o olho."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Transformando a pilha numa planilha"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dá para ir além. Envie vários recibos de uma vez (o Gemini aceita até 10 arquivos por pedido) e peça:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Prompt para montar a tabela de despesas",
+    "linguagem": "texto",
+    "conteudo": "Monte uma tabela com data, prestador, CNPJ, tipo de despesa e valor, e some o total por tipo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Copie a tabela e cole numa planilha do Google. Assim você já sabe quanto tem de saúde e de educação antes de abrir o programa da Receita."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Sobre o Gemini dentro do Drive"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Existe um Gemini dentro do próprio Google Drive, que procura nos seus arquivos. Só que ele pede um **plano qualificado do Google Workspace ou um plano com IA do Google**, e na conta gratuita não vem. Por isso eu faço do jeito que funciona para todo mundo: o Drive guarda e organiza, e o app do Gemini lê os documentos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por quanto tempo guardar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entregar a declaração não libera você de guardar nada. Guarde recibos, informes de rendimento, extratos e comprovantes por **pelo menos 5 anos**. A própria Receita explica que, depois do prazo de entrega, você ainda tem 5 anos para corrigir a declaração, e ela pode pedir a comprovação, principalmente se a declaração cair na malha fina. Então não apague a pasta quando a restituição cair."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira sempre o que a IA leu",
+    "texto": "A IA erra ao ler valor escrito à mão e pode confundir 8 com 3. Em documento que vai para a Receita, confira cada número. E lembre que os arquivos que você envia ficam salvos na **Atividade nos Apps do Gemini**, de onde você pode apagar depois."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Ler um recibo",
+    "linguagem": "texto",
+    "conteudo": "Leia este recibo e me diga a data, o nome e o CNPJ de quem emitiu, o nome do paciente e o valor pago."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Montar a tabela e somar por tipo",
+    "linguagem": "texto",
+    "conteudo": "Monte uma tabela com data, prestador, CNPJ, tipo de despesa e valor, e some o total por tipo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer acompanhar os gastos do ano numa planilha? Veja a [planilha financeira automática para 2027](https://laisraniele.com.br/artigo/planilha-financeira-2027-google-sheets-automatica/). E se o Drive estiver cheio, veja [como liberar espaço no Drive sem perder nada](https://laisraniele.com.br/artigo/como-liberar-espaco-google-drive-gmail-sem-perder-nada/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Declaração Retificadora (Receita Federal)](https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/retificadora)",
+     "[Pesquisar arquivos no Google Drive (Ajuda do Google Drive)](https://support.google.com/drive/answer/2375114?hl=pt-BR&co=GENIE.Platform%3DDesktop)",
+     "[Comece a usar o Gemini no Google Drive (Ajuda do Google Drive)](https://support.google.com/drive/answer/16686008?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "lista-material-escolar-orcamento-google-planilhas",
+  "cat": "Gestão Financeira",
+  "data": "2026-12-12",
+  "min": 6,
+  "titulo": "Lista de material escolar com orçamento no Google Planilhas: avisa quando passa do limite",
+  "tituloSeo": "Lista de material escolar com orçamento no Google Planilhas",
+  "descricaoSeo": "Lista de material escolar no Google Planilhas: compare duas lojas, veja o menor preço, o total, quanto já comprou e um alerta vermelho no orçamento.",
+  "resumo": "Uma planilha de material escolar que compara o preço de duas lojas, soma o total, mostra quanto já foi comprado e fica vermelha se passar do seu orçamento.",
+  "tituloVideo": "Material escolar no Google Planilhas: a planilha avisa quando passa do orçamento",
+  "palavras": [
+   "lista de material escolar",
+   "planilha de material escolar",
+   "orçamento material escolar",
+   "Google Planilhas",
+   "comparar preços",
+   "função MÍNIMO"
+  ],
+  "respostaCurta": "Crie as colunas **Item**, **Quantidade**, **Preço loja A**, **Preço loja B**, **Menor preço**, **Total do item** e **Comprado**. Use `=MÍNIMO(C2;D2)` para o menor preço, `=B2*E2` para o total do item e `=SOMA(F2:F)` para o total da lista. Depois, uma **formatação condicional com fórmula personalizada** pinta o total de vermelho quando ele passa do orçamento.",
+  "faq": [
+   {
+    "pergunta": "Essa planilha funciona em conta gratuita?",
+    "resposta": "Funciona. Tudo do vídeo é Google Planilhas puro: fórmulas, formatação condicional, caixa de seleção, filtro e compartilhamento. Não precisa de plano pago."
+   },
+   {
+    "pergunta": "E se eu só tiver o preço de uma loja?",
+    "resposta": "Pode deixar a outra célula vazia. A função MÍNIMO ignora a célula em branco e usa o preço que você anotou."
+   },
+   {
+    "pergunta": "O valor já comprado ficou zero mesmo com caixinhas marcadas. O que fazer?",
+    "resposta": "Troque a fórmula pela versão com VERDADEIRO sem aspas: =SOMASE(G2:G;VERDADEIRO;F2:F). A caixinha marcada guarda o valor VERDADEIRO, e essa versão compara direto com ele."
+   },
+   {
+    "pergunta": "Dá para duas pessoas marcarem a lista ao mesmo tempo?",
+    "resposta": "Dá. Compartilhe a planilha como Editor com a outra pessoa. No app Google Planilhas do celular, as duas marcam as caixinhas na loja e veem a mesma lista atualizada."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Lista de material escolar na mão e o medo de estourar o orçamento? Esta planilha do **Google Planilhas** compara o preço de **duas lojas na mesma linha**, mostra o menor, soma o total, diz quanto já foi comprado e quanto falta."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E o melhor: o total **fica vermelho** no instante em que passa do limite que você definiu. Vou montar do zero com você."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google, pode ser a gratuita.",
+     "O [Google Planilhas](https://sheets.google.com) no computador.",
+     "A lista da escola e os preços de duas lojas.",
+     "O valor que você pode gastar."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: as colunas que importam"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra uma planilha em branco e, na primeira linha, escreva: **A1** Item, **B1** Quantidade, **C1** Preço loja A, **D1** Preço loja B, **E1** Menor preço, **F1** Total do item e **G1** Comprado. Deixe em negrito com fundo cinza claro e vá em **Exibir > Congelar > 1 linha**, para o cabeçalho ficar parado quando a lista crescer."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: a lista da escola para dentro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Digite um item por linha, com a quantidade. Escreva do jeito que está na lista da escola, **com a medida**, por exemplo: caderno brochura 96 folhas. Senão você chega na loja e compra o errado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: duas lojas na mesma linha"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Anote o preço do mesmo item nas duas lojas. Na **E2** digite a fórmula e arraste para baixo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Menor preço (E2)",
+    "linguagem": "fórmula",
+    "conteudo": "=MÍNIMO(C2;D2)"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: o total de cada item"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na **F2**, multiplique a quantidade pelo menor preço e arraste para baixo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Total do item (F2)",
+    "linguagem": "fórmula",
+    "conteudo": "=B2*E2"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Selecione as colunas de preço e de total e clique no botão de **moeda** na barra de ferramentas, para tudo aparecer em reais."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: o orçamento no alto da planilha"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Do lado da lista, lá em cima, monte um quadrinho. Eu uso as colunas I e J: na **I1** escreva Orçamento e na **J1** o valor que você pode gastar, por exemplo 400. Na **I2** escreva Total da lista e na **J2** digite:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Total da lista (J2)",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMA(F2:F)"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: o vermelho que avisa na hora"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique na célula do total da lista (**J2**).",
+     "Vá em **Formatar > Formatação condicional**.",
+     "Em **Formatar células se**, escolha **A fórmula personalizada é**.",
+     "Digite a fórmula abaixo: o total maior que o orçamento.",
+     "Escolha o vermelho e clique em **Concluído**."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Fórmula personalizada do alerta",
+    "linguagem": "fórmula",
+    "conteudo": "=J2>J1"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pronto. No instante em que a lista passa do que você pode gastar, o número se acende."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 7: marcando o que já está em casa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Selecione da **G2** até o último item e clique em **Inserir > Caixa de seleção**. Para saber quanto já gastou, escreva Já comprado na **I3** e, na **J3**, digite:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Quanto já foi comprado (J3)",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASE(G2:G;\"VERDADEIRO\";F2:F)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quanto falta é o total menos esse valor. Escreva Falta na **I4** e, na **J4**:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Quanto falta (J4)",
+    "linguagem": "fórmula",
+    "conteudo": "=J2-J3"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Deu zero no Já comprado?",
+    "texto": "Se as caixinhas estão marcadas e o valor continua zero, use a versão com VERDADEIRO **sem aspas**: `=SOMASE(G2:G;VERDADEIRO;F2:F)`. A caixinha marcada guarda o valor VERDADEIRO, e essa versão compara direto com ele."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 8: dividindo a compra entre as lojas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com os dois preços na mesma linha, dá para fazer o que ninguém faz: dividir a compra. Clique no cabeçalho, vá em **Dados > Criar um filtro** e ordene pela coluna Preço loja A. Veja o que vale a pena comprar em cada lugar. Às vezes vale a volta extra, às vezes não vale pela gasolina."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 9: levando para a loja com alguém"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique em **Compartilhar**, coloque o e-mail de quem vai comprar com você e deixe como **Editor**. Com o app Google Planilhas no celular, vocês marcam as caixinhas na loja ao mesmo tempo e ninguém compra a mesma coisa duas vezes."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fórmulas do vídeo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Menor preço entre as duas lojas (E2, arraste para baixo)",
+    "linguagem": "fórmula",
+    "conteudo": "=MÍNIMO(C2;D2)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Total do item: quantidade vezes menor preço (F2, arraste para baixo)",
+    "linguagem": "fórmula",
+    "conteudo": "=B2*E2"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Total da lista (J2)",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMA(F2:F)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Alerta vermelho: fórmula personalizada da formatação condicional em J2",
+    "linguagem": "fórmula",
+    "conteudo": "=J2>J1"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Quanto já foi comprado (J3), como no vídeo",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASE(G2:G;\"VERDADEIRO\";F2:F)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Quanto já foi comprado (J3), versão sem aspas",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASE(G2:G;VERDADEIRO;F2:F)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Quanto falta: total menos o já comprado (J4)",
+    "linguagem": "fórmula",
+    "conteudo": "=J2-J3"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Planilha em inglês?",
+    "texto": "As fórmulas usam ponto e vírgula, para planilhas configuradas para o Brasil. Em inglês (Estados Unidos), use vírgulas e os nomes MIN, SUM, SUMIF e TRUE, por exemplo `=MIN(C2,D2)`."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gostou de ver o vermelho avisando? Veja também [como deixar contas vencidas em vermelho](https://laisraniele.com.br/artigo/contas-vencidas-em-vermelho-google-planilhas-formatacao-condicional/) e as [planilhas e modelos grátis do site](https://laisraniele.com.br/planilhas-e-modelos-gratis/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Usar regras de formatação condicional no Google Planilhas](https://support.google.com/docs/answer/78413?hl=pt-BR)",
+     "[Adicionar e usar caixas de seleção no Google Planilhas](https://support.google.com/docs/answer/7684717?hl=pt-BR)",
+     "[Ordenar e filtrar dados no Google Planilhas](https://support.google.com/docs/answer/3540681?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "como-juntar-pdf-gratis-sem-instalar-programa",
+  "cat": "Google Workspace",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Como juntar PDFs grátis sem instalar programa (e o cuidado com documento sensível)",
+  "tituloSeo": "Como juntar PDFs grátis sem instalar programa",
+  "descricaoSeo": "Junte vários PDFs num só, de graça e sem instalar nada: escolha o site, acerte a ordem, baixe e confira. E saiba quando não subir documento sensível.",
+  "resumo": "Passo a passo para juntar vários PDFs num arquivo só pelo navegador, com os cuidados para acertar a ordem e para não subir documento com CPF, dado bancário ou laudo médico.",
+  "tituloVideo": "Juntei 5 PDFs num só de graça (e o cuidado que ninguém avisa)",
+  "palavras": [
+   "juntar PDF grátis",
+   "como juntar PDFs",
+   "unir PDF sem programa",
+   "digitalizar com o Google Drive",
+   "PDF documento sensível"
+  ],
+  "respostaCurta": "O **Google Drive não junta PDFs**. Para juntar de graça, procure **juntar PDF** no navegador, use um site sem cadastro e sem marca d'água, envie os arquivos, **arraste para a ordem certa**, clique em juntar e confira o resultado. Para documento com CPF, dado bancário ou laudo médico, **não suba** num site desses.",
+  "faq": [
+   {
+    "pergunta": "O Google Drive junta PDFs?",
+    "resposta": "Não. O Drive guarda, abre e compartilha seus PDFs, mas não tem a função de juntar. Quem diz que tem está falando de um complemento de terceiros instalado por cima."
+   },
+   {
+    "pergunta": "É seguro usar site de juntar PDF?",
+    "resposta": "Para currículo, trabalho da escola ou receita de bolo, não tem problema. Mas o arquivo vai para o servidor de outra empresa. Documento com CPF, dado bancário, laudo médico, contrato ou documento dos seus filhos não deve subir."
+   },
+   {
+    "pergunta": "Por que meus PDFs ficaram fora de ordem?",
+    "resposta": "Porque esses sites mantêm a ordem em que os arquivos foram carregados. Antes de juntar, olhe as miniaturas e arraste cada arquivo para o lugar certo."
+   },
+   {
+    "pergunta": "Dá para criar um PDF de várias páginas pelo celular?",
+    "resposta": "Dá. No app do Google Drive, a digitalização permite adicionar várias páginas e salvar tudo num único PDF. Assim você nem precisa juntar depois."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Você precisa mandar um documento só, mas tem cinco PDFs separados: a frente do documento, o verso, o comprovante, a declaração. Em um minuto eles viram um arquivo único, na ordem certa e de graça, sem instalar nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E no fim eu explico o cuidado que quase nenhum tutorial comenta: para onde o seu arquivo vai quando você usa um desses sites."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por que não é no Google Drive"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Essa dúvida aparece muito no canal. O **Google Drive não junta PDFs**. Ele guarda, abre e deixa você compartilhar, mas a função de juntar não existe lá. Se alguém te disse que tem, era um complemento de terceiros instalado por cima. Então o caminho é outro."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Os PDFs que você quer juntar, no computador ou no Google Drive.",
+     "Um navegador (Chrome, Edge, Safari, qualquer um).",
+     "Alguns minutos para conferir a ordem antes de juntar."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: escolha a ferramenta"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No navegador, procure por **juntar PDF**. Vão aparecer vários sites que fazem isso de graça, direto no navegador. Antes de usar, eu confiro três coisas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Não pede cadastro.",
+     "Não coloca marca d'água no arquivo final.",
+     "Diz em quanto tempo apaga os arquivos enviados."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: envie os arquivos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique em **selecionar arquivos** e escolha todos os PDFs de uma vez: segure a tecla **Ctrl** e vá clicando em cada um. Ou arraste os arquivos para dentro da página. Muitos desses sites também deixam enviar direto do Google Drive."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: acerte a ordem, que é o que mais dá errado"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui a maioria erra. O site mantém a **ordem em que os arquivos foram carregados**, não a ordem que você imagina. Olhe as miniaturas e arraste para colocar na sequência certa: frente antes do verso, documento antes do comprovante. Confira agora, porque depois de juntar dá trabalho."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: junte e baixe"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique no botão de juntar e espere alguns segundos. Baixe o arquivo e **abra antes de enviar** para alguém. Role até o fim e confira se todas as páginas estão lá, na ordem, e se nenhuma ficou de lado ou de cabeça para baixo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Página deitada ou arquivo pesado"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Página deitada:** o mesmo site costuma ter a opção **girar PDF**. Gire só aquela página e salve de novo.",
+     "**Arquivo pesado demais para o e-mail:** use a opção **comprimir PDF**, que deixa o arquivo bem mais leve."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O cuidado que ninguém avisa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Essa é a parte mais importante. Quando você usa um site desses, o seu arquivo **sai do seu computador e vai para o servidor de outra empresa**. Para currículo, trabalho da escola ou receita de bolo, não tem problema nenhum."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Documento sensível não sobe",
+    "texto": "Documento com **CPF, dado bancário, laudo médico, contrato ou documento dos seus filhos** não deve ir para um site de juntar PDF. Mesmo que o site diga que apaga depois, o arquivo passou pelo servidor dele."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que fazer com documento sensível"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nesse caso, você tem duas saídas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Juntar no computador**, com um programa instalado que trabalha sem internet. Assim o arquivo não sai da sua máquina.",
+     "**Não juntar.** Muitas vezes você nem precisa. Coloque os arquivos numa pasta do Google Drive e compartilhe a pasta com a pessoa: clique com o botão direito na pasta, escolha **Compartilhar** e coloque o e-mail dela."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Só lembre que quem recebe acesso à pasta vê **todos os arquivos que estão dentro dela**. Então crie uma pasta só para esses documentos e prefira compartilhar com o e-mail da pessoa, e não com a opção **Qualquer pessoa com o link**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Direto do celular: já nasce um PDF só"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se os documentos estão em papel, tem um atalho ótimo no app do **Google Drive**. No Android, toque em **Câmera**, no canto inferior direito, e fotografe a primeira folha. Toque em **Adicionar** para fotografar a próxima. No fim, toque em **Concluído**, dê um nome, escolha **.pdf**, toque em **Local** para escolher a pasta e depois em **Salvar**. Tudo vira um PDF único, e você nem precisa juntar nada."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não achou o botão?",
+    "texto": "No vídeo eu falo em tocar no mais e escolher Digitalizar. Na ajuda oficial do Google, no Android, o botão que aparece é **Câmera**, no canto inferior direito. O nome pode mudar conforme a versão do app e o celular."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts e fórmulas do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Este vídeo não usa prompt nem fórmula. O único texto que você digita é a busca no navegador:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "O que pesquisar no navegador",
+    "linguagem": "texto",
+    "conteudo": "juntar PDF"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Precisa traduzir um PDF depois de juntar? Veja [como traduzir PDF de graça com o Google Tradutor](https://laisraniele.com.br/artigo/como-traduzir-pdf-google-tradutor-documentos/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Digitalizar documentos com o Google Drive (Ajuda do Google Drive)](https://support.google.com/drive/answer/3145835?hl=pt-BR&ref_topic=4386207)",
+     "[Compartilhar pastas no Google Drive (Ajuda do Google Drive)](https://support.google.com/drive/answer/7166529?hl=pt-BR&co=GENIE.Platform%3DDesktop)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "controle-de-estoque-google-planilhas-alerta-estoque-minimo",
+  "cat": "Automação Comercial",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Controle de estoque no Google Planilhas: duas abas, estoque automático e alerta de mínimo",
+  "tituloSeo": "Controle de estoque no Google Planilhas com alerta",
+  "descricaoSeo": "Monte um controle de estoque grátis no Google Planilhas com duas abas, estoque atual calculado pela SOMASES e alerta vermelho quando chega no mínimo.",
+  "resumo": "Passo a passo para montar um controle de estoque simples no Google Planilhas, com a fórmula SOMASES que calcula entradas menos saídas e um alerta vermelho de reposição.",
+  "tituloVideo": "Controle de estoque no Google Planilhas: ele avisa quando está acabando",
+  "palavras": [
+   "controle de estoque Google Planilhas",
+   "planilha de estoque grátis",
+   "SOMASES",
+   "estoque mínimo",
+   "formatação condicional"
+  ],
+  "respostaCurta": "Crie duas abas: **Produtos** (código, produto, unidade, estoque mínimo e estoque atual) e **Movimentações** (data, código, tipo, quantidade e observação). O estoque atual é uma **SOMASES das entradas menos a SOMASES das saídas**, e uma **formatação condicional** com a fórmula `=E2<=D2` pinta de vermelho o produto que chegou no mínimo.",
+  "faq": [
+   {
+    "pergunta": "Por que não posso só digitar a quantidade do estoque?",
+    "resposta": "Porque, quando você apaga e digita o número por cima, perde o histórico. Depois de uma semana você sabe quanto sobrou, mas não sabe o que aconteceu. Registrando entradas e saídas, a planilha calcula e você consegue conferir tudo."
+   },
+   {
+    "pergunta": "Deu zero no estoque atual. O que pode ser?",
+    "resposta": "Confira se o código na aba Movimentações está escrito igual ao da aba Produtos e se a palavra entre aspas na fórmula é a mesma da lista suspensa, com o acento de saída. Qualquer diferença faz a SOMASES não encontrar a linha."
+   },
+   {
+    "pergunta": "Preciso de plano pago para fazer esse controle de estoque?",
+    "resposta": "Não. Tudo funciona na conta gratuita do Google, no computador e no aplicativo Google Planilhas do celular."
+   },
+   {
+    "pergunta": "Como escolher o estoque mínimo?",
+    "resposta": "Pense no tempo que o seu fornecedor leva para entregar. O mínimo é a quantidade que você ainda tem quando precisa fazer o pedido para não ficar sem produto."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Eu registro uma venda numa aba e, na outra, o estoque do produto cai sozinho. E quando ele chega no mínimo, a linha fica vermelha avisando que é hora de comprar. Tudo no **Google Planilhas**, de graça."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes de começar, o erro que derruba quase todo controle de estoque: ter uma coluna de quantidade e ficar apagando e digitando o número por cima. Aqui a gente faz diferente. Você **nunca corrige o estoque na mão**. Só registra o que entra e o que sai, e a planilha faz a conta."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Quer a planilha pronta?",
+    "texto": "Se preferir começar com tudo montado, baixe a [planilha grátis de controle de estoque](https://laisraniele.com.br/planilha-gratis/controle-de-estoque/) aqui do site."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta do Google (a gratuita serve).",
+     "Uma planilha em branco no [Google Planilhas](https://sheets.google.com).",
+     "A lista dos seus produtos com um código para cada um, por exemplo P101.",
+     "Opcional: o aplicativo Google Planilhas no celular, para registrar no balcão."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: crie as duas abas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra uma planilha em branco e crie duas abas lá embaixo. Renomeie a primeira para **Produtos** e a segunda para **Movimentações**. Produtos é o seu catálogo. Movimentações é o diário do que entra e do que sai."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: monte a aba Produtos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na primeira linha, escreva os títulos nesta ordem, da coluna A até a E:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**A: Código**",
+     "**B: Produto**",
+     "**C: Unidade**",
+     "**D: Estoque mínimo**",
+     "**E: Estoque atual** (essa coluna a fórmula preenche)"
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Preencha os seus produtos. O estoque mínimo é o número em que você já quer ser avisada, pensando no tempo que o fornecedor leva para entregar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: monte a aba Movimentações"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na aba Movimentações, escreva na primeira linha: **A: Data**, **B: Código**, **C: Tipo**, **D: Quantidade** e **E: Observação**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora a coluna Tipo vira uma listinha de clique. Selecione a coluna C, vá em **Inserir > Menu suspenso** e coloque duas opções: **entrada** e **saída**. Clique em **Concluído**. Assim você só escolhe, sem digitar e sem errar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não achou Lista suspensa?",
+    "texto": "No vídeo eu falo lista suspensa, mas no menu do Google Planilhas o nome é **Menu suspenso**. Também dá para clicar com o botão direito na célula e escolher **Menu suspenso**. Quer deixar as opções coloridas? Veja [como criar lista suspensa colorida](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: a fórmula que calcula o estoque"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o coração da planilha. Volte na aba Produtos e clique na célula **E2**, do estoque atual. A **SOMASES** soma a quantidade só das linhas que têm o mesmo código e o tipo que você pedir. A ordem é: o que somar, depois a coluna do código com o código do produto, e a coluna do tipo com a palavra entrada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Digite `=SOMASES(`, vá na aba Movimentações e selecione a coluna da quantidade, ponto e vírgula, selecione a coluna do código, ponto e vírgula, clique no código do produto (A2) na aba Produtos, ponto e vírgula, selecione a coluna do tipo, ponto e vírgula, e escreva \"entrada\" entre aspas. Feche o parêntese."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: desconte as saídas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na mesma célula, sem apertar Enter, digite o sinal de menos e repita a mesma SOMASES, trocando só **entrada** por **saída**. Agora aperte **Enter**. É tudo que entrou menos tudo que saiu. A fórmula completa fica assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Estoque atual (célula E2 da aba Produtos)",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASES('Movimentações'!D:D;'Movimentações'!B:B;A2;'Movimentações'!C:C;\"entrada\")-SOMASES('Movimentações'!D:D;'Movimentações'!B:B;A2;'Movimentações'!C:C;\"saída\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois arraste a célula para baixo, para os outros produtos. O A2 vira A3, A4 e assim por diante, sozinho."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Aspas no nome da aba",
+    "texto": "Quando você clica na outra aba, a planilha escreve o nome dela na fórmula. Se ela aparecer com ou sem as aspas simples em volta de Movimentações, tudo bem: funciona igual."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O alerta vermelho de reposição"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Na aba Produtos, selecione as células do estoque atual a partir da **E2**, sem o título. Por exemplo, E2:E50.",
+     "Vá em **Formatar > Formatação condicional**.",
+     "Em **Formatar células se**, escolha **A fórmula personalizada é**.",
+     "Digite a fórmula abaixo, que compara o estoque atual (E2) com o estoque mínimo (D2).",
+     "Escolha o vermelho claro e clique em **Concluído**."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Alerta de estoque mínimo (formatação condicional)",
+    "linguagem": "fórmula",
+    "conteudo": "=E2<=D2"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Comece a seleção na linha 2",
+    "texto": "A fórmula da formatação condicional segue a primeira célula que você selecionou. Como ela fala de E2 e D2, a seleção precisa começar na **E2**. Se você selecionar a coluna inteira com o título, o alerta pinta a linha errada. E selecione só as linhas que têm produto, senão as linhas vazias também ficam vermelhas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Teste: registre uma venda"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo eu vendi três unidades do código **P101**. Fui na aba Movimentações, coloquei a data de hoje, o código, escolhi **saída** na listinha e digitei 3. Voltei na aba Produtos e o estoque atual tinha caído sozinho. Se ele encostar no mínimo, a célula fica vermelha na hora."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Registrando pelo celular na correria"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Instale o aplicativo **Google Planilhas**, abra essa planilha e deixe na aba Movimentações. Registrar uma saída no balcão leva poucos segundos. Essa é a diferença entre uma planilha bonita e uma planilha que você realmente mantém."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fórmulas do vídeo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Estoque atual: entradas menos saídas",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASES('Movimentações'!D:D;'Movimentações'!B:B;A2;'Movimentações'!C:C;\"entrada\")-SOMASES('Movimentações'!D:D;'Movimentações'!B:B;A2;'Movimentações'!C:C;\"saída\")"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Alerta vermelho: estoque atual menor ou igual ao mínimo",
+    "linguagem": "fórmula",
+    "conteudo": "=E2<=D2"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As fórmulas usam ponto e vírgula, que é o padrão das planilhas configuradas para o Brasil. Quer buscar preço ou nome do produto pelo código também? Veja o [PROCV no Google Planilhas passo a passo](https://laisraniele.com.br/artigo/procv-google-planilhas-passo-a-passo/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Função SOMASES (Ajuda do Editores de Documentos Google)](https://support.google.com/docs/answer/3238496?hl=pt-BR)",
+     "[Usar regras de formatação condicional no Planilhas Google](https://support.google.com/docs/answer/78413?hl=pt-BR)",
+     "[Criar um menu suspenso no Planilhas Google](https://support.google.com/docs/answer/186103?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "backup-whatsapp-google-fotos-como-conferir-se-esta-salvo",
+  "cat": "Google Workspace",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Backup do WhatsApp e das fotos no Google: como conferir se está salvo de verdade",
+  "tituloSeo": "Backup do WhatsApp e do Google Fotos: como conferir",
+  "descricaoSeo": "Backup ativado não é backup feito. Veja como conferir a data do backup do WhatsApp, o backup do Google Fotos e por que ele para quando o espaço acaba.",
+  "resumo": "Aprenda a conferir se o backup do WhatsApp e das suas fotos existe mesmo: a data do último backup, o lado do Google, o teste de um minuto e o que o backup não protege.",
+  "tituloVideo": "Seu backup do WhatsApp está salvo mesmo? Como conferir em 2 minutos",
+  "palavras": [
+   "backup do WhatsApp",
+   "conferir backup WhatsApp",
+   "backup Google Fotos",
+   "WhatsApp Google Drive",
+   "espaço Google cheio"
+  ],
+  "respostaCurta": "No Android, abra o WhatsApp em **Configurações > Conversas > Backup de conversas** e olhe a **data do último backup**. Toque em **Fazer backup agora** e veja se a data muda para hoje. No **Google Fotos**, toque na sua foto de perfil e confira se aparece **Backup concluído**. Lembre que o backup do WhatsApp no Android ocupa os **15 GB** da sua conta Google.",
+  "faq": [
+   {
+    "pergunta": "O backup do WhatsApp ocupa o meu espaço do Google?",
+    "resposta": "Ocupa. Segundo a ajuda do Google One, os backups do WhatsApp no Android contam nos 15 GB gratuitos da conta, que são divididos com o Gmail, o Google Drive e o Google Fotos."
+   },
+   {
+    "pergunta": "Por que o meu backup do WhatsApp parou?",
+    "resposta": "O motivo mais comum é o espaço da conta Google acabar. Quando a cota enche, você não consegue guardar nada novo, e o backup deixa de ser feito sem fazer barulho."
+   },
+   {
+    "pergunta": "No iPhone o backup do WhatsApp vai para o Google Drive?",
+    "resposta": "Não. No iPhone o backup do WhatsApp vai para o iCloud. Confira dentro do WhatsApp, em Ajustes, Conversas, Backup."
+   },
+   {
+    "pergunta": "Onde vejo o backup do WhatsApp pelo lado do Google?",
+    "resposta": "Pela ajuda oficial, o Google Drive não tem mais uma aba própria de backups. O backup do WhatsApp aparece no gerenciador de armazenamento do Google One, na área de WhatsApp."
+   },
+   {
+    "pergunta": "Se eu apagar uma foto do Google Fotos, o backup guarda para sempre?",
+    "resposta": "Não. A foto vai para a lixeira e é apagada de vez depois de 30 dias. Backup não é arquivo eterno."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Perder o celular é ruim. Perder o celular e descobrir que o backup estava parado há oito meses é pior. E isso é bem comum, porque a tela diz **backup ativado** e a gente acredita."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Neste post eu mostro como conferir se o backup do **WhatsApp** e das suas **fotos** existe de verdade, com a data na tela. Ativado não quer dizer feito."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "O celular com o **WhatsApp** e o **Google Fotos**.",
+     "A sua **conta Google** (a mesma do celular).",
+     "Uns dois minutos e, de preferência, wi-fi."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por que o backup para de funcionar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entenda o motivo número um antes de conferir. No Android, o backup do WhatsApp **ocupa a sua cota de 15 GB** da conta Google, a mesma dividida com o Gmail, o Google Drive e o Google Fotos. Quando o espaço acaba, você não consegue guardar nada novo, e o backup simplesmente para."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: Confira a data no WhatsApp (Android)"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o WhatsApp e toque nos **três pontinhos**.",
+     "Vá em **Configurações**.",
+     "Toque em **Conversas** e depois em **Backup de conversas**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora olhe três coisas: a **data do último backup**, o **tamanho** e a **frequência**. Se a data for de meses atrás, você acabou de descobrir um problema."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: Ajuste a frequência e o que entra"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Em **frequência**, escolha **diário**.",
+     "A opção de **incluir vídeos** é a que mais engorda o backup. Se o seu espaço é curto, deixe desligada.",
+     "A opção de fazer backup usando **dados móveis** eu prefiro deixar desligada, para não gastar o pacote."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: Veja o backup do lado do Google"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Essa conferência olha do outro lado. Na ajuda oficial do Google, o **Google Drive não tem mais uma aba própria de backups**. O backup do WhatsApp aparece no **gerenciador de armazenamento do Google One**:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o app **Google One** (ou o Drive, o Gmail ou o Fotos, toque na sua foto de perfil e em **Gerenciar armazenamento**).",
+     "Toque em **Armazenamento** e depois em **Liberar espaço da conta**.",
+     "Em limpar outros itens, toque em **WhatsApp**. Ali aparece o backup guardado na sua conta."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se o WhatsApp diz uma coisa e o Google mostra outra, desconfie e faça o teste de um minuto lá embaixo."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado com o botão de apagar",
+    "texto": "Nessa mesma tela tem o botão **Excluir backup**. Não toque nele se você só quer conferir. Apagar o backup não desliga os próximos, mas o histórico guardado vai embora."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A novidade: a nuvem do próprio WhatsApp"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em novembro de 2026 o WhatsApp começou a liberar, no Android, uma **nuvem própria** para guardar o backup, com **2 GB grátis**, sem depender do Google Drive. Quando chegar para você, na mesma tela de backup vão aparecer dois destinos: o do Google e o do WhatsApp. A vantagem é que o histórico para de comer o seu espaço do Google."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Está em **liberação gradual**, então pode ser que ainda não apareça no seu celular. Se não apareceu, siga com o backup no Google normalmente."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "No iPhone é outro lugar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Isso confunde muita gente: no iPhone, o backup do WhatsApp **nunca foi para o Google Drive**. Ele vai para o **iCloud**. Confira dentro do WhatsApp em **Ajustes > Conversas > Backup**. Não adianta procurar no Drive."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: Confira as fotos no Google Fotos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As fotos são o que as pessoas mais choram quando perdem. Abra o **Google Fotos** e olhe o aviso no topo do app. Ele mostra se o backup foi **concluído**, se está **em andamento** ou se está **pausado**. Toque no aviso para ver os detalhes."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Toque na sua **foto de perfil** no canto superior direito.",
+     "Entre em **Configurações do Google Fotos** e depois em **Backup**.",
+     "Confirme que o **Backup** está ligado e que a conta certa está selecionada.",
+     "Em **Fazer backup das pastas do dispositivo**, ligue as pastas de outros apps, como as imagens que chegam pelo WhatsApp. Sem isso, elas podem ficar de fora."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O teste de 1 minuto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o teste que dá tranquilidade de verdade. No WhatsApp, em Backup de conversas, toque em **Fazer backup agora** e espere terminar. Depois confira se a data do último backup mudou para **hoje** e se o backup aparece no Google One. Se mudou, o caminho inteiro está funcionando. É esse teste que vale, não o aviso de ativado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que o backup não protege"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Backup não é arquivo eterno. Se você apagar uma foto do Google Fotos, ela vai para a lixeira e é apagada de vez depois de **30 dias**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E se o seu espaço está sempre no limite, o backup vai falhar de novo em algumas semanas. Veja [como liberar espaço no Drive, no Gmail e no Fotos sem perder nada](https://laisraniele.com.br/artigo/como-liberar-espaco-google-drive-gmail-sem-perder-nada/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Checklist do vídeo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Olhe a data do último backup no WhatsApp.",
+     "Deixe a frequência em diário.",
+     "Confira o backup do lado do Google, no Google One.",
+     "No iPhone, procure no iCloud, não no Drive.",
+     "Veja se o Google Fotos mostra backup concluído.",
+     "Faça o teste de um minuto."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Me conta nos comentários do vídeo de quando era o seu último backup."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Como funciona o armazenamento do Google (Ajuda do Google One)](https://support.google.com/googleone/answer/9312312?hl=pt-BR)",
+     "[Limpar e corrigir problemas de armazenamento (Ajuda do Google One)](https://support.google.com/googleone/answer/9776477?hl=pt-BR&co=GENIE.Platform%3DAndroid)",
+     "[Fazer backup de fotos e vídeos no Android (Ajuda do Google Fotos)](https://support.google.com/photos/answer/6193313?hl=pt-BR&co=GENIE.Platform%3DAndroid)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ideias-de-decoracao-foto-da-sala-com-ia-gemini",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Ideias de decoração com IA grátis: tire foto da sua sala e peça para o Gemini (prompt pronto)",
+  "tituloSeo": "Ideias de decoração com IA: foto da sala no Gemini",
+  "descricaoSeo": "Tire uma foto da sua sala e peça ideias de decoração ao Gemini, de graça, mantendo paredes e móveis e com orçamento. Prompt pronto e lista de compras.",
+  "resumo": "Veja como fotografar a sua sala e pedir ao app do Gemini três ideias de decoração que mantêm paredes, piso e sofá, dentro do seu orçamento e com lista de compras.",
+  "tituloVideo": "Tirei foto da minha sala e a IA me deu 3 ideias de decoração",
+  "palavras": [
+   "ideias de decoração com IA",
+   "decorar sala com IA",
+   "Gemini decoração",
+   "decoração com orçamento",
+   "foto da sala IA"
+  ],
+  "respostaCurta": "Fotografe a sala mostrando duas paredes, envie no **gemini.google.com** e diga **o que não pode mudar** (paredes, janelas, piso, sofá), **o que pode mudar** e o seu **orçamento**. Peça 3 versões com a lista de itens e preços, e **meça tudo antes de comprar**.",
+  "faq": [
+   {
+    "pergunta": "Pedir ideias de decoração para o Gemini é grátis?",
+    "resposta": "É. Enviar a foto e pedir imagens funciona no plano gratuito do app do Gemini. Os planos pagos do Google AI só aumentam os limites de uso."
+   },
+   {
+    "pergunta": "Por que a IA mudou o piso e as paredes da minha sala?",
+    "resposta": "Porque o pedido não disse o que não pode mudar. Liste no comando as paredes, as janelas, as portas, o piso e os móveis que vão ficar."
+   },
+   {
+    "pergunta": "Os preços que a IA mostra são reais?",
+    "resposta": "São aproximados. Use como ponto de partida e confira o preço na loja antes de comprar."
+   },
+   {
+    "pergunta": "Dá para levar a lista de compras para uma planilha?",
+    "resposta": "Dá. Quando a resposta tem tabela, o Gemini mostra a opção Exportar para Planilhas Google no canto da tabela, e ela vira uma planilha nova no seu Drive."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Essa é a parte boa de usar IA para decorar: ela usa **a sua sala**, não uma foto de revista. No vídeo eu fotografei a minha sala, com o sofá que eu não vou trocar, e o **app do Gemini** me devolveu **três ideias**. Mesma parede, mesma janela, mesmo sofá, e com lista de compras no fim."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O que faz diferença é dizer **o que NÃO pode mudar** e dar o seu **orçamento**. Senão a IA te devolve piso novo, parede derrubada e um sofá de vinte mil reais. Aqui estão o passo a passo e todos os pedidos do vídeo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google pessoal, com 18 anos ou mais, porque editar imagem no Gemini tem essa idade mínima.",
+     "O site [gemini.google.com](https://gemini.google.com) ou o app do Gemini.",
+     "Uma foto do ambiente, tirada de dia.",
+     "Uma trena para medir antes de comprar."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: tire a foto que funciona"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Fique de pé **no canto do ambiente** e fotografe mostrando **duas paredes**, de preferência de dia, com a luz natural entrando. Foto de perto de um cantinho não ajuda, porque a IA não entende o espaço."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E arrume minimamente antes. Se tiver roupa no sofá, ela vai decorar em volta da roupa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: envie a foto para o Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o [gemini.google.com](https://gemini.google.com), clique no ícone de **+** e envie a foto. Funciona no plano gratuito."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: diga o que NÃO pode mudar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É o passo que a maioria pula. Peça para mostrar como a sala poderia ficar **mantendo exatamente as paredes, as janelas, as portas, o piso e o sofá** que já existem. Sem isso, a IA derruba parede, troca o piso e te entrega uma sala que não é a sua."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: diga o que pode mudar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora o outro lado: liste o que ela tem permissão para mexer. Eu coloquei **cor da parede, cortina, tapete, almofadas, luminária, quadros e plantas**. São justamente as coisas que mudam muito o ambiente e custam pouco."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: coloque o orçamento no pedido"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o pulo do gato. Diga o estilo e o valor máximo e peça **três versões com a lista de itens e o preço aproximado**. Assim a ideia já vem com conta. O pedido completo fica assim (troque o que está entre colchetes):"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de ideias de decoração",
+    "linguagem": "texto",
+    "conteudo": "Esta é a minha sala. Mostre como ela poderia ficar mantendo exatamente as paredes, as janelas, as portas, o piso e o sofá que já existem. Pode mudar e acrescentar: cor da parede, cortina, tapete, almofadas, luminária, quadros e plantas. Quero um estilo [aconchegante e claro], com orçamento de até [1.500 reais] no total. Gere 3 versões diferentes e, no fim, liste os itens de cada versão com o preço aproximado em reais."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Escolha e refine uma versão"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Gemini devolve as três. Escolha a que mais te agradou e continue conversando. Eu pedi assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Refinar a versão escolhida",
+    "linguagem": "texto",
+    "conteudo": "Eu gostei da segunda, mas troque o tapete claro por um escuro, porque eu tenho cachorro, e me mostre com a parede em verde mais fechado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Transforme em lista de compras"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora transforme a ideia em ação. Peça uma tabela com o que comprar:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Tabela de compras",
+    "linguagem": "texto",
+    "conteudo": "Faça uma tabela com os itens dessa versão, com a medida de cada um e o preço aproximado, na ordem do que mais muda o ambiente por menos dinheiro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando a resposta tem tabela, aparece a opção **Exportar para Planilhas Google** no canto da tabela, e ela vira uma planilha nova no seu Drive. Se preferir, copie e cole numa planilha que você já usa. Veja também as [planilhas e modelos grátis do site](https://laisraniele.com.br/planilhas-e-modelos-gratis/)."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Meça antes de comprar",
+    "texto": "A IA olhou uma foto. Ela não sabe que o seu tapete precisa ter um metro e sessenta. Pegue a trena e confira **tapete, cortina e qualquer móvel novo** antes de comprar. É o erro mais caro desse tipo de ideia. E confira os preços na loja, porque os da IA são aproximados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é ideia e o que é obra"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Isso é **inspiração, não é projeto**. Pintura, cortina e tapete você resolve por conta própria. Mas se a ideia envolver mexer em **parede, elétrica ou hidráulica**, aí é conversa com um profissional, porque a IA não sabe o que passa dentro da sua parede."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Todos os pedidos do vídeo, na ordem:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "1. Pedido de ideias de decoração",
+    "linguagem": "texto",
+    "conteudo": "Esta é a minha sala. Mostre como ela poderia ficar mantendo exatamente as paredes, as janelas, as portas, o piso e o sofá que já existem. Pode mudar e acrescentar: cor da parede, cortina, tapete, almofadas, luminária, quadros e plantas. Quero um estilo [aconchegante e claro], com orçamento de até [1.500 reais] no total. Gere 3 versões diferentes e, no fim, liste os itens de cada versão com o preço aproximado em reais."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "2. Refinar a versão escolhida",
+    "linguagem": "texto",
+    "conteudo": "Eu gostei da segunda, mas troque o tapete claro por um escuro, porque eu tenho cachorro, e me mostre com a parede em verde mais fechado."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "3. Tabela de compras",
+    "linguagem": "texto",
+    "conteudo": "Faça uma tabela com os itens dessa versão, com a medida de cada um e o preço aproximado, na ordem do que mais muda o ambiente por menos dinheiro."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Gerar e editar imagens nos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14286560?hl=pt-BR)",
+     "[Exportar respostas dos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14184041?hl=pt-BR)",
+     "[Limites e recursos dos apps do Gemini por plano (Ajuda do Gemini)](https://support.google.com/gemini/answer/16275805?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "tirar-fundo-trocar-cenario-foto-com-ia-gemini-gratis",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Como tirar o fundo e trocar o cenário de uma foto com IA grátis no Gemini (sem Photoshop)",
+  "tituloSeo": "Tirar fundo e trocar cenário de foto com IA grátis",
+  "descricaoSeo": "Tire o fundo de uma foto e troque o cenário no Gemini, de graça e sem Photoshop. Pedidos prontos para copiar e o truque da luz que tira a cara de montagem.",
+  "resumo": "Veja como remover o fundo de uma foto e colocar um cenário novo no app do Gemini, de graça, com os pedidos prontos e o detalhe da luz que evita a cara de montagem.",
+  "tituloVideo": "Tirei o fundo e troquei o cenário da foto com IA grátis (sem Photoshop)",
+  "palavras": [
+   "tirar fundo de foto com IA",
+   "trocar cenário da foto",
+   "editar imagem com IA grátis",
+   "Gemini editar imagem",
+   "foto de produto fundo branco"
+  ],
+  "respostaCurta": "No **gemini.google.com**, envie a foto e peça para **remover o fundo e deixar fundo branco liso, sem alterar o objeto principal**. Para trocar o cenário, peça para manter exatamente a pessoa e **ajustar a luz e a sombra** para combinar com o novo cenário. É a luz que tira a cara de montagem.",
+  "faq": [
+   {
+    "pergunta": "Dá para tirar o fundo de uma foto com IA de graça?",
+    "resposta": "Dá. Editar imagem funciona no plano gratuito do app do Gemini. Os planos pagos do Google AI só aumentam os limites de uso."
+   },
+   {
+    "pergunta": "Por que a foto com cenário novo fica com cara de montagem?",
+    "resposta": "Quase sempre é a luz. Se o cenário tem luz vindo de um lado e a pessoa está iluminada do outro, o olho percebe. Diga no pedido de onde vem a luz do novo cenário."
+   },
+   {
+    "pergunta": "O recorte falhou no cabelo, e agora?",
+    "resposta": "Dê zoom nas bordas e peça só a correção do ponto que falhou, por exemplo: sobrou um pedaço do fundo no canto superior direito, limpe."
+   },
+   {
+    "pergunta": "Posso usar a foto editada para vender produto?",
+    "resposta": "Pode limpar o fundo, mas não mude a cor, a forma ou o tamanho do produto. A foto do anúncio tem que mostrar o que o cliente vai receber."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma foto tirada na cozinha, com a pia atrás, pode virar foto de anúncio com **fundo branco limpo**. E uma foto qualquer pode ganhar um **cenário completamente novo**. No vídeo eu fiz as duas coisas no **app do Gemini**, de graça, no navegador, sem instalar nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O pulo do gato está em descrever a **luz**. Neste post você encontra o passo a passo e todos os pedidos do vídeo, prontos para copiar e colar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google pessoal, com 18 anos ou mais, porque editar imagem no Gemini tem essa idade mínima.",
+     "O site [gemini.google.com](https://gemini.google.com) ou o app do Gemini.",
+     "A foto que você quer editar."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Precisa pagar?",
+    "texto": "Não. Editar imagem funciona no plano gratuito do Gemini. Os planos pagos do Google AI (Plus, Pro e Ultra) dão **mais tentativas por dia**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: tire o fundo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique no ícone de **+**, envie a foto e use o pedido abaixo. Troque o que está entre colchetes por **o produto** ou **a pessoa**:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Tirar o fundo",
+    "linguagem": "texto",
+    "conteudo": "Remova o fundo desta imagem e deixe apenas [o produto / a pessoa], com as bordas bem recortadas, inclusive nos fios de cabelo. Fundo branco liso. Não altere o objeto principal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A última frase, **não altere o objeto principal**, é importante. Sem ela, a IA resolve melhorar o produto também."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Confira as bordas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando a imagem voltar, dê **zoom nas bordas**. É ali que o recorte falha: cabelo, alça fininha, vidro e pelo de animal. Se sobrou um pedacinho do fundo antigo, diga só isso:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Corrigir a borda",
+    "linguagem": "texto",
+    "conteudo": "Sobrou um pedaço do fundo no canto superior direito, limpe."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele corrige aquele ponto. Troque o local pelo canto onde sobrou o fundo na sua foto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: troque o cenário"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui o pedido precisa de uma **trava**, igual ao da foto de currículo: manter exatamente a pessoa, **sem mudar o rosto, o corpo e a roupa**, e só então trocar o cenário."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: acerte a luz para não ficar com cara de montagem"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É esse passo que separa o resultado bom do esquisito. Se o cenário novo tem luz entrando pela esquerda e a pessoa está iluminada pela direita, o olho percebe na hora. Então diga de onde vem a luz. O pedido completo, com a trava e a luz, fica assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Trocar o cenário",
+    "linguagem": "texto",
+    "conteudo": "Mantenha exatamente [a pessoa] desta foto, sem mudar o rosto, o corpo e a roupa, e troque o cenário por [uma sala clara com uma estante de madeira ao fundo]. Ajuste a luz e a sombra da pessoa para combinar com a luz do novo cenário, que vem [da janela à esquerda]. Resultado realista."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Peça variações"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em vez de aceitar a primeira imagem, peça três e escolha a melhor:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedir três versões",
+    "linguagem": "texto",
+    "conteudo": "Me mostre três versões, uma com fundo de escritório, uma com fundo de parede clara e uma ao ar livre no fim da tarde."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Para que isso serve no dia a dia"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Foto de produto para marketplace**, que costuma exigir fundo branco. Para produto, peça também a **imagem quadrada**, que é o formato que os sites costumam pedir.",
+     "**Foto de perfil** com um fundo mais bonito.",
+     "**Foto antiga** com alguma bagunça atrás que você quer limpar."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Imagem quadrada para produto",
+    "linguagem": "texto",
+    "conteudo": "Agora me mostre essa imagem no formato quadrado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Salve com qualidade"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Passe o mouse na imagem e clique em **Fazer o download do tamanho original**. No plano grátis o arquivo sai em resolução **1K** e com plano do Google AI sai em **2K**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Baixe antes da próxima mudança",
+    "texto": "Salve cada versão que você gostou **antes de pedir a próxima alteração**. Pedindo mudança em cima de mudança sem salvar, a imagem pode ir perdendo definição pelo caminho, e aí fica difícil voltar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O limite honesto"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado com anúncio",
+    "texto": "Se for anunciar um produto, você pode limpar o fundo, mas **não mude a cor, a forma ou o tamanho do produto**. Aí deixa de ser foto do produto e vira propaganda enganosa. E lembre: segundo a ajuda do Google, toda imagem gerada ou editada nos apps do Gemini leva uma marca d'água invisível do **SynthID**, que indica o uso de IA."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer usar a IA também para responder clientes? Veja [como criar assistentes de IA (Gems) no Gemini para vendas e atendimento](https://laisraniele.com.br/artigo/como-criar-gems-gemini-automatizar-vendas-atendimento/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Todos os pedidos do vídeo, na ordem. Troque o que está entre colchetes pelo seu caso:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "1. Tirar o fundo",
+    "linguagem": "texto",
+    "conteudo": "Remova o fundo desta imagem e deixe apenas [o produto / a pessoa], com as bordas bem recortadas, inclusive nos fios de cabelo. Fundo branco liso. Não altere o objeto principal."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "2. Corrigir a borda",
+    "linguagem": "texto",
+    "conteudo": "Sobrou um pedaço do fundo no canto superior direito, limpe."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "3. Trocar o cenário",
+    "linguagem": "texto",
+    "conteudo": "Mantenha exatamente [a pessoa] desta foto, sem mudar o rosto, o corpo e a roupa, e troque o cenário por [uma sala clara com uma estante de madeira ao fundo]. Ajuste a luz e a sombra da pessoa para combinar com a luz do novo cenário, que vem [da janela à esquerda]. Resultado realista."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "4. Pedir três versões",
+    "linguagem": "texto",
+    "conteudo": "Me mostre três versões, uma com fundo de escritório, uma com fundo de parede clara e uma ao ar livre no fim da tarde."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "5. Imagem quadrada para produto",
+    "linguagem": "texto",
+    "conteudo": "Agora me mostre essa imagem no formato quadrado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Gerar e editar imagens nos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14286560?hl=pt-BR)",
+     "[Limites e recursos dos apps do Gemini por plano (Ajuda do Gemini)](https://support.google.com/gemini/answer/16275805?hl=pt-BR)",
+     "[Configurações de marca d'água nos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/17405358?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "site-gratis-com-ia-gemini-canvas-google-sites",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Site grátis com IA: o Gemini monta a página e o Google Sites publica (passo a passo)",
+  "tituloSeo": "Site grátis com IA: Gemini monta e Google Sites publica",
+  "descricaoSeo": "Crie um site grátis sem programar: peça a página no Gemini com o Canvas, exporte para o Google Sites e publique. Com o pedido completo para copiar.",
+  "resumo": "O caminho oficial para ter um site grátis com IA: o Gemini monta a página no Canvas, você exporta para o Google Sites, ajusta e publica. Com o pedido do vídeo pronto para copiar.",
+  "tituloVideo": "Pedi um site pro Gemini e publiquei no Google Sites de graça",
+  "palavras": [
+   "site grátis com IA",
+   "Google Sites",
+   "Gemini Canvas",
+   "criar site sem programar",
+   "exportar Gemini para Google Sites"
+  ],
+  "respostaCurta": "O Google Sites não tem assistente de IA dentro do editor. O caminho oficial é o contrário: você pede a página no **Gemini**, com o **Canvas**, e depois clica em **Exportar > Google Sites**. Ela abre no Sites como **rascunho privado**, você ajusta e clica em **Publicar**.",
+  "faq": [
+   {
+    "pergunta": "O Google Sites tem inteligência artificial?",
+    "resposta": "Não dentro do editor. O que existe é o caminho pelo Gemini: a página é criada no Gemini e exportada para o Google Sites, onde você continua editando."
+   },
+   {
+    "pergunta": "Precisa pagar para fazer isso?",
+    "resposta": "O Google Sites é gratuito com a sua conta Google e o app do Gemini tem versão grátis. Pela nota oficial, a exportação para o Sites vale para contas pessoais com acesso ao app do Gemini e para contas do Google Workspace."
+   },
+   {
+    "pergunta": "A página exportada já fica pública?",
+    "resposta": "Não. Ela abre no Google Sites como um rascunho privado. Só fica no ar quando você clica em Publicar e escolhe quem pode ver."
+   },
+   {
+    "pergunta": "Dá para fazer loja virtual no Google Sites?",
+    "resposta": "Não é o ideal. O Google Sites atende bem cartão de visitas, portfólio e página de serviços, mas não tem carrinho nem pagamento de loja virtual."
+   },
+   {
+    "pergunta": "O Gemini acerta tudo no site?",
+    "resposta": "Não. Ele inventa depoimentos, preços e textos de exemplo. Troque tudo pelos seus dados reais e confira palavra por palavra antes de publicar."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O site do vídeo está publicado, funciona no celular e não me custou nada. Eu não escrevi uma linha de código e não paguei domínio."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mas o caminho não é o que muita gente mostra por aí. Muita gente procura um botão de IA **dentro do Google Sites** e não acha, porque ele não existe. O caminho oficial é o contrário: a página nasce no **Gemini** e depois vai para o **Google Sites**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google.",
+     "O app do Gemini no navegador ([gemini.google.com](https://gemini.google.com)). A versão grátis serve.",
+     "As informações do seu negócio: nome, serviços, preços e contatos.",
+     "Sua logo e suas fotos, se tiver."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: Descreva a página no Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o Gemini e ative o **Canvas**. Na ajuda oficial ele fica abaixo da caixa de texto, junto das opções de ferramentas. Com o Canvas ligado, o Gemini monta a página funcionando do lado, em vez de só escrever um texto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui vale o de sempre: **quanto mais específico, melhor**. No pedido eu já listo as seções que eu quero: topo com o nome e uma frase do que eu faço, serviços com preço, depoimentos, perguntas frequentes e contato."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: Peça o visual e o celular na mesma frase"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No mesmo pedido eu descrevo o visual: limpo, com uma cor de destaque, texto em português do Brasil e letras grandes. E fecho com a parte mais importante: **deve funcionar bem no celular**. É do celular que a maioria das pessoas vai abrir o seu site."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do site (troque o que está entre colchetes)",
+    "linguagem": "texto",
+    "conteudo": "Crie uma página única de apresentação para [o meu negócio], com estas seções: topo com nome e uma frase do que eu faço, lista de serviços com preço, depoimentos, perguntas frequentes e um bloco de contato com WhatsApp e e-mail. Use um visual limpo, com uma cor de destaque [azul], texto em português do Brasil e letras grandes. Deve funcionar bem no celular."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aperte **Enter**. Não vem um texto descrevendo o site: vem o site, funcionando do lado. Já dá para clicar nos botões e rolar as seções."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: Corrija pela conversa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Não precisa mexer em nada na mão. Fale o que mudar e ele refaz. Eu pedi assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de ajuste",
+    "linguagem": "texto",
+    "conteudo": "Troque a cor de destaque para verde, suba a seção de depoimentos para antes dos preços e aumente o botão do WhatsApp."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: Exporte para o Google Sites"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na página que o Gemini montou, clique em **Exportar** e escolha **Google Sites**. Dependendo da tela, o botão aparece como **Compartilhar e exportar**, no canto superior direito do Canvas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A página abre no Google Sites como um **rascunho privado**, ainda funcionando. Ninguém vê nada até você publicar, e você pode acrescentar o que quiser em volta."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: Ajuste dentro do Sites"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dentro do Sites você mexe no que a IA não sabia:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Coloque a sua **logo**.",
+     "Troque as fotos de exemplo pelas **suas fotos**.",
+     "Confira o texto **palavra por palavra**, principalmente preços, depoimentos e contatos.",
+     "Clique em **Visualizar**, lá em cima, e escolha a tela de **celular** para ver como fica antes de publicar."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira o que a IA inventou",
+    "texto": "O Gemini preenche o site com depoimentos, preços e perguntas de exemplo. **Depoimento inventado não pode ir para o ar.** Use só depoimentos reais de clientes, com a autorização deles, ou apague a seção."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: Publique e escolha o endereço"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique em **Publicar**, no canto superior direito.",
+     "Digite o **endereço do site**, aquele pedacinho que vem depois de sites.google.com. Escolha algo curto e fácil de ditar no telefone.",
+     "Para decidir quem vê, clique em **Compartilhar** e, em **Site publicado**, escolha **Público** ou **Restrito** (só quem você convidar)."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que esperar e o que não esperar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Google Sites é gratuito e aguenta muito bem **cartão de visitas, portfólio e página de serviços**. O que ele não é: loja virtual com carrinho e pagamento. Para vender online, o caminho é outro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer um atendente com IA para conversar com os clientes que chegarem pelo site? Veja [como criar Gems no Gemini para automatizar vendas e atendimento](https://laisraniele.com.br/artigo/como-criar-gems-gemini-automatizar-vendas-atendimento/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do site",
+    "linguagem": "texto",
+    "conteudo": "Crie uma página única de apresentação para [o meu negócio], com estas seções: topo com nome e uma frase do que eu faço, lista de serviços com preço, depoimentos, perguntas frequentes e um bloco de contato com WhatsApp e e-mail. Use um visual limpo, com uma cor de destaque [azul], texto em português do Brasil e letras grandes. Deve funcionar bem no celular."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de ajuste",
+    "linguagem": "texto",
+    "conteudo": "Troque a cor de destaque para verde, suba a seção de depoimentos para antes dos preços e aumente o botão do WhatsApp."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Me conta nos comentários do vídeo que site você vai montar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Publicar apps interativos do Gemini no Google Sites (Google Workspace Updates)](https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html)",
+     "[Criar documentos, apps e mais com o Canvas (Ajuda do Gemini)](https://support.google.com/gemini/answer/16047321?hl=pt-BR&co=GENIE.Platform%3DDesktop)",
+     "[Publicar e compartilhar o seu site (Ajuda do Google Sites)](https://support.google.com/sites/answer/6372880?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "compartilhar-pasta-google-drive-sem-expor-outros-arquivos",
+  "cat": "Google Workspace",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Como compartilhar uma pasta do Google Drive sem a pessoa ver o resto dos seus arquivos",
+  "tituloSeo": "Compartilhar pasta do Google Drive sem expor o resto",
+  "descricaoSeo": "Aprenda a compartilhar só uma pasta do Google Drive, escolher Leitor ou Editor, bloquear download e conferir quem tem acesso aos seus arquivos.",
+  "resumo": "O jeito seguro de compartilhar arquivos do Google Drive com alguém: uma pasta só para a pessoa, convite por e-mail como Leitor, download bloqueado e uma faxina em quem já tem acesso.",
+  "tituloVideo": "Compartilhei uma pasta do Drive sem a pessoa ver o resto (jeito certo)",
+  "palavras": [
+   "compartilhar pasta Google Drive",
+   "permissão Google Drive",
+   "Google Drive Leitor Editor",
+   "bloquear download Google Drive",
+   "remover acesso Google Drive"
+  ],
+  "respostaCurta": "A permissão de uma pasta **desce para dentro, nunca para fora**: quem recebe a pasta vê tudo que está nela, mas nada que está acima ou ao lado. Então crie uma **pasta nova só para a pessoa**, mova para lá só o que ela precisa e compartilhe essa pasta por e-mail como **Leitor**, com o acesso geral em **Restrito**.",
+  "faq": [
+   {
+    "pergunta": "Se eu compartilhar uma pasta, a pessoa vê as outras pastas do meu Drive?",
+    "resposta": "Não. Ela vê só o que está dentro da pasta compartilhada, incluindo as subpastas. Nada que está acima ou ao lado aparece para ela."
+   },
+   {
+    "pergunta": "Qual a diferença entre Leitor, Comentarista e Editor?",
+    "resposta": "Leitor só vê e abre os arquivos. Comentarista pode comentar e sugerir. Editor pode editar, apagar, mover e adicionar arquivos na pasta, e por padrão também pode compartilhar com outras pessoas."
+   },
+   {
+    "pergunta": "Mandar o arquivo para a lixeira tira o acesso da pessoa?",
+    "resposta": "Não. Enquanto o arquivo está na lixeira, quem tinha acesso ainda consegue abrir. Ele só é apagado de vez depois de 30 dias. Para cortar o acesso agora, remova a pessoa na janela de compartilhamento."
+   },
+   {
+    "pergunta": "Dá para impedir que a pessoa baixe o arquivo?",
+    "resposta": "Dá, arquivo por arquivo. Em Compartilhar, clique na engrenagem e desmarque Leitores e Comentaristas em quem pode baixar, copiar e imprimir. Isso não impede que alguém tire foto da tela."
+   },
+   {
+    "pergunta": "Um atalho dentro da pasta compartilhada dá acesso ao arquivo?",
+    "resposta": "Não. Criar um atalho não muda as permissões do arquivo original. Por isso, mova o arquivo de verdade para a pasta compartilhada e deixe o atalho no lugar antigo."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Você precisa mandar uns arquivos para alguém, mas eles estão numa pasta junto com documentos, fotos e coisas da família. Compartilhar a pasta toda não dá, né?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Neste post eu mostro o jeito certo de compartilhar no **Google Drive** sem dar carona para o resto, e também como conferir depois **quem está com acesso ao quê**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A regra de ouro do Drive"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Guarde esta frase: **permissão de pasta desce para dentro, nunca para fora**. Quando você compartilha uma pasta, a pessoa vê tudo que está dentro dela, incluindo as subpastas e o que você colocar lá depois. Mas ela não vê nada que está acima nem ao lado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "O **Google Drive** aberto no computador ([drive.google.com](https://drive.google.com)).",
+     "O **e-mail** da pessoa que vai receber os arquivos.",
+     "Os arquivos que você vai compartilhar, de preferência ainda não compartilhados com mais ninguém."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: Crie uma pasta só para essa pessoa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em vez de compartilhar a pasta que tem tudo, clique em **Novo** e crie uma **pasta nova**. Dê um nome claro, por exemplo, *Documentos para a contadora*. Essa pasta vai ser a sua sala de visita."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: Mova só o que ela precisa ver"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Selecione só os arquivos que a pessoa precisa. Clique com o botão direito e escolha **Organizar > Mover**, ou simplesmente arraste os arquivos para dentro da pasta nova."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Quer manter o arquivo no lugar antigo também?",
+    "texto": "Use o atalho do jeito certo. O atalho **não muda as permissões** do arquivo original, então um atalho dentro da pasta compartilhada não deixa a pessoa abrir o arquivo. Faça assim: mova o arquivo de verdade para a pasta compartilhada e, na pasta antiga, crie um atalho para ele em **Organizar > Adicionar atalho**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: Compartilhe a pasta certa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique com o botão direito na **pasta nova** e escolha **Compartilhar**.",
+     "Digite o **e-mail** da pessoa.",
+     "Ao lado, escolha o papel: **Leitor**, **Comentarista** ou **Editor**.",
+     "Clique em **Enviar**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se a pessoa só precisa ver, deixe em **Leitor**. Cuidado com o **Editor**: ele pode editar, apagar e mover os arquivos da pasta e, por padrão, também pode compartilhar com outras pessoas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "E-mail certo ou link para qualquer pessoa?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Logo abaixo, na mesma janela, fica o **Acesso geral**. Se estiver em **Qualquer pessoa com o link**, qualquer um que receba aquele endereço entra, inclusive quem a pessoa reencaminhar. Para documento sério, deixe em **Restrito** e convide por e-mail, um por um."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: Impeça download, impressão e cópia"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o ajuste que quase ninguém conhece. Ele vale **para cada arquivo**, não para a pasta."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique com o botão direito no arquivo e escolha **Compartilhar**.",
+     "Clique na **engrenagem**, no canto superior direito da janela.",
+     "Em quem pode baixar, copiar e imprimir, deixe **desmarcados** os Leitores e os Comentaristas."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A pessoa continua vendo o conteúdo, mas não leva uma cópia embora pelo Drive. Vale lembrar que nada impede alguém de tirar foto da tela."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: Confira quem já tem acesso"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora a faxina, que é a parte que dá alívio. Clique no arquivo ou na pasta e abra o **painel de detalhes**, no ícone de **i** lá em cima. Em **Quem pode acessar**, clique em **Gerenciar o acesso** e veja a lista."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Achou alguém que não deveria estar ali? Clique na setinha ao lado do nome, escolha **Remover acesso** e depois **Salvar**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O engano da lixeira"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mandar o arquivo para a lixeira **não tira o acesso** de quem já tinha. Enquanto ele estiver lá, a pessoa ainda consegue abrir, e ele só é apagado de vez depois de **30 dias**. Para cortar o acesso agora, remova a pessoa na janela de compartilhamento, e não apague o arquivo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Apagou alguma coisa sem querer durante a faxina? Veja [como recuperar arquivos excluídos do Google Drive](https://laisraniele.com.br/artigo/como-recuperar-arquivos-excluidos-google-drive/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Checklist do vídeo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Pasta nova, só para aquela pessoa.",
+     "Só o necessário dentro dela.",
+     "Convite por e-mail, como **Leitor**.",
+     "Acesso geral em **Restrito**.",
+     "Download, impressão e cópia desligados nos arquivos importantes.",
+     "Faxina em **Gerenciar o acesso** de vez em quando."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Conta de trabalho ou escola",
+    "texto": "Em contas do Google Workspace, o administrador pode bloquear algumas opções, como o link para qualquer pessoa. Se a opção não aparece para você, é uma regra da sua empresa ou escola."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Me conta nos comentários do vídeo se você já mandou a pasta errada para alguém."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Compartilhar e gerenciar o acesso a arquivos e pastas no Google Drive (Ajuda do Google Drive)](https://support.google.com/drive/answer/7166529?hl=pt-BR&co=GENIE.Platform%3DDesktop)",
+     "[Interromper, limitar ou alterar o compartilhamento (Ajuda do Google Drive)](https://support.google.com/drive/answer/2494893/stop-limit-or-change-sharing-computer?co=GENIE.Platform%3DDesktop&hl=pt-BR)",
+     "[Atalhos do Google Drive (Ajuda do Google Drive)](https://support.google.com/drive/answer/9700156?hl=pt-BR&co=GENIE.Platform%3DDesktop)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cronograma-de-estudos-concurso-gemini-google-planilhas",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 6,
+  "titulo": "Cronograma de estudos para concurso com o Gemini no Google Planilhas (grátis)",
+  "tituloSeo": "Cronograma de estudos para concurso com Gemini e Planilhas",
+  "descricaoSeo": "Peça o cronograma de estudos ao Gemini grátis, cole no Google Planilhas e marque o que já estudou com caixas de seleção e porcentagem automática.",
+  "resumo": "Peça ao app do Gemini, que é grátis, um cronograma de estudos com os dados do seu edital, leve a tabela para o Google Planilhas e acompanhe o quanto já cumpriu.",
+  "tituloVideo": "Pedi o cronograma de estudos pro Gemini e colei no Google Planilhas",
+  "palavras": [
+   "cronograma de estudos",
+   "cronograma para concurso",
+   "Gemini",
+   "Google Planilhas",
+   "caixa de seleção",
+   "planilha de estudos"
+  ],
+  "respostaCurta": "Abra o app do **Gemini** (grátis), cole o pedido deste post com o seu cargo, as suas horas e as matérias do edital, e peça a resposta **só em tabela**. Leve a tabela para o **Google Planilhas**, coloque **caixas de seleção** numa coluna e use `=CONT.SE(G2:G;VERDADEIRO)/CONT.VALORES(G2:G)` para ver a porcentagem do plano que você já cumpriu.",
+  "faq": [
+   {
+    "pergunta": "Preciso pagar para usar o Gemini nesse cronograma?",
+    "resposta": "Não. Eu uso o app do Gemini em gemini.google.com, que é grátis. O Gemini que fica no painel lateral do próprio Google Planilhas é que exige um plano qualificado do Google Workspace ou do Google AI."
+   },
+   {
+    "pergunta": "Colei a tabela e ficou tudo numa coluna só. E agora?",
+    "resposta": "Selecione a coluna, vá em Dados > Dividir texto em colunas e escolha o separador certo. Outra saída é usar o botão Exportar para: Planilhas Google, que fica no canto de baixo da tabela que o Gemini responde."
+   },
+   {
+    "pergunta": "A porcentagem não muda quando marco a caixinha. Por quê?",
+    "resposta": "Confira se a fórmula aponta para a coluna das caixinhas e se VERDADEIRO está sem aspas. A caixinha marcada vale VERDADEIRO e a desmarcada vale FALSO."
+   },
+   {
+    "pergunta": "E se eu não der conta do plano?",
+    "resposta": "É normal na primeira semana. Volte no Gemini, cole a tabela e diga quanto conseguiu cumprir e quantas horas você tem de verdade. Ele reorganiza o cronograma."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Este cronograma de estudos para concurso tem semana, matéria, assunto e tempo, uma caixinha para marcar o que já foi estudado e, lá em cima, a **porcentagem do plano que você já cumpriu**. E eu não escrevi nenhuma linha dele na mão."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Já começo com uma coisa honesta. Existe um Gemini dentro do Google Planilhas, no painel lateral, mas ele exige um plano qualificado do Google Workspace ou do Google AI. Por isso eu vou pelo caminho que funciona para todo mundo: peço no **app do Gemini**, que é grátis, e levo para a planilha."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google gratuita.",
+     "O app do Gemini no site [gemini.google.com](https://gemini.google.com).",
+     "O [Google Planilhas](https://sheets.google.com) no computador.",
+     "O edital em mãos: cargo, data da prova, matérias e número de questões de cada uma.",
+     "Quantas horas você tem de verdade por dia e no sábado."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: o pedido com os seus números"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O segredo é dar números reais. Copie o pedido e troque tudo que está entre colchetes:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do cronograma",
+    "linguagem": "texto",
+    "conteudo": "Monte um cronograma de estudos em tabela para o concurso de [cargo], com prova em [mês e ano]. Eu tenho [2 horas] por dia de segunda a sexta e [4 horas] no sábado. As matérias são [liste as matérias e o número de questões de cada uma no edital]. Dê mais tempo para as matérias com mais questões. Use as colunas: Semana, Dia, Matéria, Assunto, Tempo e Tipo de estudo (teoria, questões ou revisão). Inclua uma revisão a cada sete dias. Responda só com a tabela."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Repare no final. Eu digo exatamente quais colunas quero e peço **só a tabela**. Isso evita trabalho depois, porque a resposta já vem pronta para a planilha."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: levando a tabela para a planilha"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Gemini devolve a tabela na conversa. Você tem dois caminhos:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Copiar e colar:** passe o mouse na tabela, copie, abra uma planilha em branco, clique na **A1** e cole.",
+     "**Exportar:** no canto de baixo da tabela, clique em **Exportar para: Planilhas Google**. Ele cria uma planilha nova no seu Drive."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Entrou tudo numa coluna só?",
+    "texto": "Não se desespere. Selecione a coluna, vá em **Dados > Dividir texto em colunas** e, se precisar, troque o **Separador**. Ele separa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: deixando legível em 30 segundos"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Selecione a primeira linha e deixe em **negrito** com fundo cinza claro.",
+     "Clique com o botão direito no cabeçalho das colunas e escolha **Redimensionar** para nenhuma palavra ficar escondida.",
+     "Vá em **Exibir > Congelar > 1 linha**, para o cabeçalho ficar parado quando você rolar."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: a caixinha de marcar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com as seis colunas do pedido, a tabela vai de A até F. Na **G1** escreva Feito. Selecione da **G2** até a última linha do cronograma e clique em **Inserir > Caixa de seleção**. Terminou um bloco de estudo? Clique e marque."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: a sua porcentagem de conclusão"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Numa célula lá em cima, fora da tabela (eu uso a **I1**), digite:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Porcentagem de conclusão",
+    "linguagem": "fórmula",
+    "conteudo": "=CONT.SE(G2:G;VERDADEIRO)/CONT.VALORES(G2:G)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O **CONT.SE** conta as caixinhas marcadas, que valem VERDADEIRO. O **CONT.VALORES** conta todas as caixinhas. Escreva VERDADEIRO sem aspas. Depois clique no botão de **porcentagem** (%) na barra de ferramentas. Cada caixinha marcada empurra o número para cima."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: vendo o que ficou para trás"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Selecione a coluna da data, vá em **Formatar > Formatação condicional**, escolha a regra de **data anterior a hoje** e pinte de vermelho claro. O que atrasou aparece na hora."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Sua tabela não tem coluna de data?",
+    "texto": "O pedido do vídeo traz a coluna **Dia** (segunda, terça...), que não é uma data. Para essa regra funcionar, peça ao Gemini uma coluna **Data** com o pedido extra abaixo. Com a coluna nova, a tabela vai até a G, então as caixinhas ficam na **H** e, na fórmula da porcentagem, você troca G por H. E se quiser pintar só o que passou da data e ainda não foi marcado, use a fórmula personalizada da seção de fórmulas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 7: quando o plano não couber na vida real"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na primeira semana você vai descobrir que o plano estava otimista. Isso é normal. Volte no Gemini, cole a tabela de novo e diga quanto conseguiu cumprir. Ele reorganiza."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts e fórmulas do vídeo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "1. Pedido do cronograma (troque o que está entre colchetes)",
+    "linguagem": "texto",
+    "conteudo": "Monte um cronograma de estudos em tabela para o concurso de [cargo], com prova em [mês e ano]. Eu tenho [2 horas] por dia de segunda a sexta e [4 horas] no sábado. As matérias são [liste as matérias e o número de questões de cada uma no edital]. Dê mais tempo para as matérias com mais questões. Use as colunas: Semana, Dia, Matéria, Assunto, Tempo e Tipo de estudo (teoria, questões ou revisão). Inclua uma revisão a cada sete dias. Responda só com a tabela."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "2. Para ajustar o plano depois (cole a tabela junto)",
+    "linguagem": "texto",
+    "conteudo": "Eu só consegui cumprir 70%. Refaça o cronograma com uma hora e meia por dia."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "3. Extra: pedir a coluna de data (não está no vídeo)",
+    "linguagem": "texto",
+    "conteudo": "Acrescente uma coluna Data logo depois da coluna Dia, com a data de cada dia de estudo, começando em [dia/mês/ano]. Responda só com a tabela."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "4. Porcentagem de conclusão (célula I1)",
+    "linguagem": "fórmula",
+    "conteudo": "=CONT.SE(G2:G;VERDADEIRO)/CONT.VALORES(G2:G)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "5. Extra: fórmula personalizada para atraso não marcado (Data na coluna C, caixinhas na H)",
+    "linguagem": "fórmula",
+    "conteudo": "=E($H2=FALSO;$C2<HOJE())"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira o que a IA montou",
+    "texto": "Antes de começar a estudar, compare as matérias e o número de questões com o edital. A IA pode esquecer uma matéria ou trocar um número. E se a sua planilha estiver configurada em inglês, troque os ponto e vírgula por vírgulas e use COUNTIF, COUNTA e TRUE."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer mais caixinhas e cores na planilha? Veja [como criar lista suspensa colorida e caixa de seleção no Google Planilhas](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/). E para ouvir o conteúdo enquanto estuda, o [Resumo em Áudio do Gemini Notebook](https://laisraniele.com.br/artigo/gemini-notebook-notebooklm-resumo-em-audio/) ajuda muito."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Exportar respostas do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14184041?hl=pt-BR&co=GENIE.Platform%3DDesktop)",
+     "[Adicionar e usar caixas de seleção no Google Planilhas](https://support.google.com/docs/answer/7684717?hl=pt-BR)",
+     "[Colaborar com o Gemini no Google Planilhas: requisitos de plano (Ajuda do Editores de arquivos Google)](https://support.google.com/docs/answer/14356410?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gemini-notebook-notebooklm-concurso-resumo-quiz-flashcards",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Gemini Notebook (antigo NotebookLM) para concurso: resumo, quiz e cartões do seu edital",
+  "tituloSeo": "Gemini Notebook para concurso: resumo, quiz e cartões",
+  "descricaoSeo": "Suba o edital e a apostila no Gemini Notebook, o antigo NotebookLM, e gere guia de estudos, quiz e cartões de memorização de graça, com a fonte citada.",
+  "resumo": "Veja como usar o Gemini Notebook, o antigo NotebookLM, para transformar o edital e a apostila do concurso em guia de estudos, quiz e cartões, tudo em cima do seu material.",
+  "tituloVideo": "Joguei o edital no Gemini Notebook e ele fez resumo, quiz e cartões",
+  "palavras": [
+   "Gemini Notebook para concurso",
+   "NotebookLM concurso",
+   "quiz com IA",
+   "flashcards com IA",
+   "estudar edital com IA"
+  ],
+  "respostaCurta": "Crie um caderno no **Gemini Notebook** (o antigo NotebookLM), suba o **edital e a apostila** em Adicionar fontes e mude o **idioma de saída para Português** nas Configurações. Depois, no painel **Studio**, gere o resumo em Relatórios, o **Quiz** e os **Flashcards**. Tudo sai do seu material, com o trecho de origem citado.",
+  "faq": [
+   {
+    "pergunta": "O Gemini Notebook é o mesmo que o NotebookLM?",
+    "resposta": "É. O Google anunciou em 16 de julho de 2026 que o NotebookLM passou a se chamar Gemini Notebook. É o mesmo produto, só com nome e logo novos."
+   },
+   {
+    "pergunta": "O Gemini Notebook é grátis para estudar para concurso?",
+    "resposta": "Tem plano gratuito. Nele cabem até 50 fontes em cada caderno e até 100 cadernos. O uso tem limite: a cota renova a cada 5 horas até chegar a um teto semanal."
+   },
+   {
+    "pergunta": "Por que o material saiu em inglês?",
+    "resposta": "Porque o idioma de saída não estava em português. Clique em Configurações, no canto superior direito, escolha Idioma de saída e selecione Português."
+   },
+   {
+    "pergunta": "Posso confiar 100% no resumo do Gemini Notebook?",
+    "resposta": "Não. Ele usa os seus arquivos e mostra a citação de cada trecho, mas ainda pode errar. Clique no numerozinho da citação e confira na apostila antes de decorar."
+   },
+   {
+    "pergunta": "Dá para escolher o assunto dos cartões e do quiz?",
+    "resposta": "Dá. Clique no ícone de lápis antes de gerar. Ali você escolhe a quantidade, a dificuldade e escreve um pedido, como focar só em um capítulo."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Edital de concurso tem dezenas de páginas e ninguém aguenta ler tudo. No vídeo eu peguei um edital de **oitenta páginas** e, em poucos minutos, ele virou um guia de estudos, um quiz e cartões de memorização no **Gemini Notebook**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A grande vantagem para quem estuda para concurso é esta: tudo sai do **seu material**, e não do que a IA acha que sabe. Cada informação vem com um numerozinho que leva ao trecho da apostila. Já fiz um post sobre o [Resumo em Áudio do Gemini Notebook](https://laisraniele.com.br/artigo/gemini-notebook-notebooklm-resumo-em-audio/), que transforma o material em podcast. Hoje o foco é estudar para prova."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Atenção: mudou de nome",
+    "texto": "O **NotebookLM** passou a se chamar **Gemini Notebook** em julho de 2026. É o mesmo produto, com os mesmos cadernos. Se você procurar por NotebookLM e cair no Gemini Notebook, é esse mesmo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google (o plano gratuito já funciona).",
+     "O **edital em PDF**.",
+     "A **apostila** da matéria e, se tiver, **provas anteriores** da banca.",
+     "Um computador com navegador. Algumas opções, como o idioma de saída, ficam na versão web."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: Crie um caderno por matéria"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre no Gemini Notebook pelo endereço que a ajuda oficial indica, **notebook.google.com**, com a sua conta Google. Clique em **Criar novo** e dê ao caderno o nome da matéria, por exemplo, *Direito Constitucional*."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: Suba o edital e a apostila"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique em **Adicionar fontes** e envie o edital, a apostila e as provas anteriores. Ele aceita PDF, Word, PowerPoint, texto e também imagens, como **foto do caderno**. Imagem pode funcionar pior que texto digitado, então confira o que ele leu."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "No plano gratuito cabem **50 fontes em cada caderno**.",
+     "Cada arquivo enviado pode ter até **200 MB** ou **500 mil palavras**."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: Coloque as respostas em português"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse passo evita muita dor de cabeça. Clique em **Configurações**, no canto superior direito, escolha **Idioma de saída** e selecione **Português**. Se você pular isso, parte do material pode voltar em inglês."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: Gere o guia de estudos no Studio"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Do lado direito fica o painel **Studio**. Na ajuda oficial, o resumo de estudo fica dentro de **Relatórios**: escolha um formato de documento ou o modelo interativo de visão geral de aprendizado. Ele lê o seu material e devolve o roteiro do que estudar, com os pontos principais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Repare nos números ao lado das frases. Cada um leva direto ao trecho da sua apostila. Assim você confere na fonte antes de estudar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: Teste com o Quiz"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ler de novo não é estudar, é só reconhecer o texto. Por isso, clique em **Quiz** no Studio. Ele monta perguntas em cima do seu material. Se travar numa questão, use o botão **Dica**, que ajuda sem entregar a resposta. E o botão **Explicar** mostra o porquê de cada resposta."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: Memorize com os Flashcards"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para a decoreba de lei, prazo e definição, clique em **Flashcards**. Quer escolher antes de gerar? Clique no **ícone de lápis**. Ali você define:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Quantidade:** menos, padrão ou mais cartões.",
+     "**Dificuldade:** fácil, média ou difícil.",
+     "**Pedido:** escreva o tópico, por exemplo, só o capítulo cinco."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Marque cada cartão como acertou ou errou. O progresso fica salvo, então você pode parar e voltar depois. No fim, dá para refazer só os cartões que você errou."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 7: Pergunte para o seu próprio material"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O chat é onde eu passo mais tempo. Eu pergunto algo do edital e ele responde com base nos arquivos que eu subi, citando de onde tirou. É por isso que ele ajuda tanto em concurso: a resposta vem da sua fonte."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pergunta no chat do caderno",
+    "linguagem": "texto",
+    "conteudo": "Segundo o edital, quais são os conteúdos de português cobrados para o meu cargo?"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido na personalização dos Flashcards (ícone de lápis)",
+    "linguagem": "texto",
+    "conteudo": "Só o capítulo cinco"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como organizar os cadernos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A organização que funciona é simples: **um caderno por matéria**, cada um com a apostila e os materiais daquela disciplina. Caderno gigante com tudo dentro mistura as fontes e piora as respostas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os limites do plano grátis"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Seja realista. No plano gratuito, o uso tem cota: ela **renova a cada 5 horas** até chegar a um **limite semanal**. Dá para estudar de graça, mas não dá para gerar quarenta quizzes numa tarde só. Planos pagos do Google AI aumentam esse limite."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira sempre na fonte",
+    "texto": "O Gemini Notebook trabalha em cima dos seus arquivos, mas o resumo ainda pode escorregar. Antes de decorar um prazo ou um artigo de lei, clique na citação e leia o trecho original da apostila ou do edital."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Me conta nos comentários do vídeo para qual concurso você está estudando."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Gerar flashcards ou quizzes no Gemini Notebook (Ajuda do Google)](https://support.google.com/gemininotebook/answer/16958963?hl=pt-BR)",
+     "[Planos e limites do Gemini Notebook (Ajuda do Google)](https://support.google.com/gemininotebook/answer/16213268?hl=pt-BR)",
+     "[NotebookLM agora é Gemini Notebook (Blog do Google)](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "restaurar-foto-antiga-com-ia-gemini-sem-mudar-rosto",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Como restaurar foto antiga com IA grátis no Gemini sem mudar o rosto (prompt pronto)",
+  "tituloSeo": "Restaurar foto antiga com IA grátis sem mudar o rosto",
+  "descricaoSeo": "Restaure foto antiga com risco, mancha e cor desbotada no Gemini, de graça, com um comando que preserva os rostos. Prompt pronto para copiar.",
+  "resumo": "Aprenda a digitalizar e restaurar uma foto antiga no app do Gemini, de graça, com um comando que tira riscos e manchas sem trocar o rosto de ninguém.",
+  "tituloVideo": "Restaurei a foto antiga da família com IA sem mudar o rosto de ninguém",
+  "palavras": [
+   "restaurar foto antiga com IA",
+   "restaurar foto grátis",
+   "Gemini restaurar foto",
+   "colorir foto preto e branco",
+   "PhotoScan"
+  ],
+  "respostaCurta": "Digitalize a foto com a luz vindo de lado, envie no **gemini.google.com** e cole o comando do post. A parte que faz diferença é a trava: **preserve exatamente os rostos e não invente nenhum rosto**. Guarde sempre o original, porque a IA preenche o que falta com um palpite.",
+  "faq": [
+   {
+    "pergunta": "Restaurar foto com o Gemini é grátis?",
+    "resposta": "É. Criar e editar imagens funciona no plano gratuito do app do Gemini. Os planos pagos do Google AI dão limites maiores de uso."
+   },
+   {
+    "pergunta": "A IA recupera a parte da foto que rasgou?",
+    "resposta": "Não recupera, ela preenche com o que parece mais provável. Se metade de um rosto sumiu, o que aparecer ali é invenção da IA."
+   },
+   {
+    "pergunta": "Como colorir uma foto em preto e branco com IA?",
+    "resposta": "Peça cores naturais e discretas, pele realista e sem cores saturadas. Lembre que as cores são um palpite da IA, ninguém sabe a cor real da roupa na época."
+   },
+   {
+    "pergunta": "Qual o melhor jeito de digitalizar uma foto antiga?",
+    "resposta": "Tire a foto do álbum, coloque numa mesa com a luz vindo de lado e fotografe com o celular. O app PhotoScan, do Google, junta várias imagens para tirar o reflexo."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Aquela foto da gaveta, com um risco no meio, uma mancha no canto e a cor amarelada, pode voltar a ficar bonita. E o mais importante: **com os mesmos rostos**. No vídeo eu restaurei uma foto assim usando o **app do Gemini**, de graça."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O cuidado que quase ninguém toma é mandar a IA **preservar os rostos**. Sem isso, ela costuma devolver gente parecida, mas que não é a sua família. Aqui estão o passo a passo e todos os comandos do vídeo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "A foto antiga (de papel ou já digitalizada).",
+     "Um celular para fotografar a foto, se ela ainda for de papel.",
+     "Uma conta Google pessoal, com 18 anos ou mais, porque editar imagem no Gemini tem essa idade mínima.",
+     "O site [gemini.google.com](https://gemini.google.com) ou o app do Gemini."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: digitalize do jeito certo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É o passo que mais muda o resultado. Tire a foto do porta-retrato ou do álbum, coloque numa mesa e deixe a **luz vindo de lado, nunca de frente**, para não aparecer aquele brilho branco."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No celular, o app **PhotoScan**, do próprio Google, junta várias imagens para **tirar o reflexo** e melhorar a digitalização. Ele tem versão para Android e iPhone. Se não quiser instalar nada, a câmera normal também resolve."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: envie a foto para o Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o [gemini.google.com](https://gemini.google.com), entre com a sua conta Google, clique no ícone de **+** e envie a foto digitalizada. Criar e editar imagem funciona no plano gratuito."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: o pedido com a trava de segurança"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o coração do vídeo. Primeiro eu peço a limpeza: remover riscos, manchas, dobras e poeira, corrigir o desbotamento e recuperar os tons de pele naturais. Depois vem a **trava**: preservar exatamente os rostos, as expressões e os detalhes das roupas, **sem trocar, sem rejuvenescer e sem inventar nenhum rosto**."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando para restaurar a foto",
+    "linguagem": "texto",
+    "conteudo": "Restaure esta fotografia antiga. Remova riscos, manchas, dobras e poeira, corrija o desbotamento e recupere o contraste e os tons de pele naturais. Preserve exatamente os rostos, as expressões e os detalhes das roupas: não troque, não rejuvenesça e não invente nenhum rosto. Mantenha o enquadramento original. Resultado realista, sem texto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aperte **Enter**. Em alguns segundos a foto volta. No meu teste o risco do meio sumiu, a mancha saiu e as cores voltaram. Agora faça o teste que importa: **compare com a original lado a lado**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: peça correção só do que ficou estranho"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se um pedaço não ficou bom, não comece de novo. Continue a conversa e diga só o que quer mudar. Eu pedi assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Ajuste fino",
+    "linguagem": "texto",
+    "conteudo": "O rosto da criança da esquerda ficou liso demais, devolva a textura natural da pele."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ela refaz só aquela parte."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: colorir foto em preto e branco"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dá para ir além e colorir uma foto em preto e branco. Mas peça com os pés no chão: cores naturais e discretas, pele realista, sem cores saturadas."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Colorir foto em preto e branco",
+    "linguagem": "texto",
+    "conteudo": "Colorize esta foto em preto e branco com cores naturais e discretas, pele realista, sem cores saturadas."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A cor é um palpite",
+    "texto": "Ninguém sabe a cor real do vestido da sua avó, nem a IA. Deixe claro para a família que as cores foram escolhidas pela IA. Se quiser mais segurança, acrescente no fim do pedido a mesma trava do Passo 3, pedindo para preservar exatamente os rostos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: salve e organize"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Passe o mouse na imagem e clique em **Fazer o download do tamanho original**. No plano grátis o arquivo sai em resolução **1K** e com plano do Google AI sai em **2K**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois organize assim: no Google Drive, crie uma pasta chamada **Fotos de família**, com duas subpastas, **Originais digitalizados** e **Restauradas**. Daqui a dez anos você vai agradecer. Se o seu Drive estiver cheio, veja [como liberar espaço no Google Drive, Gmail e Fotos](https://laisraniele.com.br/artigo/como-liberar-espaco-google-drive-gmail-sem-perder-nada/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que a IA não faz"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora a parte honesta. A IA **não recupera o que se perdeu**: ela preenche com o que parece mais provável. Se metade de um rosto foi arrancada, o que vier ali é invenção."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Guarde sempre o original",
+    "texto": "Nunca jogue a foto de papel fora e nunca apague o arquivo digitalizado. Trate a versão restaurada como uma **cópia bonita para mostrar**, não como o documento da família. E saiba que, segundo a ajuda do Google, toda imagem editada nos apps do Gemini leva uma marca d'água invisível do **SynthID**, que indica o uso de IA."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Todos os comandos do vídeo, na ordem:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "1. Restaurar a foto antiga",
+    "linguagem": "texto",
+    "conteudo": "Restaure esta fotografia antiga. Remova riscos, manchas, dobras e poeira, corrija o desbotamento e recupere o contraste e os tons de pele naturais. Preserve exatamente os rostos, as expressões e os detalhes das roupas: não troque, não rejuvenesça e não invente nenhum rosto. Mantenha o enquadramento original. Resultado realista, sem texto."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "2. Ajuste fino",
+    "linguagem": "texto",
+    "conteudo": "O rosto da criança da esquerda ficou liso demais, devolva a textura natural da pele."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "3. Colorir foto em preto e branco",
+    "linguagem": "texto",
+    "conteudo": "Colorize esta foto em preto e branco com cores naturais e discretas, pele realista, sem cores saturadas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Gerar e editar imagens nos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14286560?hl=pt-BR)",
+     "[Digitalizar suas fotos com o PhotoScan (Ajuda do Google Fotos)](https://support.google.com/photos/answer/7177983?hl=pt-BR)",
+     "[Verificar imagens, vídeos e áudios gerados com IA (Ajuda do Gemini)](https://support.google.com/gemini/answer/16722517?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "foto-profissional-curriculo-linkedin-com-ia-gemini-gratis",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Foto profissional para currículo e LinkedIn com IA grátis no Gemini (prompt pronto)",
+  "tituloSeo": "Foto para currículo e LinkedIn com IA grátis no Gemini",
+  "descricaoSeo": "Transforme uma selfie em foto profissional para currículo e LinkedIn no Gemini, de graça, com um prompt que preserva o seu rosto. Comando pronto.",
+  "resumo": "Veja como transformar uma selfie comum em foto profissional para currículo e LinkedIn no app do Gemini, de graça, com o comando que manda a IA preservar o seu rosto.",
+  "tituloVideo": "Transformei uma selfie em foto de currículo com IA grátis (prompt pronto)",
+  "palavras": [
+   "foto para currículo com IA",
+   "foto profissional LinkedIn IA",
+   "Gemini editar foto",
+   "prompt foto profissional",
+   "selfie em foto de estúdio"
+  ],
+  "respostaCurta": "Abra o **gemini.google.com**, envie uma selfie de frente com boa luz e cole o comando do post, que pede para **preservar exatamente o seu rosto**, o cabelo e o tom de pele. Depois peça ajustes na mesma conversa e **compare a foto gerada com a sua selfie** antes de usar.",
+  "faq": [
+   {
+    "pergunta": "Dá para fazer foto de currículo com IA de graça?",
+    "resposta": "Dá. Criar e editar imagens funciona no app do Gemini sem plano pago. Os planos pagos do Google AI só aumentam os limites de uso e liberam a opção de refazer a imagem com o modelo Pro."
+   },
+   {
+    "pergunta": "A IA vai mudar o meu rosto?",
+    "resposta": "Pode mudar, e por isso o comando pede para preservar o rosto, a idade aparente e o tom de pele. Mesmo assim, compare a foto gerada com a sua selfie. Se mudou, descarte e gere outra."
+   },
+   {
+    "pergunta": "Qual o melhor formato para o LinkedIn e para o currículo?",
+    "resposta": "Para o LinkedIn, enquadramento de cabeça e ombros, porque a foto aparece num círculo pequeno. Para o currículo, formato 3 por 4, de frente, com expressão neutra e um sorriso discreto."
+   },
+   {
+    "pergunta": "Dá para saber que a foto foi feita por IA?",
+    "resposta": "Dá. Segundo a ajuda do Google, toda imagem gerada ou editada nos apps do Gemini leva uma marca d'água invisível chamada SynthID. Não use a foto como se fosse de estúdio."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Sabe aquela foto de currículo que parece de estúdio? A do vídeo saiu de uma **selfie tirada no corredor de casa**. De graça, em menos de um minuto, no **app do Gemini**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O segredo está no comando. Ele precisa mandar a IA **preservar o seu rosto**, senão ela devolve alguém parecido com você, mas que não é você. Neste post eu te passo o passo a passo e todos os comandos que usei no vídeo, prontos para copiar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google (pessoal, com 18 anos ou mais, porque editar imagem no Gemini tem essa idade mínima).",
+     "O site [gemini.google.com](https://gemini.google.com) aberto no computador, ou o app do Gemini no celular.",
+     "Uma selfie de frente, com luz boa."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Precisa pagar?",
+    "texto": "Não. Criar e editar imagens funciona no plano gratuito do Gemini, que usa o modelo **Nano Banana 2**. Os planos pagos do Google AI (Plus, Pro e Ultra) dão **mais tentativas por dia** e a opção **Refazer com o Pro**, que usa o **Nano Banana Pro**, um modelo mais caprichado nos detalhes."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: escolha a foto certa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse passo decide o resultado. A IA não inventa o que ela não vê: foto escura entra, foto estranha sai. Escolha uma selfie assim:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**De frente**, olhando para a câmera.",
+     "**Com luz boa**, de preferência perto de uma janela.",
+     "**Sem óculos escuros**.",
+     "**Sem outra pessoa** ao lado."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Gemini, clique no ícone de **+** e envie a imagem."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: o pedido que preserva o seu rosto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É a parte que quase todo mundo esquece. Logo no começo do comando, eu peço para a IA usar a foto como referência e criar um retrato **da mesma pessoa**, do peito para cima, preservando exatamente o rosto, o cabelo e o tom de pele, **sem emagrecer e sem rejuvenescer**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: roupa, fundo e luz"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na mesma mensagem eu descrevo o resto: **blazer azul-marinho sobre camisa branca**, **fundo cinza-claro liso e levemente desfocado**, **luz suave de estúdio** e **lente de 85 milímetros**. Falar da lente parece exagero, mas é o que dá aquele fundo levemente embaçado de foto boa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Este é o comando completo. Troque a cor do blazer e do fundo se quiser:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando da foto profissional",
+    "linguagem": "texto",
+    "conteudo": "Use a foto que eu enviei como referência. Crie um retrato profissional da mesma pessoa, do peito para cima, olhando para a câmera. Preserve exatamente o rosto, o formato dos olhos, o nariz, a boca, o cabelo, a idade aparente e o tom de pele; não emagreça e não rejuvenesça. Roupa: blazer azul-marinho sobre camisa branca. Fundo cinza-claro liso, levemente desfocado. Luz suave de estúdio, lente 85 milímetros. Resultado realista, em alta resolução, sem texto e sem logotipo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aperte **Enter** e espere alguns segundos. No meu teste, o enquadramento, a roupa e a luz mudaram completamente, mas o rosto continuou sendo o mesmo. Era isso que a gente queria."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: o ajuste fino na mesma conversa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui está o truque que separa uma foto boa de uma foto esquisita: você pode **continuar conversando** com o Gemini. Diga só o que quer mudar. Eu pedi assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Ajuste fino",
+    "linguagem": "texto",
+    "conteudo": "Deixe o fundo um pouco mais claro e me mostre sem o blazer, só com a camisa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele refaz mantendo o rosto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: um tamanho para cada lugar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Currículo e LinkedIn pedem coisas diferentes. No **LinkedIn**, a foto aparece dentro de um círculo pequeno, então peça **cabeça e ombros**. No **currículo**, peça o **formato 3 por 4**, de frente, com expressão neutra e um sorriso discreto."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Versão para o LinkedIn",
+    "linguagem": "texto",
+    "conteudo": "Agora faça o enquadramento de cabeça e ombros, para a foto de perfil do LinkedIn."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Versão 3 por 4 para o currículo",
+    "linguagem": "texto",
+    "conteudo": "Agora faça no formato 3 por 4, de frente, com expressão neutra e um sorriso discreto, para o currículo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: salve a imagem"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Passe o mouse na imagem e clique em **Fazer o download do tamanho original**. Ela vai para a sua pasta de downloads. No plano grátis o download sai em resolução **1K** e com plano do Google AI sai em **2K**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Compare antes de usar",
+    "texto": "Coloque a foto gerada **do lado da sua selfie**. Se a IA mudou o seu rosto, te emagreceu ou te deixou mais jovem, descarte e gere outra. A foto do currículo tem que continuar sendo você, porque quem for te entrevistar vai te comparar com ela."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A foto leva marca de IA",
+    "texto": "Segundo a ajuda do Google, **toda imagem gerada ou editada nos apps do Gemini tem uma marca d'água invisível do SynthID**, que indica que foi feita com IA. O Gemini também tem a opção de marca d'água visível em **Configurações > Marca d'água de mídia**. Então não tente passar a imagem por foto de estúdio."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E se você ainda vai montar o currículo, veja [como fazer currículo com o Gemini no Google Docs](https://laisraniele.com.br/artigo/curriculo-com-gemini-google-docs-passo-a-passo/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Todos os comandos do vídeo, na ordem:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "1. Comando da foto profissional",
+    "linguagem": "texto",
+    "conteudo": "Use a foto que eu enviei como referência. Crie um retrato profissional da mesma pessoa, do peito para cima, olhando para a câmera. Preserve exatamente o rosto, o formato dos olhos, o nariz, a boca, o cabelo, a idade aparente e o tom de pele; não emagreça e não rejuvenesça. Roupa: blazer azul-marinho sobre camisa branca. Fundo cinza-claro liso, levemente desfocado. Luz suave de estúdio, lente 85 milímetros. Resultado realista, em alta resolução, sem texto e sem logotipo."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "2. Ajuste fino",
+    "linguagem": "texto",
+    "conteudo": "Deixe o fundo um pouco mais claro e me mostre sem o blazer, só com a camisa."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "3. Versão para o LinkedIn",
+    "linguagem": "texto",
+    "conteudo": "Agora faça o enquadramento de cabeça e ombros, para a foto de perfil do LinkedIn."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "4. Versão 3 por 4 para o currículo",
+    "linguagem": "texto",
+    "conteudo": "Agora faça no formato 3 por 4, de frente, com expressão neutra e um sorriso discreto, para o currículo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Gerar e editar imagens nos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14286560?hl=pt-BR)",
+     "[Limites e recursos dos apps do Gemini por plano (Ajuda do Gemini)](https://support.google.com/gemini/answer/16275805?hl=pt-BR)",
+     "[Configurações de marca d'água nos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/17405358?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "planner-de-metas-2027-google-planilhas",
+  "cat": "Google Workspace",
+  "data": "2026-12-12",
+  "min": 5,
+  "titulo": "Como fazer um planner de metas 2027 no Google Planilhas (do zero e grátis)",
+  "tituloSeo": "Planner de metas 2027 no Google Planilhas: passo a passo",
+  "descricaoSeo": "Monte um planner de metas 2027 no Google Planilhas com 4 colunas, porcentagem automática, escala de cores, resumo por área com SOMASE e gráfico. Grátis.",
+  "resumo": "Um planner de metas para 2027 com só quatro colunas para preencher. A planilha calcula a porcentagem, pinta o progresso, resume por área da vida e mostra um gráfico.",
+  "tituloVideo": "Montei meu planner de metas 2027 no Google Planilhas (do zero)",
+  "palavras": [
+   "planner de metas 2027",
+   "planilha de metas",
+   "Google Planilhas",
+   "SOMASE",
+   "escala de cores",
+   "metas de ano novo"
+  ],
+  "respostaCurta": "Crie as colunas **Meta**, **Área**, **Quanto quero** e **Quanto já fiz**. Na coluna E digite `=D2/C2` e formate como porcentagem, depois use **Formatar > Formatação condicional > Escala de cores** com mínimo 0 e máximo 1. Para o resumo por área use `=SOMASE($B$2:$B$7;A11;$D$2:$D$7)` e insira um gráfico de colunas.",
+  "faq": [
+   {
+    "pergunta": "Preciso de plano pago para fazer esse planner?",
+    "resposta": "Não. Tudo do vídeo funciona em conta gratuita do Google: fórmulas, menu suspenso, formatação condicional e gráfico. Não precisa de complemento nem do Gemini."
+   },
+   {
+    "pergunta": "Por que a porcentagem deu erro #DIV/0!?",
+    "resposta": "Porque a coluna Quanto quero está vazia ou com zero naquela linha. Preencha o número da meta em C e o erro some."
+   },
+   {
+    "pergunta": "Por que usar mínimo 0 e máximo 1 na escala de cores?",
+    "resposta": "Porque 0 é 0% e 1 é 100%. Assim a cor mostra o quanto você está perto da meta, e não só qual meta está melhor que a outra."
+   },
+   {
+    "pergunta": "A fórmula SOMASE deu erro de análise. O que fazer?",
+    "resposta": "A fórmula do post usa ponto e vírgula, que é o separador das planilhas configuradas para o Brasil. Se a sua estiver configurada para os Estados Unidos, troque os ponto e vírgula por vírgulas."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A maioria dos planners morre em fevereiro. Ele é bonito, mas dá trabalho de atualizar. Por isso o meu planner de metas 2027 tem **só quatro colunas** para preencher. O resto o **Google Planilhas** calcula sozinho."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Eu digito quanto já consegui e ele mostra a porcentagem de cada meta, pinta o progresso, faz um resumo por área da vida e um gráfico. Sem complemento pago, Google Planilhas puro."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google, pode ser a gratuita.",
+     "O [Google Planilhas](https://sheets.google.com) aberto no computador.",
+     "As suas metas para 2027, escritas de um jeito que dá para medir."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: as quatro colunas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra uma planilha em branco. Na primeira linha escreva: **A1** Meta, **B1** Área, **C1** Quanto quero e **D1** Quanto já fiz. Deixe essa linha em negrito com um fundo cinza claro, só para separar. Na **E1** escreva Progresso."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: metas que dão para medir"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em vez de \"ler mais\", escreva **ler 12 livros**. Em vez de \"guardar dinheiro\", escreva **guardar 6 mil reais**. Na coluna Quanto quero vai o número cheio (12, 6000) e na coluna Quanto já fiz vai zero por enquanto. No exemplo eu usei as linhas 2 a 7, uma meta por linha."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: a área da vida em menu suspenso"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Selecione as células da coluna **Área** (B2 a B7).",
+     "Clique em **Inserir > Menu suspenso**. No vídeo eu chamo de lista suspensa, é a mesma coisa.",
+     "Digite as áreas: Saúde, Dinheiro, Estudo, Trabalho e Casa. Use **Adicionar outro item** para cada uma.",
+     "Clique em **Concluído**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora é só clicar e escolher, sem digitar e sem errar o nome. Isso é importante, porque o resumo do Passo 6 procura o nome exato da área. Quer deixar cada área de uma cor? Veja [como criar lista suspensa colorida no Google Planilhas](https://laisraniele.com.br/artigo/lista-suspensa-colorida-caixa-de-selecao-google-planilhas/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: a coluna que calcula o progresso"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na **E2** digite a fórmula abaixo e aperte Enter. É o quanto já fiz dividido pelo quanto quero:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Progresso da meta (E2)",
+    "linguagem": "fórmula",
+    "conteudo": "=D2/C2"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique no botão de **porcentagem** (%) na barra de ferramentas e arraste a fórmula para baixo até a E7. Cada linha passa a usar os seus próprios números."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: pintar o progresso sozinho"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Selecione a coluna do progresso (E2 a E7).",
+     "Vá em **Formatar > Formatação condicional**.",
+     "Clique na aba **Escala de cores**.",
+     "Em **Visualizar**, escolha uma escala que termine no verde.",
+     "No valor mínimo, escolha **Número** e digite **0**. No valor máximo, escolha **Número** e digite **1**.",
+     "Clique em **Concluído**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Como 1 é igual a 100%, quanto mais perto da meta, mais verde fica. Dá para bater o olho e saber onde você está indo bem e onde travou."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: resumo por área com SOMASE"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Numa parte vazia da planilha, a partir da **A11**, liste as áreas uma embaixo da outra: Saúde, Dinheiro, Estudo, Trabalho e Casa. Na **B11** digite:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Resumo por área (B11)",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASE($B$2:$B$7;A11;$D$2:$D$7)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ela olha a coluna Área, pega só as linhas daquela área e soma o Quanto já fiz. Os cifrões travam os intervalos, então você pode arrastar a fórmula até a B15 sem estragar nada."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Unidades diferentes na mesma área",
+    "texto": "O resumo soma os números. Se uma mesma área tiver uma meta em livros e outra em reais, a soma mistura as duas coisas. Nesse caso, olhe a porcentagem de cada meta na coluna E."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 7: o gráfico do progresso"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Selecione o resumo (A11 a B15), vá em **Inserir > Gráfico** e escolha o gráfico de **colunas**. Ele nasce vazio, porque ainda está tudo zerado. Conforme você preenche o Quanto já fiz, as colunas sobem sozinhas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No teste do vídeo eu li o terceiro livro e troquei o zero por 3. A porcentagem subiu, a cor mudou, o resumo de Estudo subiu e o gráfico acompanhou."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 8: uma aba por trimestre"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para não virar bagunça em março, clique com o botão direito na aba lá embaixo e escolha **Duplicar**. Faça quatro abas, uma por trimestre, e renomeie (1º tri, 2º tri, 3º tri, 4º tri). Assim você revisa as metas a cada três meses."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fórmulas do vídeo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Progresso: quanto já fiz dividido pelo quanto quero (E2, arraste até E7)",
+    "linguagem": "fórmula",
+    "conteudo": "=D2/C2"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Resumo por área: soma o quanto já fiz de cada área (B11, arraste até B15)",
+    "linguagem": "fórmula",
+    "conteudo": "=SOMASE($B$2:$B$7;A11;$D$2:$D$7)"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Deu erro na fórmula?",
+    "texto": "As fórmulas usam ponto e vírgula, para planilhas configuradas para o Brasil. Se a sua estiver em inglês (Estados Unidos), use `=SUMIF($B$2:$B$7,A11,$D$2:$D$7)`. Se tiver mais de seis metas, troque o 7 pelo número da última linha."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer organizar o dinheiro de 2027 também? Veja a [planilha financeira 2027 automática](https://laisraniele.com.br/artigo/planilha-financeira-2027-google-sheets-automatica/) e as [planilhas e modelos grátis do site](https://laisraniele.com.br/planilhas-e-modelos-gratis/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Criar uma lista suspensa no Google Planilhas (Ajuda do Editores de arquivos Google)](https://support.google.com/docs/answer/186103?hl=pt-BR)",
+     "[Usar regras de formatação condicional no Google Planilhas](https://support.google.com/docs/answer/78413?hl=pt-BR)",
+     "[Função SOMASE (Ajuda do Editores de arquivos Google)](https://support.google.com/docs/answer/3093583?hl=pt-BR)"
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gemini-secretaria-gratis-gmail-agenda-keep-drive",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 6,
+  "titulo": "Gemini como secretária grátis do Google: 5 comandos para Gmail, Agenda, Keep e Drive",
+  "tituloSeo": "Gemini grátis no Gmail, Agenda, Keep e Drive: 5 comandos",
+  "descricaoSeo": "Conecte o app do Gemini ao Gmail, Agenda, Keep, Tarefas e Drive e copie 5 comandos prontos para achar boletos, montar o plano do dia e achar arquivos.",
+  "resumo": "Veja como ligar o Google Workspace no app do Gemini, de graça em conta pessoal, e copie os 5 comandos do vídeo para Gmail, Agenda, Tarefas, Keep e Drive.",
+  "tituloVideo": "Transformei o Gemini na Minha Secretária Grátis do Google! (5 Automações Reais)",
+  "palavras": [
+   "Gemini no Gmail",
+   "Gemini Google Agenda",
+   "apps conectados Gemini",
+   "comandos prontos Gemini",
+   "Gemini Google Drive",
+   "Gemini Google Keep"
+  ],
+  "respostaCurta": "Abra o app do Gemini com a sua conta Google, digite **@** e escolha **Gmail**, **Google Agenda**, **Google Tarefas**, **Google Keep** ou **Google Drive**. Se o Google Workspace ainda não estiver conectado, o próprio Gemini oferece a conexão. Em conta pessoal isso é **grátis** para quem tem 13 anos ou mais, e os 5 comandos prontos estão logo abaixo.",
+  "faq": [
+   {
+    "pergunta": "Conectar o Gemini ao Gmail e à Agenda é grátis?",
+    "resposta": "É. Pela página oficial de disponibilidade, o app Google Workspace no Gemini funciona em conta pessoal, de trabalho ou escolar, para quem tem 13 anos ou mais, sem exigir assinatura. Em conta de trabalho ou escola, o administrador precisa liberar antes."
+   },
+   {
+    "pergunta": "Por que o Gemini não se conecta ao meu Gmail?",
+    "resposta": "Confira duas coisas. A primeira é a configuração Manter Atividade do Gemini, que precisa estar ativada. A segunda são os recursos inteligentes do Gmail, que também precisam estar ligados nas configurações do Gmail. Depois, recarregue o Gemini e tente de novo."
+   },
+   {
+    "pergunta": "O Gemini lê o boleto que veio em anexo no e-mail?",
+    "resposta": "Não. A ajuda oficial diz que ele não acessa anexos, comentários e imagens no Gmail e no Docs. Ele trabalha com o texto do e-mail. Se o valor só aparece no PDF anexado, confira você mesma."
+   },
+   {
+    "pergunta": "O Gemini pode errar?",
+    "resposta": "Pode. Ele pode pegar um e-mail antigo no lugar do mais recente ou trocar um valor. Antes de confiar num lembrete, confira as fontes que ele lista no fim da resposta."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Hoje eu pedi para o **Gemini** dar uma varrida no meu **Gmail**. Em segundos ele achou boletos, cobranças e eventos que estavam perdidos no meio dos e-mails e já sugeriu os lembretes na minha **Google Agenda**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quase todo mundo usa o Gemini só para conversar. Mas o app do Gemini conversa com a sua conta Google, e em conta pessoal isso é de graça. Neste post estão os **5 comandos do vídeo**, prontos para copiar e colar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Uma conta Google, pessoal, de trabalho ou de escola, e ter **13 anos ou mais**.",
+     "O app do Gemini no celular ou o site [gemini.google.com](https://gemini.google.com) no computador.",
+     "A configuração **Manter Atividade** do Gemini ativada. Sem ela, o Gemini não se conecta ao Workspace.",
+     "Para usar o Gmail: os **recursos inteligentes** ligados nas configurações do Gmail.",
+     "Em conta de trabalho ou escola: o administrador precisa ter liberado a conexão de apps."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: conectar o Gemini ao Google Workspace"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra uma conversa nova, digite **@** e escolha o serviço, por exemplo **Gmail**. Se o Google Workspace ainda não estiver conectado, o Gemini mostra a opção de conectar. É só seguir as instruções da tela. Para conferir ou desligar depois, vá nas configurações de **Apps conectados**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com essa conexão, o Gemini resume e encontra informações no **Gmail**, **Docs** e **Drive**, cria e gerencia eventos na **Google Agenda**, adiciona e edita atividades no **Google Tarefas** e cria e acessa notas e listas no **Google Keep**. Tudo dentro da sua própria conta."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Mencione o serviço em cada conversa nova",
+    "texto": "Se o Gemini não usar o Gmail ou a Agenda, escreva o nome do serviço no pedido, como **@Gmail** ou **@Google Agenda**. Em cada conversa nova você menciona de novo. Nas perguntas seguintes da mesma conversa não precisa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: o caçador de boletos (Gmail + Agenda)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse é o que salvou a minha semana. Abra uma conversa nova e cole:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando 1: caçador de boletos e eventos",
+    "linguagem": "texto",
+    "conteudo": "@Gmail Varra meus e-mails dos últimos 15 dias em busca de faturas, boletos, assinaturas e eventos importantes. Extraia o nome, o valor e a data, e crie um lembrete na minha @Google Agenda e no @Google Tarefas um dia antes de cada vencimento."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meu teste ele filtrou a bagunça, montou um resumo com nome, valor e data e pediu minha confirmação antes de agendar. Leia a lista com calma antes de confirmar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Boleto que só está no anexo",
+    "texto": "Pela ajuda oficial, o Gemini **não acessa anexos** do Gmail. Ele lê o texto do e-mail. Se o valor ou o vencimento só aparecem no PDF anexado, o lembrete pode sair sem valor ou com dado errado. Confira."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: foto de papel vira Agenda ou planilha"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Calendário impresso da escola, escala de trabalho, horário de remédio, cupom fiscal. Tire uma foto, envie no chat do Gemini e cole o comando:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando 2: foto vira Agenda ou planilha",
+    "linguagem": "texto",
+    "conteudo": "Extraia todas as datas, horários e informações desta imagem e crie os eventos correspondentes na minha @Google Agenda (ou monte uma tabela organizada pronta para exportar ao Google Planilhas)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando ele responde com uma tabela, aparece no canto de baixo da tabela o botão **Exportar para: Planilhas Google**. Ele salva a tabela como uma planilha nova no seu Drive. Confira as datas com a foto, porque a IA pode ler um número errado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: a secretária das 8h da manhã"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em vez de abrir três abas logo cedo, peça um resumo do dia:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando 3: resumo do dia",
+    "linguagem": "texto",
+    "conteudo": "Olhe meus e-mails não lidos mais importantes de hoje no @Gmail, cruze com os meus compromissos da @Google Agenda e monte o meu plano do dia em 3 prioridades claras."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se a sua conta já tiver o recurso de **programações** do Gemini, dá para pedir que ele repita esse resumo sozinho, num dia e horário fixos. Esse recurso está chegando aos poucos nas contas pessoais, então pode ainda não aparecer para você. Ele aceita até 10 programações ativas ao mesmo tempo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: notas do Keep viram lista no Tarefas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para quem anota tudo solto no Google Keep:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando 4: Keep vira lista no Tarefas",
+    "linguagem": "texto",
+    "conteudo": "@Google Keep Junte minhas anotações recentes e organize tudo em uma lista prática por categoria lá no meu @Google Tarefas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo eu também mostro outra ideia: juntar as notas da semana numa lista de compras separada por corredor do mercado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: o detetive do Google Drive"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esqueceu onde salvou um contrato, uma garantia ou um comprovante? Troque **[ASSUNTO]** pelo que você procura:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando 5: detetive do Drive",
+    "linguagem": "texto",
+    "conteudo": "@Google Drive Encontre o documento ou comprovante sobre [ASSUNTO], me diga o valor e a data principais e me entregue o link direto do arquivo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele responde e mostra de onde tirou a informação. Pela ajuda oficial, o Gemini não lê imagens e vídeos do Drive. Então um comprovante que é só uma foto pode não ser encontrado pelo conteúdo. Ele também não cria pastas nem move arquivos."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompts do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Todos juntos, para copiar de uma vez."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "1. Caçador de boletos e eventos (Gmail > Agenda e Tarefas)",
+    "linguagem": "texto",
+    "conteudo": "@Gmail Varra meus e-mails dos últimos 15 dias em busca de faturas, boletos, assinaturas e eventos importantes. Extraia o nome, o valor e a data, e crie um lembrete na minha @Google Agenda e no @Google Tarefas um dia antes de cada vencimento."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "1. Versão do Short",
+    "linguagem": "texto",
+    "conteudo": "@Gmail Varra meus e-mails dos últimos 15 dias procurando faturas, boletos, cobranças e eventos importantes. Liste o nome, o valor e a data, e crie um lembrete na minha @Google Agenda um dia antes de cada vencimento."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "2. Foto de papel ou cupom vira Agenda ou planilha (envie a foto antes)",
+    "linguagem": "texto",
+    "conteudo": "Extraia todas as datas, horários e informações desta imagem e crie os eventos correspondentes na minha @Google Agenda (ou monte uma tabela organizada pronta para exportar ao Google Planilhas)."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "3. Secretária das 8h da manhã",
+    "linguagem": "texto",
+    "conteudo": "Olhe meus e-mails não lidos mais importantes de hoje no @Gmail, cruze com os meus compromissos da @Google Agenda e monte o meu plano do dia em 3 prioridades claras."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "3. Para repetir sozinho (se a sua conta tiver programações)",
+    "linguagem": "texto",
+    "conteudo": "Repita esse resumo automaticamente toda segunda-feira às 8h da manhã."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "4. Notas do Keep viram lista no Tarefas",
+    "linguagem": "texto",
+    "conteudo": "@Google Keep Junte minhas anotações recentes e organize tudo em uma lista prática por categoria lá no meu @Google Tarefas."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "4. Variação: lista de compras por corredor",
+    "linguagem": "texto",
+    "conteudo": "@Google Keep Junte minhas notas da semana e transforme em uma lista de compras separada por corredor do mercado."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "5. Detetive de arquivos no Drive",
+    "linguagem": "texto",
+    "conteudo": "@Google Drive Encontre o documento ou comprovante sobre [ASSUNTO], me diga o valor e a data principais e me entregue o link direto do arquivo."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "5. Exemplo de pergunta em português normal",
+    "linguagem": "texto",
+    "conteudo": "@Google Drive Qual é o valor e a data do contrato que salvei ano passado?"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira antes de confiar",
+    "texto": "A própria ajuda do Google avisa que o Gemini pode ter alucinações ou trazer informação desatualizada, como um e-mail antigo no lugar do mais recente. Olhe as fontes que ele lista no fim da resposta antes de pagar um boleto ou marcar um compromisso."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gostou de colocar o Gemini para trabalhar? Veja também [como criar assistentes de IA (Gems) no Gemini](https://laisraniele.com.br/artigo/como-criar-gems-gemini-automatizar-vendas-atendimento/) e [como compartilhar o Google Agenda com a equipe](https://laisraniele.com.br/artigo/como-compartilhar-google-agenda-com-equipe/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Fontes oficiais"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "[Conectar o app Google Workspace aos apps do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/15229592?hl=pt-BR)",
+     "[Disponibilidade e requisitos dos apps conectados no Gemini (Ajuda do Gemini)](https://support.google.com/gemini/table/17434654?hl=pt-BR)",
+     "[Exportar respostas do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14184041?hl=pt-BR&co=GENIE.Platform%3DDesktop)"
+    ]
+   }
+  ]
+ },
+ {
   "slug": "como-fazer-video-de-boneco-palito-com-ia-gratis",
   "cat": "IA & Google",
   "data": "2026-12-12",
@@ -978,6 +4546,20 @@
    },
    {
     "tipo": "subtitulo",
+    "texto": "Fórmula do vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo, o código do produto vai na célula G3 e a tabela fica de A2 até D8, com o preço na quarta coluna. O último argumento 0 faz o mesmo que FALSO: só aceita o código exato."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Fórmula usada no vídeo",
+    "linguagem": "text",
+    "conteudo": "=PROCV(G3; A2:D8; 4; 0)"
+   },
+   {
+    "tipo": "subtitulo",
     "texto": "Como resolver os erros mais comuns"
    },
    {
@@ -1014,7 +4596,8 @@
     "titulo": "Fonte oficial",
     "texto": "Conferi na [ajuda do Google sobre a função PROCV](https://support.google.com/docs/answer/3093318?hl=pt-BR)."
    }
-  ]
+  ],
+  "atualizado": "2026-12-12"
  },
  {
   "slug": "email-com-dominio-proprio-google-workspace",
