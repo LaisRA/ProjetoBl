@@ -1,5 +1,365 @@
 [
  {
+  "slug": "como-fazer-video-de-boneco-palito-com-ia-gratis",
+  "cat": "IA & Google",
+  "data": "2026-12-12",
+  "min": 8,
+  "titulo": "Como fazer vídeo de boneco palito com IA grátis (passo a passo 2026)",
+  "tituloSeo": "Vídeo de boneco palito com IA grátis: passo a passo",
+  "resumo": "Quem está crescendo com vídeos de boneco palito (stickman), quanto pode render e o passo a passo completo com Gemini, Google Flow, AI Studio e Google Vids, com todos os prompts para copiar.",
+  "descricaoSeo": "Aprenda a fazer vídeo de boneco palito (stickman) com IA grátis usando Gemini, Google Flow e Google Vids. Prompts para copiar, limites grátis e ganhos.",
+  "palavras": [
+   "boneco palito com ia",
+   "vídeo de boneco palito",
+   "homem palito",
+   "stickman com ia",
+   "stickman animation",
+   "google flow",
+   "gemini",
+   "google vids",
+   "canal dark",
+   "quanto ganha canal de boneco palito"
+  ],
+  "respostaCurta": "Escolha o tema no **Google Trends**, peça ao **Gemini** um roteiro em cenas de 4 a 6 segundos e crie um boneco palito sem rosto como imagem-âncora. Gere as cenas com esse mesmo boneco, anime as de ação no **Google Flow** (5 clipes grátis por dia), faça a voz no **Google AI Studio** e monte no **Google Vids**. Tudo grátis.",
+  "faq": [
+   {
+    "pergunta": "Dá para fazer vídeo de boneco palito com IA de graça?",
+    "resposta": "Sim. Gemini, Google Flow, Google AI Studio e Google Vids têm versão gratuita. O limite que mais pesa é o do Flow: 50 créditos por dia, o que dá 5 clipes do Veo 3.1 Lite por dia. O resto do vídeo pode usar imagens que trocam a cada 3 ou 4 segundos."
+   },
+   {
+    "pergunta": "Quanto ganha um canal de boneco palito?",
+    "resposta": "Depende muito do canal. O Social Blade estima entre US$ 1,5 mil e US$ 24 mil por mês para o The Paint Explainer, mas isso é um chute: o valor real só aparece no YouTube Studio do dono. Antes de ganhar, o canal precisa de 1.000 inscritos e 4.000 horas assistidas em 12 meses, ou 10 milhões de visualizações em Shorts em 90 dias."
+   },
+   {
+    "pergunta": "O YouTube paga vídeo feito com IA?",
+    "resposta": "Paga, desde que não seja conteúdo repetido, feito em massa com o mesmo molde. A IA pode ajudar a contar uma história sua, com um personagem seu, desde que cada vídeo tenha uma ideia diferente."
+   },
+   {
+    "pergunta": "Como deixar o boneco igual em todas as cenas?",
+    "resposta": "Crie uma imagem-âncora do personagem e envie essa imagem junto em todos os pedidos, repetindo a mesma descrição. Uma cartela com o boneco em 6 poses ajuda ainda mais."
+   },
+   {
+    "pergunta": "Por que não aparece a opção de 4 segundos no Google Flow?",
+    "resposta": "No Veo 3.1 Lite a duração (4, 6 ou 8 segundos) fica nas configurações da caixa do pedido, para vídeos criados a partir de texto ou de imagem. No modo ingredientes ele só faz 8 segundos. O Omni Flash permite de 3 a 10 segundos."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Vídeo de **boneco palito** (o famoso **stickman**, ou homem palito) está entre os estilos que mais crescem no YouTube e no Shorts. Neste post está tudo o que eu mostro no vídeo: quem está crescendo com isso, quanto pode render de verdade e o **passo a passo completo**, só com ferramentas grátis do Google, com **todos os pedidos (prompts) para copiar**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Você não precisa desenhar, aparecer nem saber editar. O que você precisa é de uma ideia diferente em cada vídeo, e eu explico o porquê mais abaixo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por que o boneco palito está em alta"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Procure **boneco palito** ou **stickman** no YouTube e repare no que os vídeos em alta têm em comum: curiosidade, psicologia, história e \"e se acontecesse tal coisa\". Todos usam **um personagem simples que se repete**, uma **pergunta forte no título** e **cenas que mudam a cada poucos segundos**. É isso que segura quem assiste."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Quanto ganha um canal de boneco palito"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para ver números de verdade eu uso o **Social Blade**, um site grátis que mostra o crescimento de qualquer canal. Os números que aparecem no vídeo (conferidos em dezembro de 2026):"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**The Paint Explainer:** mais de **2 milhões de inscritos** e mais de **3 milhões de visualizações** em duas semanas.",
+     "**Ganho estimado:** entre **US$ 1,5 mil e US$ 24 mil por mês**, segundo o Social Blade.",
+     "**Alan Becker**, a grande referência de animação de palitinho feita à mão: mais de **34 milhões de inscritos**.",
+     "Outro canal de palitinho, com **158 mil inscritos**, faz hoje cerca de **100 visualizações por dia**. Inscrito parado não paga nada."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Isso é estimativa, não promessa",
+    "texto": "Repare no tamanho da faixa. Ninguém de fora sabe quanto o anúncio paga para um canal: o valor real só aparece no **YouTube Studio** do dono. Nenhum número deste post é promessa de ganho."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para fazer a conta do seu canal: o YouTube paga por cada mil visualizações com anúncio, e esse valor muda com o assunto, o país de quem assiste e a época do ano. Exemplo: **100 mil visualizações** num mês pagando **R$ 5 a cada mil** dão **R$ 500**. É só um exemplo. O que paga é vídeo novo que as pessoas assistem até o fim."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que o YouTube exige para pagar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes do primeiro centavo, o canal precisa entrar no **Programa de Parcerias do YouTube**:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**1.000 inscritos**, e",
+     "**4.000 horas assistidas** nos últimos 12 meses, **ou** **10 milhões de visualizações em Shorts** em 90 dias."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E tem uma regra que derruba muito canal de IA: o YouTube **não paga conteúdo repetido, feito em massa com o mesmo molde**. O que ele aceita é a IA ajudando você a contar **uma história sua, com um personagem seu**. Por isso o segredo não é a ferramenta, é cada vídeo ter uma ideia diferente."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As 5 ferramentas grátis do Google"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Google Trends:** para escolher o tema.",
+     "**Gemini:** para escrever o roteiro e criar o boneco e as cenas.",
+     "**Google Flow:** para dar movimento às cenas.",
+     "**Google AI Studio:** para a narração com a voz do Gemini.",
+     "**Google Vids:** para montar o vídeo e mandar para o YouTube."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: escolha o tema no Google Trends"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o Google Trends e compare duas ou três ideias de uma vez. No vídeo eu comparei **procrastinação**, **ansiedade** e **como juntar dinheiro**, no Brasil, nos últimos 12 meses. A linha mais alta é a que mais gente procura, e as **pesquisas relacionadas** viram ideia para os próximos vídeos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer ir mais fundo? Veja o post [Google Trends: como usar para descobrir o que as pessoas procuram](https://laisraniele.com.br/artigo/google-trends-como-usar-descobrir-o-que-as-pessoas-procuram/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: o roteiro em microcenas no Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o **gemini.google.com** e peça o roteiro dividido em **cenas de 4 a 6 segundos**, com uma ação só do boneco em cada cena. Cena curta segura a atenção e ainda ajuda a IA a não deformar o personagem. Cole este pedido e troque o tema:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do roteiro (Gemini)",
+    "linguagem": "prompt",
+    "conteudo": "Crie o roteiro de um vídeo curto de boneco palito sobre [procrastinação], em português do Brasil, com uma pergunta forte no começo e uma virada no fim. Divida em cenas de 4 a 6 segundos. Para cada cena, escreva: a ação do boneco (uma ação só), o cenário, a frase da narração e o efeito sonoro. No fim, junte toda a narração num parágrafo único, pronto para virar voz."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: crie o boneco que se repete"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O personagem aparece em todas as cenas, então precisa sair igual sempre. Ainda no Gemini, peça um boneco palito 3D **sem rosto**: quem mostra a emoção é o corpo. Eu coloquei uma pulseira na cor do meu canal para ele ter uma marca. Baixe a imagem que você gostar: ela é a sua **imagem-âncora**, e vai junto em todos os pedidos daqui para frente."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do personagem (imagem-âncora)",
+    "linguagem": "prompt",
+    "conteudo": "Minimalist 3D stickman figure in matte charcoal gray, perfectly smooth round head with no face, sleek tubular arms and legs, simple expressive hands, a thin glowing raspberry pink bracelet on the right wrist, standing in a neutral pose, clean dark studio, soft rim light, soft shadow on the floor, high contrast, clay render style, no text."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Por que o pedido está em inglês?",
+    "texto": "Os geradores de imagem costumam seguir descrições visuais detalhadas com mais precisão em inglês. Troque só a cor da pulseira pela cor do seu canal."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: as cenas com o mesmo boneco"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Envie a imagem-âncora para o Gemini e peça **uma cena de cada vez**, sempre repetindo a descrição do boneco. Escolha o formato: em pé (**9:16**) para Shorts, deitado (**16:9**) para vídeo longo. Saiu com rosto, com braço a mais ou com o fundo cheio de coisa? Descarte e peça de novo, é mais rápido do que consertar."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de cena (envie a imagem-âncora junto)",
+    "linguagem": "prompt",
+    "conteudo": "Use exactly the same stickman from the reference image: same charcoal color, same smooth faceless head, same raspberry bracelet. He is [pushing a giant gray cube with effort], dark minimal studio, soft shadow on the floor, cinematic light, no text. Format [9:16 for Shorts / 16:9 for long videos]."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4 extra: a cartela de poses"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma dica que economiza muito tempo: antes das cenas, peça ao Gemini uma **cartela com o mesmo boneco em 6 poses**, sempre enviando a imagem-âncora junto. Salve cada pose com um nome. Quando o roteiro pedir uma emoção, o boneco já está pronto e continua igual em todo o vídeo. E isso é só imagem do Gemini, sem gastar créditos do Flow."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Feliz:** braços abertos.",
+     "**Triste:** ombros caídos e cabeça baixa.",
+     "**Pensativo:** mão no queixo.",
+     "**Assustado:** mãos na cabeça.",
+     "**Cansado:** sentado no chão.",
+     "**Comemorando:** braços para cima."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido da cartela de poses (envie a imagem-âncora junto)",
+    "linguagem": "prompt",
+    "conteudo": "Use exactly the same stickman from the reference image: same charcoal color, same smooth faceless head, same raspberry bracelet. Create a character sheet with 6 poses side by side on a clean dark background: 1) happy with arms wide open, 2) sad with drooping shoulders and head down, 3) thoughtful with a hand on the chin, 4) scared with both hands on the head, 5) tired sitting on the floor, 6) celebrating with both arms up. Same lighting and same size in every pose, no text."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 5: o movimento no Google Flow"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o **Google Flow** e crie o vídeo **a partir de uma imagem** (frames para vídeo). Envie a cena e escreva **uma ação curta por clipe**, que é o que deixa o movimento limpo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de movimento (Google Flow)",
+    "linguagem": "prompt",
+    "conteudo": "The stickman pushes the giant cube with all his strength, the cube barely moves, slow camera push in, smooth motion, same character, no text."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os limites grátis, conferidos na ajuda oficial do Google em 12/12/2026:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Sem assinatura você recebe **50 créditos do Flow por dia**. Eles não acumulam, e a contagem do dia começa na sua primeira geração.",
+     "O **Veo 3.1 Lite** gasta **10 créditos por clipe**, em 720p. Ou seja: **5 clipes por dia**, de graça.",
+     "No Lite dá para escolher **4, 6 ou 8 segundos** quando você cria a partir de texto ou de imagem (frames). No modo **ingredientes**, ele só faz **8 segundos**.",
+     "O **Omni Flash** faz de **3 a 10 segundos** e cobra por segundo. Em **360p** é 1 crédito por segundo, então um teste de 4 segundos gasta só 4 créditos."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Não achou a opção de 4 segundos?",
+    "texto": "A duração fica nas **configurações da caixa do pedido** no Flow, junto com o modelo e a resolução. Se você estiver no modo ingredientes (com imagem de referência), o Veo 3.1 Lite fica travado em 8 segundos. Mude para criar a partir de frames, ou use o Omni Flash para testar barato. O Google avisa que os limites podem mudar a qualquer momento: confira sempre na tela."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Quando o clipe sai errado no Flow"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os 3 problemas que mais aparecem, e como corrigir:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**O boneco ganha rosto ou muda de cor:** repita no pedido que é o mesmo personagem da imagem, sem rosto (\"same character, faceless\").",
+     "**O movimento sai exagerado, com o braço entortando:** peça uma ação menor e a câmera parada.",
+     "**O cenário muda no meio do clipe:** comece com um fundo simples, porque fundo cheio de coisa confunde a IA."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cada tentativa gasta crédito, então teste primeiro com o clipe mais curto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Vídeo longo com os créditos grátis"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cinco clipes por dia não fecham dez minutos. O que muitos canais grandes fazem é **misturar**: os momentos de ação viram clipe animado, e no resto as imagens das cenas vão trocando **a cada 3 ou 4 segundos**. Com narração boa e corte rápido, quem assiste nem sente falta. O Short, que é curtinho, dá para fazer inteiro animado em um dia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outro jeito de economizar créditos está no post [vídeos no Google Flow com 0 créditos](https://laisraniele.com.br/artigo/google-flow-videos-zero-creditos-antigravity/)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Uma rotina de 4 dias com os limites grátis"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Dia 1:** escolha o tema, faça o roteiro e todas as imagens no Gemini.",
+     "**Dia 2:** use os créditos do Flow para animar as cenas de ação (5 clipes).",
+     "**Dia 3:** anime mais 5 cenas no Flow.",
+     "**Dia 4:** gere a voz, monte no Vids e tire um Short com as mesmas cenas, que chama gente para o vídeo longo."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 6: a narração no Google AI Studio"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No **Google AI Studio** tem a geração de fala do Gemini, que fala português muito bem. Cole a narração inteira que o Gemini juntou, escolha uma voz (no vídeo eu usei a **Sulafat**) e, se quiser, escreva antes como ela deve falar. Ouça, ajuste e baixe o áudio. A narração separada facilita acertar o tempo na montagem."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Instrução de voz (antes da narração)",
+    "linguagem": "prompt",
+    "conteudo": "Leia em português do Brasil, com voz animada e clara, num ritmo um pouco rápido, como quem conta uma curiosidade para um amigo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 7: a montagem no Google Vids"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O **Google Vids** tem versão gratuita para conta pessoal do Google. Crie um vídeo em branco, coloque os clipes e as imagens na ordem do roteiro e a narração por baixo:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Corte seco** entre as cenas, sem transição longa.",
+     "Coloque **legendas**, porque muita gente assiste sem som.",
+     "Quando estiver pronto, o Vids manda direto para o YouTube, e o vídeo chega como **privado**, para você revisar antes de publicar."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Título, thumb e anúncios no meio do vídeo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Título:** use a palavra que você viu no Trends, logo no começo.",
+     "**Thumb:** o boneco grande e no máximo 4 palavras.",
+     "**Duração:** pela ajuda oficial do YouTube, vídeo **monetizado** com **8 minutos ou mais** pode ter anúncios no meio, e não só no começo. A opção só aparece em canal monetizado, no YouTube Studio."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se o seu tema rende, vale passar de 8 minutos com conteúdo de verdade. Nunca com enrolação, porque vídeo enrolado faz as pessoas saírem antes do fim, e isso pesa mais."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3 cuidados para não perder a monetização"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Não copie o vídeo de outro canal trocando só a voz.** É exatamente isso que o YouTube não paga.",
+     "**Não peça texto dentro da imagem.** As letras saem tortas. O texto entra na montagem, nas legendas.",
+     "**Constância com variedade.** O mesmo personagem e o mesmo estilo, mas cada vídeo com uma história nova."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Fontes oficiais",
+    "texto": "Conferi os limites e regras na ajuda do Google: [créditos do Google Flow](https://support.google.com/labs/answer/16526234), [modelos do Flow](https://support.google.com/flow/answer/16352836), [anúncios no meio do vídeo](https://support.google.com/youtube/answer/6175006?hl=pt-BR) e [Programa de Parcerias do YouTube](https://support.google.com/youtube/answer/72851?hl=pt-BR)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Me conta nos comentários do vídeo qual vai ser o tema do seu primeiro vídeo de boneco palito!"
+   }
+  ]
+ },
+ {
   "slug": "alias-de-email-google-workspace-gmail",
   "cat": "Google Workspace",
   "data": "2026-12-11",
