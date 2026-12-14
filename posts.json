@@ -1,5 +1,291 @@
 [
  {
+  "slug": "google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos",
+  "cat": "IA & Google",
+  "data": "2026-12-14",
+  "min": 12,
+  "titulo": "Google AI Pro vale a pena? Para que usar o Google Antigravity, do zero, com 3 projetos e os pedidos para copiar",
+  "tituloSeo": "Google AI Pro vale a pena? Antigravity do zero",
+  "descricaoSeo": "Para que usar o Google AI Pro no Antigravity: configurações seguras, dicas de cota, 3 projetos com os pedidos para copiar, ideias de renda e dúvidas.",
+  "resumo": "O passo a passo escrito da aula 1 da série Google Antigravity: as configurações do vídeo, como pedir bem, como fazer a cota render no grátis e no Pro e os pedidos dos 3 projetos (site, agente que navega e skill de edição de vídeo) prontos para copiar.",
+  "tituloVideo": "Google AI Pro Vale a Pena? Para Que Usar o Google Antigravity (do Zero + 3 Projetos que Viram Renda)",
+  "palavras": [
+   "Google AI Pro vale a pena",
+   "para que usar o Google AI Pro",
+   "Google Antigravity",
+   "Antigravity do zero",
+   "criar site com IA",
+   "skill de edição de vídeo",
+   "cota do Antigravity",
+   "renda extra com IA"
+  ],
+  "respostaCurta": "Vale a pena se você vai usar o agente com frequência. No **Google Antigravity**, o **Google AI Pro** renova a cota a cada **5 horas** (até um limite semanal), libera modelos mais fortes, como o **Gemini 4 Neon** e o **Carbon**, e traz os modelos do Claude. No plano grátis, a cota renova **uma vez por semana** e o modelo é o **Gemini 4 Hydrogen**. Comece no grátis; se esbarrar na cota toda semana ou quiser usar para trabalho, o Pro faz sentido.",
+  "faq": [
+   {
+    "pergunta": "Quanto custa o Google AI Pro no Brasil?",
+    "resposta": "Na página oficial do Google, conferida em 14/12/2026, o Google AI Pro aparece por R$ 96,99 por mês, com 5 TB de armazenamento. Confira o preço atual antes de assinar, porque ele pode mudar."
+   },
+   {
+    "pergunta": "Dá para usar o Antigravity de graça?",
+    "resposta": "Dá. O plano grátis usa o Gemini 4 Hydrogen e a cota renova uma vez por semana. É preciso ser maior de 18 anos e entrar com uma conta pessoal do Google."
+   },
+   {
+    "pergunta": "No período de teste do Google AI Pro eu tenho tudo?",
+    "resposta": "Não. Pela página de planos do Antigravity, no teste a cota pode ser menor e vêm menos modelos: os do Claude ficam de fora, e o Neon e o Carbon só aparecem em alguns aparelhos."
+   },
+   {
+    "pergunta": "Conta de trabalho ou de escola funciona?",
+    "resposta": "Entra, mas só com a cota inicial. Pela documentação do Antigravity, os planos do Google Workspace não incluem os limites maiores do Pro e do Ultra. Para eles, use uma conta pessoal."
+   },
+   {
+    "pergunta": "Preciso saber programar?",
+    "resposta": "Não. Os três projetos do vídeo foram feitos só com pedidos em português. Escolha o perfil Knowledge Work no primeiro acesso e deixe a permissão em Request Review."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Pensando em assinar o **Google AI Pro** e sem saber se vai usar de verdade? Nesta aula, do zero, eu mostro o **Google Antigravity** com três projetos reais feitos na tela, sem programar: o site de um salão, um agente que entra num site de notícias e resume as manchetes, e uma skill que transforma uma gravação em vídeo vertical para Reels e Shorts."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui estão, por escrito, as configurações do vídeo e todos os pedidos para copiar. Esta é a **aula 1 da série Google Antigravity**: deixe a sua dúvida nos comentários do vídeo, porque as mais pedidas viram as próximas aulas."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravado no Google AI Pro, com o app versão 2.40 no Windows, em dezembro de 2026. O salão, os nomes e os preços dos exemplos são inventados. Nunca coloque senha, número de cartão ou documento de verdade num pedido."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Quem pode usar e o que o Google AI Pro muda"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Antigravity é para maiores de 18 anos, com conta pessoal do Google. No **plano grátis**, o modelo é o Gemini 4 Hydrogen e a cota renova uma vez por semana. No **Google AI Pro**, que é o que eu uso no vídeo, mudam três coisas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "A cota renova a cada **5 horas**, até um limite semanal.",
+     "Aparecem modelos mais fortes: **Gemini 4 Neon**, **Carbon**, **Orchestrator** e os modelos do Claude (Sonnet e Opus).",
+     "Fora do Antigravity, o plano traz o Gemini no Docs, nas Planilhas e no Drive e 5 TB de armazenamento."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Brasil, o Google AI Pro aparece por **R$ 96,99 por mês** na [página oficial de planos do Google](https://gemini.google/br/subscriptions/), conferida em 14/12/2026. No período de teste, a cota pode ser menor e alguns modelos não vêm. Minha dica: comece no grátis e assine se você esbarrar na cota toda semana."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As configurações do vídeo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Perfil:** Knowledge Work, para quem não programa. Para trocar: **Configurações > General > Interface Layout**.",
+     "**Permissões:** em **Permission Preset**, deixe **Request Review**. Assim ele pede licença antes de cada comando. Evite o Turbo no começo.",
+     "**Indicador de cota:** **Configurações > Appearance > Advanced Settings**, ative **Context and quota indicator**.",
+     "**Só no Pro e no Ultra:** em **Models**, deixe **AI credit overages** desligado, para ele esperar a cota voltar em vez de gastar créditos pagos.",
+     "**Para gravar a tela:** em **Account**, ligue **Hide name and email**."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O manual da pasta (AGENTS.md)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Crie uma pasta só para os testes, por exemplo **Projetos Antigravity** dentro de Documentos. Nunca escolha a pasta Documentos inteira. Dentro dela, um arquivo chamado `AGENTS.md` com as regras que o agente lê em toda conversa. O meu tem estas quatro linhas:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "AGENTS.md",
+    "linguagem": "texto",
+    "conteudo": "Responda sempre em português do Brasil.\nExplique cada passo de um jeito simples.\nAntes de apagar ou mover qualquer arquivo, me pergunte.\nNão instale nada sem me avisar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pedir bem: as 4 partes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A documentação oficial do Antigravity divide um bom pedido em quatro partes: **o que você quer**, **o que ele pode usar**, **o que ele não pode fazer** e **como saber que ficou pronto**. Em pedido grande, comece com `/plan` para ele mostrar o plano antes de mexer em qualquer arquivo. Use `@` para apontar o arquivo certo e **Stop** se mudar de ideia no meio."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Projeto 1: um site para um negócio"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em cima da caixa de mensagem, escolha **New Project**, adicione a pasta `site-duda-nails` e mande este pedido:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do site",
+    "linguagem": "prompt",
+    "conteudo": "/plan Crie um site de uma página para o Espaço Duda Nails, um salão de manicure em Curitiba. Coloque o nome no topo, os serviços com preço (pé e mão R$ 50, esmaltação em gel R$ 70, alongamento em gel R$ 120), o horário de terça a sábado, das 9h às 19h, um botão grande para chamar no WhatsApp e cores rosa claro e dourado. Não invente endereço. No fim, abra o site no navegador e confira como ele fica na tela de um celular."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele devolve um plano. Para corrigir, selecione um trecho, clique em **Add Comment** e escreva. O meu comentário foi o número de exemplo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comentário no plano",
+    "linguagem": "prompt",
+    "conteudo": "Use o WhatsApp de exemplo (41) 90000-0000."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com o site pronto, peça as mudanças **uma de cada vez**, para saber o que deu certo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Mudanças, uma por mensagem",
+    "linguagem": "prompt",
+    "conteudo": "Adicione uma seção com três depoimentos de clientes, com nomes inventados.\n\nTroque o dourado por lilás e deixe o botão do WhatsApp fixo no canto da tela."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meu teste, ele também inventou descrições para os serviços, então confira tudo antes de mostrar para um cliente. O site fica em arquivos na sua pasta: abra o `index.html` com dois cliques. Para ele ter endereço na internet, falta a hospedagem."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Projeto 2: o agente que navega por você"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do resumo de notícias",
+    "linguagem": "prompt",
+    "conteudo": "Abra o Google Notícias em português, entre na seção de tecnologia, pegue as cinco principais manchetes de hoje e me entregue um resumo de duas linhas de cada uma, com o link."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Request Review ele pede licença para cada site. Negue o que você não conhece. No meu teste, levou uns 20 minutos com as aprovações e duas manchetes não eram de tecnologia, então confira. Não deixe o agente preencher formulário com seus dados nem fazer compra."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Projeto 3: skill de edição de vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A skill usa o **FFmpeg**, um programa gratuito de edição de vídeo. Se você não tem, instale pelo terminal:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Instalar e conferir o FFmpeg",
+    "linguagem": "terminal",
+    "conteudo": "# Windows (PowerShell)\nwinget install Gyan.FFmpeg\n\n# Mac (com Homebrew)\nbrew install ffmpeg\n\n# Conferir (feche e abra o terminal antes)\nffmpeg -version"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se aparecer uma pergunta sobre termos, leia antes de confirmar. Se o Antigravity estava aberto, feche e abra de novo. Agora, peça a skill:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Criar a skill",
+    "linguagem": "prompt",
+    "conteudo": "Crie uma skill chamada editar-video na pasta .agents/skills deste projeto. Ela deve usar o FFmpeg para cortar um trecho, criar uma versão vertical 9:16 para Reels e Shorts, diminuir o arquivo para mandar no WhatsApp e salvar uma imagem para capa. Sempre salve um arquivo novo e nunca mexa no original. Se o FFmpeg não estiver instalado, me pergunte antes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para usar, abra uma **conversa nova no mesmo projeto**. No meu teste, a skill não apareceu na lista do `/`, então pedi pelo nome:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Usar a skill",
+    "linguagem": "prompt",
+    "conteudo": "Use a skill editar-video, pegue o vídeo gravacao-site, corte do segundo 5 ao 35, faça a versão vertical para Reels e salve uma capa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O vertical cortou as laterais do site, então eu pedi a correção abaixo e a versão nova saiu certa, num arquivo separado:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Corrigir o corte do vertical",
+    "linguagem": "prompt",
+    "conteudo": "Mostre a tela inteira do site, com o fundo desfocado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para a skill valer em **todos os projetos**, mova a pasta `editar-video` para `.gemini/config/skills`, dentro da sua pasta de usuário. Depois, numa conversa nova, digite `/editar` e ela aparece na lista."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado com skills de outras pessoas",
+    "texto": "Uma skill pode rodar comandos no seu computador. Antes de instalar uma que você não fez, abra o `SKILL.md` e os scripts, e só instale de quem você confia."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como fazer a cota render, no grátis e no Pro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A cota conta o trabalho que o agente faz, não o número de mensagens. Dicas que valem para qualquer plano:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Pedido claro e completo. Pedido vago vira cinco mensagens de correção.",
+     "Um pedido de cada vez.",
+     "Corrija o plano com **Add Comment**, sem reescrever tudo.",
+     "Tarefa nova, conversa nova.",
+     "Aponte o arquivo certo com `@`.",
+     "O que você repete sempre vai no `AGENTS.md`."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**No grátis**, que renova uma vez por semana, guarde a cota para o projeto que importa e use raciocínio médio ou baixo. **No Pro**, que renova a cada 5 horas com limite semanal, espalhe os projetos grandes pela semana, use o **Hydrogen** nas tarefas simples e deixe o Neon e o Carbon para as difíceis. Modelos do mesmo grupo dividem a mesma cota. O que sobrou aparece em **Configurações > Models**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para ter uma ideia: os três projetos juntos gastaram **8% do limite de 5 horas** e **3% do limite da semana** no meu Pro."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Três ideias de renda com o Antigravity"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Site de uma página para pequeno negócio**, cobrando pela entrega e pela manutenção. Combine antes quem paga a hospedagem e o domínio.",
+     "**Pesquisa e resumo sob encomenda**, como concorrência, fornecedores ou editais, entregues num documento.",
+     "**Edição em série para redes sociais**, com uma skill como a do projeto 3."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É um ponto de partida, sem promessa de valor. Comece com quem você conhece, confira tudo antes de entregar e peça autorização antes de usar foto, logo ou dados do cliente."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cinco dúvidas de quem está começando"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Conta não elegível:** confira se entrou com a conta pessoal certa, de maior de 18 anos. Conta de trabalho ou de escola só recebe a cota inicial.",
+     "**Lista de modelos vazia:** clique em **Refresh** ou feche e abra o app.",
+     "**Modelo travado:** quase sempre é o plano. Alguns modelos são só do Pro ou do Ultra.",
+     "**Agente parado:** ele está esperando você aprovar. Procure o **Review** ou o **Proceed**.",
+     "**Cota acabou:** no Pro ela volta a cada 5 horas, mas quem bate o limite semanal pode esperar dias."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Sua dúvida não está aqui? Deixe nos comentários do vídeo, porque ela pode virar a próxima aula da série."
+   }
+  ]
+ },
+ {
   "slug": "10-dicas-google-planilhas-dica-de-planilha",
   "cat": "Google Workspace",
   "data": "2026-12-12",
