@@ -1,5 +1,328 @@
 [
  {
+  "slug": "excel-basico-ao-intermediario-com-ia-formulas-do-dia-a-dia",
+  "cat": "Gestão Financeira",
+  "data": "2026-12-15",
+  "min": 14,
+  "titulo": "Excel do básico ao intermediário com IA: fórmulas explicadas, exemplos do dia a dia e o teste das fórmulas do Gemini",
+  "tituloSeo": "Excel do básico ao intermediário com IA: aula completa",
+  "descricaoSeo": "Aprenda Excel do zero: SOMA, SE, SOMASE, PROCV, PROCX, tabela dinâmica e gráfico. Veja também como pedir fórmulas à IA e conferir a resposta.",
+  "resumo": "Um aulão de Excel em português, do básico ao intermediário, montando uma planilha de serviços do zero até o painel. No fim, eu testo fórmulas pedidas ao Gemini e mostro por que uma delas deu zero.",
+  "tituloVideo": "Excel na Era da IA: Aulão do Básico ao Intermediário com Exemplos do Dia a Dia",
+  "palavras": [
+   "excel básico ao intermediário",
+   "curso de excel grátis",
+   "fórmulas do excel",
+   "excel com ia",
+   "somase excel",
+   "procv e procx",
+   "como usar o gemini no excel",
+   "tabela dinâmica excel"
+  ],
+  "respostaCurta": "Para aprender Excel do básico ao intermediário, comece por **célula, linha, coluna e intervalo**, depois **SOMA, SE e SOMASE**, e em seguida **PROCV ou PROCX**, **tabela dinâmica** e **gráfico**. A IA ajuda a escrever e explicar fórmulas, mas **ela não vê a sua planilha**: diga a aba, o que tem em cada coluna e as linhas dos dados, e **confira o resultado** antes de usar.",
+  "faq": [
+   {
+    "pergunta": "Dá para aprender Excel sozinho e de graça?",
+    "resposta": "Dá. Você pode usar o Excel grátis no navegador com uma conta Microsoft e seguir este passo a passo com uma planilha simples, como a dos seus gastos do mês. Alguns botões mudam de lugar na versão web."
+   },
+   {
+    "pergunta": "Quais são as fórmulas do Excel mais usadas?",
+    "resposta": "SOMA, MÉDIA, SE, SOMASE, CONT.SE, PROCV e PROCX resolvem a maior parte das contas do dia a dia. Com SEERRO, ÚNICO e FILTRO você deixa a planilha mais limpa."
+   },
+   {
+    "pergunta": "Qual a diferença entre PROCV e PROCX?",
+    "resposta": "O PROCX é mais novo, já faz busca exata, aceita um texto para quando não acha e busca para a esquerda. Ele não existe no Excel 2016 e 2019. O PROCV funciona em todas as versões, mas precisa do FALSO no final para busca exata."
+   },
+   {
+    "pergunta": "Por que a fórmula que a IA me deu deu zero?",
+    "resposta": "Quase sempre porque a IA supôs colunas que não são as da sua planilha. Na SOMASE, se ela procura o critério na coluna errada, não acha nada e soma zero, sem mostrar erro. Diga as colunas certas no pedido e confira com um caso feito na mão."
+   },
+   {
+    "pergunta": "Preciso pagar o Copilot para usar IA no Excel?",
+    "resposta": "O Copilot dentro do Excel depende de uma assinatura do Microsoft 365 com recursos de IA. No vídeo eu usei o Gemini grátis no navegador: você descreve a planilha, recebe a fórmula e cola no Excel."
+   },
+   {
+    "pergunta": "O atalho para salvar no Excel em português é Ctrl+B?",
+    "resposta": "Sim. No Excel em português, a página oficial de atalhos da Microsoft lista Ctrl+B para salvar a pasta de trabalho."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Fim do mês chegando e você não sabe dizer quanto já recebeu e quem ainda está devendo? Neste aulão eu monto, do zero, uma planilha de serviços que responde em quatro números: quanto foi vendido, quanto entrou, quanto falta e quanto está atrasado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O exemplo é a Marina, uma designer freelancer inventada, com clientes e valores inventados. Troque por marmita, faxina, aula particular ou consulta: o jeito de montar é o mesmo. No fim eu peço fórmulas para a IA e mostro **a fórmula que respondeu toda segura e deu zero**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravei em dezembro de 2026 no Excel em português, da assinatura Microsoft 365, no Windows. Se você não tem o Excel, dá para usar o [Excel grátis no navegador](https://www.microsoft.com/pt-br/microsoft-365/free-office-online-for-the-web) com uma conta Microsoft. Algumas funções e botões mudam de lugar dependendo da versão."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O básico: menu, célula, coluna e intervalo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Não precisa decorar os botões. **Arquivo** abre, salva e imprime. **Página Inicial** é a guia que você mais usa: o grupo Fonte muda letra e cor, e o grupo Número diz se aquilo é dinheiro, data ou porcentagem. **Inserir** coloca tabela e gráfico, **Fórmulas** guarda a lista de funções e **Dados** classifica e filtra."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Célula:** cada quadradinho. O nome junta a letra da coluna com o número da linha, como `B3`.",
+     "**Linha:** a faixa deitada, numerada.",
+     "**Coluna:** a faixa em pé, com letra.",
+     "**Intervalo:** um bloco de células, escrito com dois pontos, como `B2:D6`.",
+     "**Barra de fórmulas:** mostra o que está escrito de verdade dentro da célula. **Caixa de nome:** mostra onde você está."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Digitando os dados e a primeira fórmula"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os títulos ficam um em cada coluna: Data, Cliente, Serviço, Quantidade, Valor, Total, Situação e Vence. Use **Tab** para ir para o lado e **Enter** para descer. No valor, digite **só o número** (450, sem escrever real), senão o Excel entende como texto e não soma. Data vai com barra: dia/mês/ano."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois selecione os valores e, no grupo Número, escolha o formato de moeda. Se aparecer `#####`, não apagou nada: a coluna está estreita. Dê dois cliques na divisa entre as letras lá em cima e ela se ajusta. Toda fórmula começa com o sinal de igual:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Total do serviço (quantidade vezes valor)",
+    "linguagem": "texto",
+    "conteudo": "=D2*E2"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois arraste o quadradinho do canto da célula para baixo: o Excel troca sozinho para `D3*E3`, `D4*E4` e assim por diante. Por fim, selecione tudo e use **Página Inicial, Formatar como Tabela**: as linhas ficam listradas, aparecem os filtros e a tabela cresce quando você escreve uma linha nova."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Salvar e imprimir sem sofrer",
+    "texto": "No Excel em português o atalho para salvar é **Ctrl+B**, como está na [página de atalhos da Microsoft](https://support.microsoft.com/pt-br/office/atalhos-de-teclado-no-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f). Para mandar sem ninguém mexer, use **Arquivo, Salvar como** e escolha PDF. Para não sair uma coluna sozinha na segunda folha, vá em **Layout da Página**: Orientação Paisagem, Área de Impressão e Largura em 1 página."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "SOMA, MÉDIA, MÁXIMO, MÍNIMO e as funções de contar"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Funções básicas da planilha da Marina",
+    "linguagem": "texto",
+    "conteudo": "=SOMA(F2:F11)\n=MÉDIA(F2:F11)\n=MÁXIMO(F2:F11)\n=MÍNIMO(F2:F11)\n=CONT.NÚM(F2:F11)\n=CONT.VALORES(B2:B11)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na planilha do vídeo, a SOMA deu R$ 4.050, a média R$ 405, o maior serviço R$ 600 e o menor R$ 180. Atalho: clique embaixo da coluna e aperte **Alt+=** para o Excel escrever a soma, mas confira o intervalo que ele pegou. **CONT.NÚM** conta só números; **CONT.VALORES** conta qualquer célula preenchida. Se usar CONT.NÚM numa coluna de nomes, dá zero."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O cifrão que trava a célula (referência absoluta)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Marina quer separar uma parte de cada serviço para imposto. Usei 6% só como exemplo, numa célula, a `I13`. Se você arrastar `=F2*I13` para baixo, o Excel desce a taxa para I14, I15... e aparece zero. A solução é clicar na referência e apertar **F4**, que coloca o cifrão:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Taxa travada com cifrão",
+    "linguagem": "texto",
+    "conteudo": "=F2*$I$13"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cifrão quer dizer: não saia daqui. Serve para qualquer número que vale para a lista inteira, como a taxa da maquininha ou um desconto. Nem tudo precisa de fórmula: nas setinhas da tabela você **classifica** do maior para o menor e **filtra** só os pendentes. Em **Exibir, Congelar Painéis**, o título fica parado enquanto você desce."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "SE, E e HOJE: a planilha decide"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A função **SE** faz uma pergunta e tem três partes separadas por ponto e vírgula: a pergunta, o que escrever se for sim e o que escrever se for não. Texto vai entre aspas."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Quem precisa de cobrança",
+    "linguagem": "texto",
+    "conteudo": "=SE(G2=\"Pendente\";\"Cobrar\";\"OK\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Atrasado é pendente **e** com o vencimento já passado. Para juntar condições existe a função **E**, e **HOJE()** traz a data de hoje, mudando sozinha todo dia. No vídeo eu escrevo a comparação com o sinal de menor que; aqui deixei de um jeito que dá o mesmo resultado, usando SINAL para saber se hoje já passou do vencimento:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Dias de atraso (vazio se não estiver atrasado)",
+    "linguagem": "texto",
+    "conteudo": "=SE(E(G2=\"Pendente\";SINAL(HOJE()-H2)=1);HOJE()-H2;\"\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para pintar as linhas atrasadas, selecione as linhas e vá em **Página Inicial, Formatação Condicional, Nova Regra**, opção de usar uma fórmula. O cifrão vai só na letra J, para o Excel olhar sempre essa coluna. Quando o cliente pagar, a cor sai sozinha."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Regra da formatação condicional",
+    "linguagem": "texto",
+    "conteudo": "=ÉNÚM($J2)"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "SOMASE, SOMASES, CONT.SE e CONT.SES"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para saber quanto falta receber, a SOMA não serve, porque somaria o que já foi pago. A [SOMASE](https://support.microsoft.com/pt-br/excel/functions/sumif-function) tem três partes: onde procurar, o que procurar e o que somar. Na **SOMASES** a ordem muda: o que somar vem **primeiro**, depois os pares de onde procurar e o que procurar."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Somar e contar com condição",
+    "linguagem": "texto",
+    "conteudo": "=SOMASE(G2:G11;\"Pendente\";F2:F11)\n=SOMASE(G2:G11;\"Pago\";F2:F11)\n=SOMASES(F2:F11;G2:G11;\"Pendente\";B2:B11;\"Café Aurora\")\n=CONT.SE(G2:G11;\"Pendente\")\n=CONT.SES(G2:G11;\"Pendente\";B2:B11;\"Studio Bela\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No exemplo: R$ 1.620 a receber, R$ 2.430 recebidos (as duas somam os R$ 4.050, uma conferência de cinco segundos), R$ 250 que o Café Aurora ainda deve, 5 serviços pendentes e 2 deles do Studio Bela. Se der zero e você sabe que existe, procure espaço sobrando ou palavra escrita de outro jeito, como Pendentes no plural."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Lista suspensa, PROCV, PROCX e SEERRO"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para ninguém digitar o mesmo serviço de três jeitos, crie uma aba **Preços** com os serviços e os valores. Na aba de orçamento, selecione as células e vá em **Dados, Validação de Dados**, escolha **Lista** e aponte para os nomes da aba Preços. Depois o PROCV busca o preço:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "PROCV com busca exata",
+    "linguagem": "texto",
+    "conteudo": "=PROCV(A2;Preços!$A$2:$B$6;2;FALSO)"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Nunca esqueça o FALSO",
+    "texto": "Segundo o [suporte da Microsoft sobre o PROCV](https://support.microsoft.com/pt-br/excel/functions/vlookup-function), sem o quarto argumento o Excel usa VERDADEIRO, que é busca aproximada, e a primeira coluna precisa estar em ordem. No vídeo, sem o FALSO, um serviço que nem existia ganhou preço de R$ 250 sem nenhum aviso. Para preço, nome e código, use sempre FALSO."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O [PROCX](https://support.microsoft.com/pt-br/Excel/functions/xlookup-function) é mais simples de ler: o que procurar, a lista de nomes e de onde vem a resposta, já com busca exata. A quarta parte é o que escrever se não achar. Ele **não existe no Excel 2016 nem no 2019**; se a planilha vai para alguém com versão antiga, use o PROCV."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "PROCX e SEERRO",
+    "linguagem": "texto",
+    "conteudo": "=PROCX(A2;Preços!$A$2:$A$6;Preços!$B$2:$B$6;\"Não cadastrado\")\n=SEERRO(PROCV(A2;Preços!$A$2:$B$6;2;FALSO);\"Cadastrar\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**SEERRO esconde o erro, não conserta.** Use só depois que a fórmula já estiver certa, senão você esconde justamente o aviso de que precisava."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Arrumar textos, mensagem de cobrança, ÚNICO e FILTRO"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Textos e listas automáticas",
+    "linguagem": "texto",
+    "conteudo": "=PRI.MAIÚSCULA(ARRUMAR(B2))\n=\"Olá, \"&B2&\"! O serviço de \"&C2&\", de \"&TEXTO(F2;\"R$ #.##0,00\")&\", venceu em \"&TEXTO(H2;\"dd/mm\")&\".\"\n=ÚNICO(B2:B11)\n=FILTRO(B2:F11;G2:G11=\"Pendente\")"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**ARRUMAR** tira os espaços que sobram e **PRI.MAIÚSCULA** deixa a primeira letra de cada palavra grande. O **&** junta pedaços de texto, e a função **TEXTO** evita que valor e data saiam como número estranho. Revise o tom da mensagem antes de mandar. **ÚNICO** devolve cada nome uma vez e **FILTRO** traz só as linhas pendentes; as duas existem no Microsoft 365, no Excel 2021 em diante e na versão web."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tabela dinâmica, gráfico e o painel pronto"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique na tabela e vá em **Inserir, Tabela Dinâmica**, em uma planilha nova.",
+     "Arraste **Cliente** para Linhas e **Total** para Valores.",
+     "Arraste **Situação** para Colunas: pago e pendente lado a lado.",
+     "Mudou um dado? Clique com o botão direito no resumo e escolha **Atualizar**.",
+     "Para o gráfico, selecione cliente e total e vá em **Inserir**, gráfico de barras, com um título que diga o que é."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Barra compara, linha mostra o que mudou com o tempo e pizza só com poucas fatias. Juntando tudo numa aba, o painel da Marina mostra faturado (R$ 4.050), recebido (R$ 2.430), a receber (R$ 1.620) e atrasado (R$ 670). Nenhum número foi digitado: lançou um serviço novo, o painel acompanha."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Excel com IA: o pedido que deu zero e o pedido que funcionou"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Usei o Gemini grátis no navegador. O Excel também tem o Copilot, que depende de uma assinatura do Microsoft 365 com recursos de IA, e não foi testado no vídeo. Primeiro pedi do jeito que muita gente pede:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido vago (deu zero)",
+    "linguagem": "texto",
+    "conteudo": "Faz uma fórmula para somar o que eu ainda não recebi."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A IA respondeu com uma SOMASE e avisou que estava **supondo** valores na coluna B e situação na coluna C. Na planilha da Marina, B é o cliente e C é o serviço. A fórmula procurou Pendente na coluna dos serviços, não achou nada e somou zero. Para o Excel isso não é erro, então ele não avisa. Depois fiz o pedido contando o que só eu sabia:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido bom para o Gemini (copie e troque os nomes)",
+    "linguagem": "texto",
+    "conteudo": "Uso o Excel em português do Brasil, com ponto e vírgula. Na planilha Serviços, a coluna B tem o cliente, a coluna F tem o total de cada serviço e a coluna G tem a situação (Pago ou Pendente). Os dados vão da linha 2 à 11. Me dê a fórmula que soma o que o cliente Café Aurora ainda não pagou e explique cada parte em uma linha."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Veio uma SOMASES com os intervalos certos e o resultado bateu: R$ 250. O terceiro uso, o que eu mais recomendo, é pedir ajuda com um erro: cole a fórmula inteira, diga o que esperava e o que apareceu. Nunca cole dados de cliente de verdade, como documento, telefone ou conta."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para achar o erro",
+    "linguagem": "texto",
+    "conteudo": "Uso o Excel em português do Brasil. Esta fórmula está trazendo preço errado para alguns serviços:\n=PROCV(A2;Preços!$A$2:$B$6;2)\nEu esperava o preço exato de cada serviço da aba Preços. O que está errado e como corrijo?"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como conferir a resposta da IA e os erros mais comuns"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Faça um caso na mão:** filtre um cliente e some o pendente para comparar.",
+     "**Leia a fórmula na barra:** pedaço por pedaço, veja se as colunas são as certas.",
+     "**Use Fórmulas, Avaliar Fórmula:** o Excel mostra a conta parte por parte.",
+     "**Desconfie de zero** quando você sabe que tem valor, e de número redondo demais sem explicação."
+    ]
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**#NOME?:** o Excel não reconheceu uma palavra, geralmente a função escrita errada. A [Microsoft orienta](https://support.microsoft.com/pt-br/excel/how-to-correct-a-name-error) a consertar a causa, não esconder com SEERRO.",
+     "**#DIV/0!:** você dividiu por zero ou por uma célula vazia ([como corrigir](https://support.microsoft.com/pt-br/excel/how-to-correct-a-div-0-error)).",
+     "**#N/D:** procurou e não achou.",
+     "**#REF!:** a fórmula apontava para uma célula apagada ([como corrigir](https://support.microsoft.com/pt-br/excel/how-to-correct-a-ref-error)). Se acabou de apagar, Ctrl+Z desfaz.",
+     "**#####:** não é erro, é coluna estreita ([como corrigir](https://support.microsoft.com/pt-br/excel/how-to-correct-a-error))."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Sua tarefa de hoje",
+    "texto": "Anote dez gastos seus com data, tipo e valor, formate como tabela, use a SOMA e depois a SOMASE para um tipo só. Leva uns quinze minutos, e aí você entende de verdade. Me conte nos comentários do vídeo qual conta da sua vida você ainda faz na calculadora."
+   }
+  ]
+ },
+ {
   "slug": "claude-duet-como-usar-tutorial-completo",
   "cat": "IA & Google",
   "data": "2026-12-15",
