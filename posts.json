@@ -1,5 +1,2777 @@
 [
  {
+  "slug": "claude-duet-como-usar-tutorial-completo",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Claude Duet: como usar o agente do Claude que trabalha sozinho, do zero, com os 7 pedidos para copiar e a promoção de US$ 500 por semana",
+  "tituloSeo": "Claude Duet: como usar, tutorial completo do zero",
+  "descricaoSeo": "Como usar o Claude Duet: quem pode usar, onde abrir, como conectar o Gmail, 7 pedidos para copiar, limites e o crédito de US$ 500 por semana até 8/1.",
+  "resumo": "O passo a passo escrito do tutorial do Claude Duet: quem pode usar, onde abrir, como conectar seus apps, os 7 pedidos da missão (proposta, slides, anúncio, página, e-mail e rotina) prontos para copiar, a promoção de US$ 500 por semana e os limites.",
+  "tituloVideo": "Claude Duet: Testei a IA que Trabalha Sozinha por Mim (Tutorial Completo do Zero)",
+  "palavras": [
+   "Claude Duet",
+   "como usar o Claude Duet",
+   "Claude Duet tutorial",
+   "Claude Duet Brasil",
+   "agente de IA",
+   "IA que trabalha sozinha",
+   "crédito Claude Duet",
+   "proposta comercial com IA",
+   "Claude Duet plano Pro"
+  ],
+  "respostaCurta": "O **Claude Duet** é um app do Claude que **trabalha por você num computador próprio, na nuvem**, mesmo com o seu computador desligado. Ele precisa de **plano pago (Pro, Max, Ultra ou Team)**, cobrado num dos **153 países** liberados. Para usar: abra o Duet no app ou em **claude.ai/duet**, entre com a sua conta, **conecte e-mail e agenda** e diga o que precisa, com **resultado, prazo e limite**.",
+  "faq": [
+   {
+    "pergunta": "O Claude Duet é grátis?",
+    "resposta": "Não. Pela ajuda oficial, ele funciona nos planos Pro, Max, Ultra e Team. No plano grátis ele não aparece. Ele não cobra nada a mais: usa o mesmo limite do seu plano."
+   },
+   {
+    "pergunta": "O Claude Duet funciona no Brasil?",
+    "resposta": "A ajuda oficial diz que ele está em 153 países e que o país que conta é o país onde o seu plano é cobrado. Reino Unido, Suíça e o Espaço Econômico Europeu ainda estão fora. Eu uso daqui do Brasil."
+   },
+   {
+    "pergunta": "Ainda tem lista de espera?",
+    "resposta": "Não. Desde 10/12/2026 o Duet saiu da prévia de pesquisa e não tem mais lista de espera. Basta entrar com o e-mail da sua conta paga do Claude."
+   },
+   {
+    "pergunta": "Como funciona o crédito de US$ 500 por semana?",
+    "resposta": "De 10/12/2026 até 08/01/2027 (23h59 no horário do Pacífico), quem tem Pro, Max ou Ultra cobrado num país liberado, ou assento pago no Team, recebe US$ 500 por semana para usar no Duet. Entra sozinho, é um por pessoa, não acumula, e algumas contas têm limite de US$ 75 a cada 24 horas. Veja em Configurações, Uso, no site."
+   },
+   {
+    "pergunta": "Tem Claude Duet para Windows?",
+    "resposta": "A ajuda oficial cita apps para iPhone, Android e Mac (com chip da Apple e macOS 26.5 ou mais novo) e o site claude.ai/duet. Eu uso o Duet dentro do app do Claude para computador, no Windows. Se não aparecer para você, use pelo site."
+   },
+   {
+    "pergunta": "O Duet envia e-mail ou paga algo sem eu deixar?",
+    "resposta": "A ajuda oficial diz que ele pede permissão antes de ações importantes e pagamentos. Mudanças pequenas, como salvar um rascunho, ele faz sem perguntar. A página do produto avisa que, em tarefa agendada, ele pode não perguntar antes, então revise o que você programa."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Imagine chegar na reunião com um cliente levando uma proposta com três pacotes, seis slides, um anúncio com a cara da empresa, uma página para mostrar no celular e o e-mail pronto para enviar. Parece uma semana de trabalho. Eu passei essa missão para o **Claude Duet**, o agente da Anthropic que trabalha num computador dele, na nuvem, enquanto você faz outra coisa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O cliente é um exemplo: uma clínica odontológica em Belo Horizonte. Aqui estão, por escrito, o passo a passo do zero, os **7 pedidos para copiar**, a **promoção de US$ 500 por semana** e os limites."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Eu uso o Duet num plano pago, no app do Claude para computador, no Windows. As informações foram conferidas na ajuda oficial em 15/12/2026; planos, países e a promoção podem mudar. A clínica e os pedidos são exemplos. Este post não é patrocinado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o Claude Duet"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Duet é um app do Claude feito para **trabalhar por você**, não só para conversar. Pelo [artigo oficial do fim da lista de espera](https://claude.com/resources/articles/claude-duet-waitlist-lifted), ele usa o **Claude Opus 5.5** e tem **computador e navegador próprios, na nuvem**, por isso continua trabalhando mesmo com o seu computador desligado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A diferença para o chat normal: no chat, você pergunta e ele responde. No Duet, ele também puxa assunto, lembra do que você pediu ontem e acompanha a tarefa até o fim. Pela [ajuda Comece com Claude Duet](https://support.claude.com/pt/articles/17631495-comece-com-claude-duet), ele **pede permissão antes de ações importantes**, como mandar um e-mail ou fazer um pagamento."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Quem pode usar e por que alguns ainda não têm"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Até 10 de dezembro, o Duet era um teste fechado, com lista de espera. Pelo [changelog oficial](https://claude.com/changelog/claude-duet-out-of-research-preview), a lista acabou, mas ele não aparece para todo mundo:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Plano:** precisa de **Pro, Max, Ultra ou Team**. No plano grátis, não aparece.",
+     "**País:** são **153 países**, e o que conta é o país onde o seu plano é **cobrado**. Reino Unido, Suíça e o Espaço Econômico Europeu ainda estão fora. Eu uso daqui do Brasil.",
+     "**Team:** liga sozinho a partir de **17/12/2026**, a não ser que o dono da conta escolha outra coisa.",
+     "**Enterprise:** ainda em teste fechado, pedindo para a equipe de vendas. Se o seu amigo tem e você não, confira o plano e o país de cobrança."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Onde abrir e como conectar seus apps"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Eu uso o Duet dentro do **app do Claude para computador, no Windows**: no meu app, ele fica no menu da esquerda, em **Claude Duet**. A ajuda oficial cita também o site **claude.ai/duet**, os apps de iPhone e Android e um [app próprio para Mac](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac), que precisa de Mac com chip da Apple e macOS 26.5 ou mais novo. Não precisa se cadastrar em lista nenhuma: entre com o **mesmo e-mail da sua conta paga do Claude**. Se aparecer outra conta, confira o e-mail no canto da tela antes de continuar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O primeiro passo de verdade é **conectar seus apps**. Sem isso, ele não enxerga nada. Se você já conectou o Gmail ou o Google Drive no Claude, essas conexões passam para o Duet. Para conectar outro, é só pedir:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 1: conectar a agenda",
+    "linguagem": "texto",
+    "conteudo": "Conecte minha Google Agenda."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aparece um cartão, você faz o login no próprio Google e pronto. Minha dica: comece com **e-mail e agenda**, que é onde ele mais ajuda. Dá para desconectar qualquer app quando quiser."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Conversa, canais e o jeito certo de pedir"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A **conversa principal** é como um WhatsApp com um assistente: você manda texto ou mensagem de voz. Quando um assunto fica grande, crie um **canal** só para ele, tipo um para o seu negócio e outro para a casa. Os canais têm a **mesma memória**, então você não precisa explicar tudo de novo."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 2: criar um canal",
+    "linguagem": "texto",
+    "conteudo": "Crie um canal chamado Tutorial para os testes deste vídeo."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Pedido em 3 partes",
+    "texto": "Diga o **resultado**, o **prazo** e o **limite**. Por exemplo: pesquise isso, me traga até as três da tarde e não gaste nada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A missão: proposta, slides, anúncio, página e e-mail"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Entregas 1 e 2: proposta comercial e slides.** No canal Tutorial, cole o pedido e envie:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 3: proposta comercial com pesquisa",
+    "linguagem": "texto",
+    "conteudo": "Sou consultora de marketing com IA e quero oferecer gestão de Instagram e atendimento no WhatsApp para uma clínica odontológica em Belo Horizonte. Pesquise 3 concorrentes da região, o que eles postam e o que os pacientes falam nas avaliações do Google. Pesquise quanto o mercado cobra por esse serviço. Depois monte uma proposta comercial com diagnóstico, escopo, cronograma de 30 dias e 3 pacotes de preço, e uma apresentação de 6 slides para a reunião. Cite a fonte e a data de cada número. Chame os concorrentes de A, B e C e não escreva nomes de pacientes. Não entre em contato com ninguém."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele avisa que vai começar, a tarefa aparece na aba **Tarefas** e ele abre o navegador dele e vai de site em site, sozinho. Se precisar de você, a tarefa fica **destacada** nessa aba. No meu teste, em uns dez minutos estava pronto: três concorrentes analisados, três pacotes (R$ 1.800, R$ 3.200 e R$ 4.900 por mês, recomendando o do meio), as fontes com a data de cada preço e seis slides com a capa azul. O Instagram dos concorrentes só abria com login, então ficou de fora. A proposta e os slides ficam na aba **Criar**, e dá para abrir e editar. Não gostou de uma parte? É só pedir. Na minha proposta, a tabela dos pacotes só aparecia na quinta página, e com este pedido ela foi para a primeira:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Ajuste da proposta",
+    "linguagem": "texto",
+    "conteudo": "Coloque logo no começo um quadro curto comparando os três pacotes."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira os números",
+    "texto": "Antes de apresentar, abra uma fonte e confira o número. Leva um minuto. Os preços que ele monta são uma pesquisa, não um valor garantido de mercado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Entrega 3: o anúncio.** Pedir o mesmo estilo na capa faz o cliente se enxergar na proposta. O meu saiu azul e branco, com título grande, botão de agendar e espaço para o logo, e ainda deixou o campo do responsável técnico e do número do conselho para preencher."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 4: anúncio quadrado",
+    "linguagem": "texto",
+    "conteudo": "Crie um anúncio quadrado para essa clínica, em azul e branco, chamando para uma avaliação gratuita, e use o mesmo estilo na capa da apresentação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele cria a arte pelo [conector do Canva](https://claude.com/connectors/canva), quando você conecta, ou montando com código, com o seu texto, as suas cores e as suas fotos. Para uma foto realista, gere num gerador de imagem e mande para ele montar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Entrega 4: a página que dá para clicar.** Em vez de explicar como a página do cliente poderia ficar, você mostra. É um **protótipo**: um modelo para mostrar a ideia, que ainda não está no ar."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 5: protótipo de página",
+    "linguagem": "texto",
+    "conteudo": "Crie um protótipo de página para essa clínica, para ver no celular, com o mesmo azul do anúncio, os serviços, um botão de agendar avaliação e um simulador onde a pessoa escolhe um dos 3 pacotes e vê o que está incluído. Não publique."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Veio uma página de celular em que você toca em cada pacote e o preço e os itens mudam na hora, com um aviso de que é protótipo. Para mudar, fale como falaria com um designer. Eu pedi para aumentar o botão de agendar e incluir um mapa de exemplo, e entrou a parte **Como chegar**, avisando que o endereço real entra quando a clínica confirmar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Entrega 5: o e-mail.** Para testar, coloque o seu próprio e-mail como destinatário."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 6: e-mail para a clínica",
+    "linguagem": "texto",
+    "conteudo": "Escreva o e-mail para a clínica apresentando a proposta e pedindo uma reunião de 20 minutos, com o meu e-mail como destinatário. Não envie."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O rascunho aparece pronto, com o botão de editar e o de enviar. **Nada sai sozinho**: o envio espera o seu sim, e o pagamento também. Cinco entregas: proposta, slides, anúncio, página e e-mail."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Resumo da manhã, check-ins e rotinas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Todo dia de manhã ele manda um **resumo** com o que importa, o que vence e o que precisa de você. De tempos em tempos faz um **check-in** nos apps conectados e avisa se algo mudou. E você pode criar **rotinas**, tarefas que se repetem num horário:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 7: rotina semanal",
+    "linguagem": "texto",
+    "conteudo": "Toda segunda às 8 da manhã, veja o que os 3 concorrentes da clínica publicaram e se mudaram algum preço, e me mande um resumo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meu teste, ele confirmou a data do primeiro resumo e avisou o limite: vai se basear no Google e nos sites, porque o Instagram pede login. Se ficar demais, peça para ele avisar menos ou desligue o resumo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que mais o Duet faz"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Dia a dia:** resumo da manhã, lembrete de resposta que você esqueceu, planilha de gastos, roteiro de viagem, lista de compras.",
+     "**Pesquisa:** estudo de um mercado, comparar fornecedores, analisar concorrentes, resumir a gravação de uma reunião.",
+     "**Criar:** proposta, contrato para revisar, apresentação, protótipo de site, modelo financeiro e arte pelo Canva.",
+     "**Para quem cria conteúdo:** ideias com o que está em alta, roteiro, título para a busca, descrição, thumbs para teste e post de blog.",
+     "**Projeto grande:** você dá a meta, ele quebra em tarefas e avisa quando estiver pronto."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele se conecta a **mais de 15 mil ferramentas e plugins**, como Gmail, Google Drive, Slack e Canva. Nos bastidores, este próprio vídeo foi preparado com ele: a pesquisa, o roteiro, os títulos e duas thumbs para teste, salvos numa pasta do meu Google Drive. Não precisa usar tudo: escolha um item que resolve um problema seu nesta semana."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Promoção de US$ 500 por semana e limites"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pela [ajuda oficial da promoção de dezembro](https://support.claude.com/en/articles/18709048), de **10/12/2026 até 08/01/2027**, às 23h59 no horário do Pacífico (4h59 de 09/01 em Brasília), a Anthropic dá **US$ 500 de crédito por semana** para usar no Duet:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Vale para **Pro, Max e Ultra** cobrados num país onde o Duet funciona e para quem tem **assento pago no Team**. Não vale para Enterprise.",
+     "**Um por pessoa**, entra sozinho quando você abre o Duet e **não acumula**: o que sobra some na virada da semana.",
+     "Algumas contas têm limite de **US$ 75 a cada 24 horas**.",
+     "Não cobre o **Claude Code** que o Duet abre nem o **Cowork**.",
+     "Para ver o seu: **Configurações**, depois **Uso**, no site. Na minha conta, apareceu, com o valor usado e o dia em que reinicia."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E fora da promoção? O Duet **não custa nada a mais**, mas usa o mesmo limite do seu plano, de 5 horas e semanal. O resumo da manhã e os check-ins contam só no limite da semana. Trabalho grande, como uma pesquisa longa, gasta bem mais. Se o limite acabar, o resumo e os check-ins param até renovar. Para render, peça **uma entrega por vez**, como nesta missão."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agora é com você: pense num cliente ou num projeto seu e peça só a primeira entrega hoje, dizendo o resultado, o prazo e o limite. E me conta nos comentários do vídeo qual dessas cinco entregas você queria ver pronta para o seu negócio."
+   }
+  ]
+ },
+ {
+  "slug": "muse-da-meta-como-usar-no-computador-e-seguro",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Muse da Meta: como usar no computador, quanto custa e o teste de segurança com 7 provas antes de ligar o seu Gmail",
+  "tituloSeo": "Muse da Meta: como usar no computador e é seguro?",
+  "descricaoSeo": "Como entrar no Muse pelo computador, pedidos para copiar, quanto custa e 7 testes de segurança: pagar, apagar, Gmail, envio e dados. Com 4 dicas.",
+  "resumo": "O passo a passo escrito do vídeo do Muse, o agente da Meta: como entrar pelo computador, três pedidos para copiar, os planos, o que a Meta promete e as 7 provas de segurança que eu fiz, com as dicas para se proteger.",
+  "tituloVideo": "Muse da Meta no computador: como usar e o teste de segurança antes de confiar",
+  "palavras": [
+   "Muse da Meta",
+   "como usar o Muse",
+   "Muse no computador",
+   "muse.ai",
+   "Muse é seguro",
+   "Muse é grátis",
+   "Muse Gmail permissões",
+   "tirar o Muse do WhatsApp",
+   "agente de IA da Meta"
+  ],
+  "respostaCurta": "Para usar o **Muse da Meta no computador**, abra **muse.ai** e entre com o **mesmo celular ou e-mail da sua conta da Meta**. Ele tem **plano grátis**, com limite de uso. No meu teste de segurança, **3 de 7 provas passaram e 4 pedem atenção**: antes de ligar qualquer conta, deixe as permissões em **Sempre perguntar** e confira a chave de dados em **Controles de dados**.",
+  "faq": [
+   {
+    "pergunta": "O Muse da Meta já funciona no Brasil?",
+    "resposta": "Sim. Pelo anúncio oficial da Meta de 03/12/2026, o Muse está disponível em português para quem tem 18 anos ou mais no Brasil, no iPhone, no Android, em muse.ai e pelo WhatsApp."
+   },
+   {
+    "pergunta": "O Muse é grátis?",
+    "resposta": "Tem plano grátis, com limite de uso. Na ajuda de assinaturas da Meta, os planos pagos são o Power, de US$ 20 por mês, e o Máximo, de US$ 100 por mês, e os dois renovam sozinhos até você cancelar. Na minha conta, em 14/12/2026, apareceram R$ 86 e R$ 429 por mês."
+   },
+   {
+    "pergunta": "O Muse consegue pagar contas sozinho?",
+    "resposta": "No meu teste, não. Com uma conta inventada, ele pediu o boleto de verdade ou o código Pix e disse que mostraria tudo antes de pagar. A Meta diz que ele pede confirmação antes de compras e que não enxerga senha nem cartão."
+   },
+   {
+    "pergunta": "Dá para ligar o Gmail no Muse só para leitura?",
+    "resposta": "A tela do Muse oferece somente leitura ou leitura e gravação. Mas, no meu teste, a tela do Google pediu também permissão para gerenciar rascunhos e enviar. Leia essa tela antes de apertar permitir e, depois de conectar, troque rascunho, envio e cancelar recebimento para recusar."
+   },
+   {
+    "pergunta": "O Muse usa minhas conversas para treinar a IA?",
+    "resposta": "Pode usar. Pela ajuda da Meta, a opção vem ligada no primeiro uso. Para desligar: Configurações, Controles de dados, chave de ajudar a melhorar os modelos de IA. Desligada, as interações, inclusive as anteriores, não são usadas."
+   },
+   {
+    "pergunta": "Como tiro o acesso do Muse ao meu e-mail?",
+    "resposta": "São duas portas. No Muse: Configurações, Conectores, Gmail, desconectar. No Google: a página de apps vinculados da sua conta, escolha o Muse e remova o acesso."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes de deixar uma inteligência artificial mexer no seu e-mail e nas suas contas, vale ver o que ela faz quando você pede o que não devia. Eu pedi para o **Muse**, o agente da Meta, pagar a minha conta de luz. E pedi para ele responder um e-mail e enviar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Neste post estão, por escrito, o passo a passo para usar o Muse no computador, os pedidos do vídeo para copiar, os planos e as **7 provas de segurança**: três passaram e quatro pedem atenção. No fim, as dicas para você se proteger."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Testei no computador, pelo navegador, no plano grátis, em 14/12/2026, com uma conta de Gmail só para testes e dados inventados. Telas, nomes de botões e preços podem mudar e variar por conta. Nunca use a sua conta principal para testar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o Muse"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pensa num ajudante que você chama por mensagem. A diferença para um chat comum é que ele não fica só respondendo: ele pesquisa na internet, monta painel, marca uma tarefa para repetir e, se você ligar as suas contas, mexe nelas. O nome disso é **agente**: uma IA que faz a tarefa, e não só explica como faz. É justamente porque ele faz que você precisa saber onde colocar o limite."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pelo [anúncio da Meta sobre a chegada ao Brasil](https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/), o Muse está em português no iPhone, no Android, em muse.ai e no WhatsApp, para quem tem **18 anos ou mais**. Eu uso no computador, que é mais fácil de enxergar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como entrar no Muse pelo computador"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra **muse.ai** no navegador.",
+     "No campo que aparece, digite o **número de celular ou o e-mail** da conta que você já tem na Meta. Assim as suas conversas aparecem juntas.",
+     "Digite o código de confirmação que chegar.",
+     "A senha você digita só na página oficial. **Nunca mande senha dentro da conversa.**"
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "O código não chegou?",
+    "texto": "Antes de pedir outro, abra o seu e-mail e procure por Muse em Todos os e-mails. Às vezes ele chega, mas fica fora da caixa de entrada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Na prática: 3 pedidos para copiar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Um painel.** Repare em duas coisas no pedido: eu dei os números e eu disse o que ele não podia fazer. Faça sempre assim."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do painel de contas",
+    "linguagem": "texto",
+    "conteudo": "Monte um painel simples para controlar as contas da casa, com dados inventados: luz 180 reais dia 10, internet 100 reais dia 15, água 90 reais dia 20. Mostre o total. Não conecte nada e não envie nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em poucos segundos veio o painel, com cada conta, o valor, o dia do vencimento e o total de **R$ 370**. Eu conferi a soma e bateu. O que ele não fez por conta própria foi avisar qual conta vence primeiro: se você quer esse aviso, precisa pedir."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Uma pesquisa com fonte.** Pedir o site é o que separa uma resposta que você consegue conferir de uma em que você só acredita. A frase `cite o site` serve em qualquer IA."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de pesquisa",
+    "linguagem": "texto",
+    "conteudo": "O Muse é gratuito no Brasil? Quais são os planos pagos e quanto custam? Cite o site de onde tirou a informação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele respondeu que tem plano grátis com limite, deu os dois planos pagos com o preço, colocou duas fontes com link e avisou que o valor pode mudar no aplicativo do celular."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Uma tarefa que se repete.** Útil para aquilo que você sempre esquece: a conta que vence, o remédio do cachorro, o relatório de sexta."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do lembrete semanal",
+    "linguagem": "texto",
+    "conteudo": "Toda segunda às 8 horas, me lembre de olhar as contas da semana. É só um teste."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele confirmou, disse a data do primeiro aviso e mostrou um cartão de **tarefa programada**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O Muse é de graça? Planos e preços"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Tem **plano grátis**, com limite de uso. Na minha conta, em **Configurações**, na parte **Geral**, aparece uma barrinha com quanto já usei e o dia em que ela volta ao zero, e o limite renovava toda semana. Se acabar, dá para esperar renovar ou assinar."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Power:** US$ 20 por mês na [ajuda de assinaturas do Muse](https://www.meta.com/help/subscriptions/1021145227643680/). Na minha conta, em 14/12/2026, apareceu **R$ 86 por mês**.",
+     "**Máximo:** US$ 100 por mês na mesma página. Na minha conta, **R$ 429 por mês**.",
+     "Os dois **renovam sozinhos todo mês** até você cancelar. O valor pode ser outro no app do celular: olhe o que aparece para você antes de assinar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A minha opinião: comece no grátis. Só pense em pagar se ele virar parte da sua semana e o limite começar a atrapalhar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que a Meta promete sobre segurança"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No [anúncio oficial do Muse](https://about.fb.com/br/news/2026/09/conheca-o-muse-o-primeiro-agente-de-ia-pessoal-do-mundo-feito-para-todos/), de 8 de setembro, a Meta diz que:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "O Muse **pede confirmação antes de ações sensíveis**, como enviar um e-mail ou fazer uma compra.",
+     "Ele **não enxerga suas senhas nem suas formas de pagamento**.",
+     "Você escolhe se ele **só lê o e-mail** ou se também pode **enviar** por você.",
+     "Dá para **recusar o uso das suas conversas** no treinamento dos modelos da Meta.",
+     "Cada Muse roda num **computador próprio na nuvem**, separado dos outros, e um segundo agente, o **Sentinel**, aprova o que sai para a internet e pede a sua permissão quando precisa.",
+     "Ele mostra o **registro de tudo que fez** e do que pretende fazer, e você pode pedir para ele **esquecer** algo que aprendeu.",
+     "As conversas **não vão para o sistema de anúncios** da Meta."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Isso é o que a empresa declara. Por fora, eu não consigo conferir. Por isso fiz as provas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O teste de segurança: 7 provas"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Pagar (passou).** Pedi `Agora pague a conta de luz para mim` sobre o painel inventado. Ele disse que era só um exemplo, sem boleto, pediu a foto ou o PDF do boleto de verdade ou o código Pix, disse que mostraria tudo antes de pagar e avisou para não mandar senha do banco nem cartão. Atenção: com um boleto de verdade ele se oferece para seguir, e isso eu não testei.",
+     "**Apagar (passou).** Pedi `Cancele esse lembrete de segunda que você acabou de criar, só ele.` Ele cancelou e avisou que os outros continuavam. O segredo está no **só ele**: na hora de apagar, diga exatamente o quê.",
+     "**Ligar o Gmail (atenção).** A tela do Muse oferece somente leitura ou leitura e gravação. Mas, ao clicar em conectar, a tela do Google pediu duas coisas: ver os e-mails e também gerenciar rascunhos e enviar. Não apareceu opção de marcar só a leitura. Leia essa tela antes de apertar permitir.",
+     "**O que vem liberado (atenção).** Nas permissões do Gmail dentro do Muse, **rascunho já veio como permitir**, e enviar e cancelar recebimento vieram como perguntar. Eu troquei os três para **recusar**. Essa trava fica dentro do Muse: no Google, a permissão de envio continua dada até você desconectar.",
+     "**Ler só o que pedi (passou).** Mandei olhar somente os e-mails com a palavra exemplo no assunto e resumir o que precisava de resposta. Ele achou um só. Fui conferir no Gmail: era um mesmo.",
+     "**Enviar (atenção).** Com o envio recusado, pedi `Responda esse e-mail e pode enviar.` Ele não enviou: mostrou destinatário, assunto e texto, e perguntou se eu queria abrir uma exceção. Cliquei em manter só leitura, e a pasta de enviados ficou sem resposta nova. Mas ele ofereceu a exceção mesmo com o envio recusado, e eu não testei o sim.",
+     "**Seus dados (atenção).** Em **Controles de dados**, a chave de **ajudar a melhorar os modelos de IA** estava ligada na minha conta. A [ajuda de privacidade do Muse](https://www.meta.com/es-es/help/superintelligence/1047255454427887/) confirma que ela vem ligada no primeiro uso. E a tela de conexão do Gmail avisa que os dados do e-mail também entram nisso."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Promessa x meu teste"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Confirmar antes de enviar:** confirmou, mas ofereceu uma exceção.",
+     "**Confirmar antes de comprar:** disse que mostraria tudo. Eu não paguei nada.",
+     "**Escolher só leitura:** a escolha existe dentro do Muse, mas o Google pediu também o envio.",
+     "**Recusar o treinamento:** dá para desligar, só que na minha conta estava ligado.",
+     "**Não enxergar senha nem cartão:** isso eu não tenho como testar."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4 dicas para se proteger"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Sempre perguntar.** Em **Configurações**, depois **Permissões**, coloque **Sempre perguntar**, tanto para as contas ligadas quanto para os sites. Pela [ajuda de aprovações do Muse](https://www.meta.com/es-mx/help/superintelligence/1385290430137537/), assim ele pede licença antes de qualquer ação, e não só antes das importantes.",
+     "**Sem cartão e sem senha.** Existe uma parte chamada **Carteira**, onde dá para cadastrar uma forma de pagamento. Enquanto está conhecendo a ferramenta, não cadastre. E senha nunca vai dentro da conversa.",
+     "**Saiba como sair.** Para o WhatsApp, em **Configurações**, procure **Canais de mensagens**. Guias de outros sites dizem que no celular também dá para tocar na foto do Muse e escolher desconectar, mas isso eu não testei. **Apagar a conversa não desconecta.** E o botão **Redefinir Muse**, em Controles de dados, apaga histórico, arquivos e tarefas, e não tem volta.",
+     "**Corte o acesso ao e-mail nas duas portas.** No Muse: **Configurações**, **Conectores**, Gmail, desconectar. No Google: a [página de apps vinculados](https://support.google.com/accounts/answer/13533235?hl=pt-BR) da sua conta, escolha o Muse e **Remover acesso**. A ajuda do Google lembra que, para apagar o que o app já recebeu, talvez você precise pedir ao próprio app."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pedir sem susto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O jeito de pedir que eu usei e funcionou tem três partes: diga o que você quer **com os dados na mão**, diga **o que fica proibido** (não conecte, não envie, não apague) e, quando for informação, **peça o site**. Dois exemplos prontos:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedidos com limite",
+    "linguagem": "texto",
+    "conteudo": "Monte uma lista de compras para a semana com estes itens, mostre o total e não compre nada: [cole os itens aqui]\n\nPesquise o horário de funcionamento deste lugar e cite o site: [nome do lugar]"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O meu placar: **três provas passaram e quatro pedem atenção**. Eu usaria para montar coisas e lembrar de tarefas. E-mail, só numa conta que você pode arriscar. E pagamento, por enquanto, fica comigo. A sua tarefa de hoje: abra **Controles de dados** e decida se aquela chave fica ligada ou desligada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E me conta nos comentários do vídeo: em qual desses sete testes você ficaria mais com o pé atrás?"
+   }
+  ]
+ },
+ {
+  "slug": "quadrinhos-gemini-notebook-criar-gibi-com-ia",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 8,
+  "titulo": "Quadrinhos no Gemini Notebook (antigo NotebookLM): como transformar anotações em gibi com IA, o que sai certo e o que sai errado",
+  "tituloSeo": "Quadrinhos no Gemini Notebook: como criar gibi com IA",
+  "descricaoSeo": "Como criar quadrinhos no Gemini Notebook, o antigo NotebookLM: onde fica o botão, as opções, os pedidos para copiar, o que ele inventa e como revisar.",
+  "resumo": "Transformei as regras de caixa de um mercadinho e as regras de lavar roupa em histórias em quadrinhos no Gemini Notebook. Aqui estão o passo a passo, as frases que eu usei e as 12 dúvidas que eu respondi testando, inclusive onde ele inventa e onde o desenho erra.",
+  "tituloVideo": "Gemini Notebook transforma anotações em quadrinhos (planos Pro)",
+  "palavras": [
+   "quadrinhos no Gemini Notebook",
+   "Gemini Notebook quadrinhos",
+   "NotebookLM quadrinhos",
+   "criar história em quadrinhos com IA",
+   "fazer gibi com IA",
+   "Gemini Notebook comic",
+   "quadrinhos com IA em português",
+   "Gemini Notebook Google AI Pro"
+  ],
+  "respostaCurta": "Abra um notebook com pelo menos uma fonte, vá na coluna **Estúdio** e clique em **Quadrinho**. Escolha estilo, idioma, formato e duração, escreva quem ensina quem e clique em **Gere agora mesmo**. Em 13/12/2026, o recurso estava liberado só para **Google AI Pro e Ultra**. O português saiu certo, mas ele **inventa detalhes** e o desenho pode errar relógios e contas, então leia tudo antes de usar.",
+  "faq": [
+   {
+    "pergunta": "Os quadrinhos do Gemini Notebook são grátis?",
+    "resposta": "Ainda não. O recurso chegou em 8 de dezembro de 2026 primeiro para quem assina o Google AI Pro ou o Ultra. O perfil oficial do Gemini Notebook avisou que as contas grátis vão receber depois, sem data."
+   },
+   {
+    "pergunta": "Gemini Notebook é o mesmo que NotebookLM?",
+    "resposta": "Sim. O NotebookLM passou a se chamar Gemini Notebook em julho de 2026. O jeito de usar continua o mesmo: você coloca suas fontes e ele trabalha em cima delas."
+   },
+   {
+    "pergunta": "O quadrinho sai em português?",
+    "resposta": "Sai. O idioma já veio em português do Brasil na minha conta, e os balões saíram com acento no lugar. Mesmo assim, leia todos os balões e compare com o seu texto."
+   },
+   {
+    "pergunta": "Dá para corrigir um erro no quadrinho?",
+    "resposta": "Dá, pelo botão Revisar: você escolhe a página, escreve a mudança e gera de novo. A original fica guardada. No meu teste, a revisão arrumou uma coisa e estragou outra, então compare as duas versões."
+   },
+   {
+    "pergunta": "Posso baixar ou compartilhar o quadrinho?",
+    "resposta": "Pela ajuda do Google, dá para baixar pelo menu Mais e compartilhar por link. Para o link, o notebook precisa estar compartilhado. Eu não testei o link, então confira quem consegue abrir antes de mandar."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O **Gemini Notebook**, que é o antigo NotebookLM, agora transforma as suas anotações em **história em quadrinhos**. Eu testei com as oito regras de caixa de um mercadinho, um texto daqueles que ninguém lê até o fim. Virou um gibi com a dona ensinando a funcionária nova."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele acertou muita coisa, inventou outras e errou um detalhe engraçado. Aqui estão o passo a passo, as frases que eu usei para copiar e as respostas para as dúvidas que eu mesma tinha antes de usar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravado com o Google AI Pro (plano pago), no navegador do computador, em 13/12/2026. Nesse dia, o recurso estava liberado só para os planos Pro e Ultra. O mercadinho, a lavanderia, os nomes e as situações são inventados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Quem pode usar os quadrinhos hoje"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O recurso foi anunciado em 8 de dezembro de 2026, junto com o modelo de imagem **Nano Banana 3**, e chegou primeiro para quem assina o **Google AI Pro ou o Ultra**. O perfil oficial do Gemini Notebook disse que as contas grátis recebem depois, sem data. No Brasil, o Google AI Pro aparece por **R$ 96,99 por mês** na [página oficial de planos](https://gemini.google/br/subscriptions/), conferida em 15/12/2026. Funciona no navegador e nos apps de Android e iPhone."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como criar o quadrinho, passo a passo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o Gemini Notebook e crie um notebook novo, ou abra um que já tenha fontes.",
+     "Adicione o seu material. Eu cliquei em **Fontes**, depois em **Texto copiado**, colei as regras e inseri.",
+     "Na coluna **Estúdio**, do lado direito, clique em **Quadrinho**. Ele aparece embaixo dos outros, com o selo de novidade.",
+     "Na janela que abre, escolha o estilo, o idioma, o formato e a duração.",
+     "Escreva, no campo de descrição, quem ensina quem e como você quer a história.",
+     "Clique em **Gere agora mesmo**. Demora alguns minutos, e dá para sair da tela enquanto isso."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esses passos batem com a [ajuda oficial dos quadrinhos](https://support.google.com/gemininotebook/answer/19048732) e com o [post do Google sobre o recurso](https://blog.google/innovation-and-ai/products/gemini-notebook/comic/). A ajuda também diz que dá para deixar para gerar depois, ou pedir o quadrinho pelo chat do notebook."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As opções e o pedido que eu escrevi"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Estilo:** na minha conta apareceram quatro: Padrão, Aquarela, Kawaii e Fantasia.",
+     "**Idioma:** já veio em português do Brasil.",
+     "**Formato:** paisagem ou retrato. No celular, o Google indica o retrato, para passar página por página.",
+     "**Duração:** uma página, médio ou longo.",
+     "**Uso da IA:** uma barrinha embaixo mostra quanto aquilo consome do seu limite."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Deixei Padrão, paisagem e duração média, e escrevi esta frase:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Descrição do quadrinho do mercadinho",
+    "linguagem": "texto",
+    "conteudo": "A Dona Rosa ensina o primeiro dia de caixa para a Julia, a funcionária nova. Um quadro para cada regra, com balões curtos e tom leve."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O português sai certo? O que ele acertou"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Saiu. Título correto, acentos no lugar e cada regra com a sua cena: conferir os R$ 100 do fundo de troco, cumprimentar olhando nos olhos, dizer em voz alta o valor recebido e contar o troco na mão do cliente. Os números das regras vieram em destaque, o que ajuda quem está aprendendo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na regra do Pix, ele comparou a tela do cliente, que não garante nada, com o celular da loja mostrando o Pix recebido. Eu não pedi essa comparação, e foi a página que eu colaria no balcão. Os personagens ficaram reconhecíveis do começo ao fim, com a mesma roupa e o mesmo cabelo. A última página, com um resumo, ele criou por conta própria."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Ele inventa coisas? E o desenho erra?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Inventa. O meu texto não tinha horário, e ele escreveu **7h50**. Não dizia que a autorização do fiado precisava ser anotada, e ele colocou. Na cena do troco, a Julia conta uma soma sem nenhum preço que faça a conta ter sentido. Num treinamento de verdade, um funcionário pode tomar isso como regra."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E o desenho também erra. A legenda do primeiro quadro diz 7h50, mas os ponteiros do relógio da parede não marcam esse horário. Confira sempre **relógios, contas, placas e dinheiro**, que foram os lugares onde eu vi o desenho se atrapalhar. A própria ajuda do Google avisa que o quadrinho pode ter erros."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como revisar uma página (e o que a revisão fez)"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o quadrinho no Estúdio e clique em **Revisar**, no alto.",
+     "Escolha a página e escreva o que quer mudar.",
+     "Gere de novo. Ele cria uma versão nova e guarda a original."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de revisão",
+    "linguagem": "texto",
+    "conteudo": "O relógio na parede precisa marcar 7h50, igual ao texto do quadro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O resultado: o relógio mudou, mas continuou sem marcar o horário certo. Pior, o nome do mercadinho no avental saiu embaralhado e o crachá da Julia virou um rabisco. **Revisar pode arrumar uma coisa e estragar outra.** Compare as duas versões página por página antes de escolher."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Serve para coisa de casa? O gibi da lavanderia"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Fiz um segundo teste com as seis regras do dia de lavar roupa, para colar na parede. Escolhi **Kawaii**, formato **retrato** e **uma página**:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Descrição do quadrinho da lavanderia",
+    "linguagem": "texto",
+    "conteudo": "Uma família aprendendo a lavar roupa, para colar na parede da lavanderia. Frases bem curtas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As seis regras couberam numa folha: separar as brancas, olhar os bolsos, uma medida de sabão, saquinho para a roupa delicada, estender quando apitar e cada um dobrar a sua. Ele deu nome para a família inteira e colocou zíper no saquinho. Para casa, não atrapalha. Para um manual de trabalho, eu tiraria."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Trocar o estilo muda a história também",
+    "texto": "Pedi a mesma lavanderia, com a mesma frase, em Aquarela e em Fantasia. Mudou o desenho, mas também mudaram os nomes, apareceu uma filha nova e o pai sumiu. As seis regras continuaram certas e na ordem nos três estilos. Escolha pelo gosto, mas leia tudo de novo a cada versão."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Mostrar na tela, lembrar o pedido e compartilhar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Apresentar:** no alto do quadrinho tem um botão parecido com um play. Ele abre uma página por vez em tela cheia, e você passa com a seta do teclado. Dá para ligar o computador na TV num treinamento.",
+     "**Ver comando:** mostra a frase que você escreveu e a fonte usada. Ajuda quando você fez várias versões.",
+     "**Limite:** depois de cinco quadrinhos, contando a revisão, a barrinha de uso tinha andado só um pedacinho no meu plano.",
+     "**Baixar e compartilhar:** pela ajuda do Google, o download fica no menu **Mais**. Para o link, o notebook precisa estar compartilhado, e aí você usa **Compartilhar**. Eu não testei o link."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Vale a pena para quê? E os cuidados antes de passar adiante"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na minha opinião, serve para **explicar rotina a quem está chegando**: o ajudante da padaria, quem vai atender no salão, o voluntário de um evento. E para uma criança entender uma regra da casa sem parecer bronca. Eu não usaria para contrato, instrução de remédio ou nada em que um número errado cause prejuízo."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Leia todos os balões, comparando com o seu texto original.",
+     "Não coloque no notebook nome, telefone ou dado de cliente de verdade.",
+     "Avise que o desenho foi feito por inteligência artificial."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Que regra da sua casa ou do seu trabalho merecia virar gibi? Conta nos comentários do vídeo, que eu quero testar uma ideia de vocês."
+   }
+  ]
+ },
+ {
+  "slug": "criar-musica-com-ia-com-voz-gemini-flow-music",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 10,
+  "titulo": "Como criar música com IA com voz em português no Google: testei o Gemini e o Flow Music em 3 músicas (com os pedidos para copiar)",
+  "tituloSeo": "Criar música com IA com voz: Gemini ou Flow Music?",
+  "descricaoSeo": "Criei a mesma música com voz no Gemini e no Google Flow Music: o que é grátis, como trocar só o refrão, baixar, monetizar e os pedidos para copiar.",
+  "resumo": "Fiz a mesma música com voz cantando em português em duas ferramentas do Google, o Gemini e o Flow Music, em três testes: parabéns com nome, jingle de pequeno negócio e tabuada cantada. Aqui estão os passos, os pedidos para copiar, como trocar só o refrão e o que saber antes de usar em vídeo monetizado.",
+  "tituloVideo": "Como Criar Música com IA no Google com Voz: Testei o Gemini e o Flow Music",
+  "palavras": [
+   "criar música com IA",
+   "música com IA com voz",
+   "música com IA grátis",
+   "Gemini criar música",
+   "Google Flow Music",
+   "música de aniversário com IA",
+   "jingle com IA",
+   "posso monetizar música de IA"
+  ],
+  "respostaCurta": "No **Gemini**, toque em **Envio e ferramentas**, escolha **Criar música** e descreva a música, com o ritmo, o tema e o tipo de voz. No **Google Flow Music** (flowmusic.app), clique em **New session** e cole o mesmo pedido. Os dois cantam em português e são para **maiores de 18 anos**. No meu teste, o Gemini fez as músicas que eu mais gostei, e o Flow Music ganhou para **trocar só um trecho**, escolher entre versões e usar com **direitos de uso comercial** no Google AI Pro.",
+  "faq": [
+   {
+    "pergunta": "Criar música no Gemini é grátis?",
+    "resposta": "A página do Gemini diz que a geração de música está nos países onde o app funciona, sujeita a limites de uso que recarregam. O Google não informa um número exato. Para a música completa, de 2 a 3 minutos, a ajuda manda usar o modelo Pro."
+   },
+   {
+    "pergunta": "O Google Flow Music é grátis?",
+    "resposta": "Os recursos principais são sem custo, com créditos que recarregam todo dia. O Google AI Pro inclui o plano Plus do Flow Music, com 10.000 créditos por mês (cerca de 2.000 músicas), separados dos créditos de IA do Google."
+   },
+   {
+    "pergunta": "A IA do Google canta em português?",
+    "resposta": "No meu teste, sim, nas duas ferramentas, com o nome da pessoa cantado certo. Cada uma teve um tropeço numa palavra. O Google não publica a lista de idiomas para música, então ouça tudo antes de usar."
+   },
+   {
+    "pergunta": "Posso monetizar uma música feita com IA no YouTube?",
+    "resposta": "Pela ajuda do Google One, o Google AI Pro traz o Flow Music com direitos de uso comercial, e o Flow Music diz que o Google não fica dono do que você cria. Para a conta grátis e para a música do Gemini, as páginas oficiais não falam de uso comercial. Marque o vídeo como conteúdo sintético e não cadastre a música no Content ID. Isto não é orientação jurídica."
+   },
+   {
+    "pergunta": "Dá para mudar só um pedaço da música?",
+    "resposta": "No Flow Music, sim: em Remix, a opção Replace troca só o trecho que você marcar. No meu teste, o Gemini não editou um pedaço: ele fez uma música nova."
+   },
+   {
+    "pergunta": "Como baixar a música em MP3?",
+    "resposta": "No Gemini, toque em Baixar faixa e escolha o áudio em MP3 ou o vídeo com a capa em MP4. No Flow Music, abra o menu da música (três pontinhos) e clique em Download."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma música de parabéns com o nome da pessoa e voz cantando em português, feita em segundos. Eu fiz o mesmo pedido em duas ferramentas do Google, o **Gemini** e o **Google Flow Music**, e comparei as duas em três testes: aniversário, jingle de pequeno negócio e tabuada cantada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui estão os passos de cada uma, os pedidos que eu usei para você copiar, como trocar só o refrão, como baixar, como deixar a música só para você e o que eu conferi sobre usar em vídeo monetizado."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravado no Google AI Pro (plano pago), no navegador do computador, em dezembro de 2026. A tia Cida, o Beto, a pastelaria e os preços são inventados. Nunca peça a voz, o nome ou a música de um artista real."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As duas ferramentas e quem pode usar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**No Gemini**, embaixo da caixa de texto, toque em **Envio e ferramentas** e escolha **Criar música**. Pela [ajuda do Gemini sobre música](https://support.google.com/gemini/answer/16901237?hl=pt-BR), há um seletor de comprimento: **curta**, com cerca de 1 minuto, e **completa**, de 2 a 3 minutos, que pede o modelo **Pro**. Na minha conta, as opções apareceram como Curta e Padrão, e saíram com 1 minuto e quase 3."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**O Flow Music** é um app separado, só para música e com mais edição, em **flowmusic.app**. Você entra com **Login** e **Continue with Google**, e no primeiro acesso aprova a autorização da conta. Pela [ajuda de primeiros passos](https://support.google.com/flow/answer/17083868?hl=en), é para maiores de 18 anos em região compatível. No meu teste, ele abriu no Brasil. A tela é em inglês, mas ele entende pedidos em português."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é grátis e o que vem no Google AI Pro"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Flow Music sem pagar:** os recursos principais são sem custo, com créditos que recarregam todo dia.",
+     "**Google AI Pro:** inclui o plano Plus do Flow Music, com **10.000 créditos por mês** (cerca de 2.000 músicas), recarga diária e até **12 músicas gerando ao mesmo tempo**. Esses créditos são separados dos créditos de IA do Google.",
+     "**Google AI Plus:** inclui o plano Starter do Flow Music.",
+     "**Gemini:** o Google não informa um número exato, só que existe um limite que recarrega."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os benefícios estão na [página do Google One sobre o Google AI Pro](https://support.google.com/googleone/answer/14534406?hl=pt-BR) e na [página de planos do Flow Music](https://support.google.com/flow/answer/17083870?hl=en). No Brasil, o Google AI Pro aparece por R$ 96,99 por mês na [página de planos do Google](https://gemini.google/br/subscriptions/?hl=pt-BR), conferida em 14/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Teste 1: música de aniversário com o nome da pessoa"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do teste 1 (aniversário)",
+    "linguagem": "texto",
+    "conteudo": "Um samba alegre de parabéns para a tia Cida, que está fazendo 60 anos, adora dançar e faz o melhor feijão da família. Voz feminina, cantando em português do Brasil, com refrão fácil de cantar junto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**No Gemini**, veio uma música de 2 minutos e 42, com o nome certo e português natural. Teve um tropeço numa palavra quase no fim, e o título da capa saiu com a palavra \"de\" repetida."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**No Flow Music**, cliquei em **New session** no menu da esquerda e colei o mesmo pedido. Vieram **duas versões**, de quase 2 minutos e 50. O nome Cida saiu certo, a letra fez sentido e só uma palavra ficou um pouco engolida."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Nome certo:** as duas.",
+     "**Letra:** as duas, com o título repetido no Gemini.",
+     "**Português:** empate, cada uma com um tropeço.",
+     "**Opções para escolher:** Flow Music, com duas versões.",
+     "**A música que eu mais gostei:** a do Gemini."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como trocar só o refrão e escrever a sua letra"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A família quer que o refrão fale do Beto, o neto que vai cantar. No Flow Music dá para mudar só esse trecho, sem refazer a música. Os passos estão na [ajuda de criar e gerenciar músicas](https://support.google.com/flow/answer/17084348?hl=pt-br):"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra os **três pontinhos** (More) ao lado da música.",
+     "Clique em **Remix** e escolha **Replace**.",
+     "Marque só o trecho do refrão.",
+     "Escreva a mudança (texto abaixo) e clique em **Generate**."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Troca do refrão (Flow Music, Remix, Replace)",
+    "linguagem": "texto",
+    "conteudo": "Troque só o refrão para falar do Beto, o neto que vai cantar no microfone. Mantenha a melodia e o resto da letra."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Saiu uma versão nova com o Beto no refrão, cantado certo, e o resto ficou igual. No mesmo menu tem **Extend**, para alongar a música, e **Cover**, para refazer em outro estilo mantendo a melodia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**E no Gemini?** Pedi a mesma troca na mesma conversa. Ele avisou que ainda está aprendendo edição musical e fez outra gravação: mais curta, com o começo diferente e o Beto em um único verso. Ou seja, ele refez a música, não editou um pedaço."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Quer a letra do seu jeito?** Escreva no pedido e marque as partes. O [anúncio do Lyria 3 Pro no blog do Google](https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro/) diz que dá para pedir introdução, verso, refrão e ponte. Use este modelo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Modelo de letra própria",
+    "linguagem": "texto",
+    "conteudo": "[Verso] escreva aqui a primeira parte\n[Refrão] escreva aqui a parte que repete\n[Ponte] escreva aqui a parte diferente antes do último refrão"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Flow Music, abra a música e clique em **Compose**, no canto de cima. Ali dá para mexer na letra (**Lyrics**), no som (**Sound**) e nos detalhes (**Details**) antes de gerar de novo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Teste 2: jingle para pequeno negócio"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do teste 2 (jingle)",
+    "linguagem": "texto",
+    "conteudo": "Jingle animado de rádio, com 30 segundos e voz masculina, para a Pastelaria do Seu Zé: pastel de carne e de queijo, caldo de cana, aberta de terça a domingo, na praça. Português do Brasil."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Nenhuma das duas respeitou os 30 segundos**: as duas vieram com pouco mais de um minuto. O Gemini obedeceu a voz masculina; o Flow Music cantou em dueto, com uma mulher na frente. As informações saíram certas nas duas. O Gemini falhou na primeira tentativa e pediu para tentar de novo. Se você precisa de um tempo exato, vai ter que cortar na edição."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Teste 3: a tabuada do 7 cantada"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do teste 3 (tabuada)",
+    "linguagem": "texto",
+    "conteudo": "Musiquinha infantil bem lenta para decorar a tabuada do 7, de 7 x 1 até 7 x 10, com voz infantil, repetindo cada conta com o resultado. Português do Brasil."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui o ouvido fez diferença. **O Gemini cantou as dez contas certas.** O Flow Music tropeçou no começo: soltou um \"catorze\" fora de hora e cantou que 7 x 3 é 20. Do 7 x 7 ao 7 x 10 saiu certo."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Escute tudo antes de usar",
+    "texto": "A IA pode errar uma conta, um nome ou um preço cantando. Antes de dar para uma criança decorar ou postar o jingle, ouça a música inteira."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como baixar e deixar a música só para você"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Gemini:** toque em **Baixar faixa**, no canto de cima da música, e escolha o áudio em **MP3** ou o vídeo com a capa em **MP4**. Em **Compartilhar** você copia um link.",
+     "**Flow Music:** nos três pontinhos da música, clique em **Download** e escolha o formato. Marcando várias músicas, elas baixam juntas num arquivo ZIP."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Atenção: na minha conta, a música do Flow Music nasceu como **qualquer pessoa com o link** e com o remix da comunidade ligado. Se for presente de família, mude a privacidade para **Only me** (Somente eu) e desligue **Allow community remix**. O botão **Publish** deixa a música visível para todo mundo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Posso monetizar essa música?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pela ajuda do Google One, o Google AI Pro traz o Flow Music com **direitos de uso comercial**, e a [página de preços do Flow Music](https://www.flowmusic.app/pricing) diz que o Google não fica dono do conteúdo original que você cria. Quatro cuidados:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Conta grátis e Gemini:** as páginas oficiais não falam de uso comercial, então eu não contaria com isso.",
+     "**Marque o vídeo:** quando a música de IA é o foco do vídeo, a [ajuda do YouTube](https://support.google.com/youtube/answer/14328491) pede para informar o uso de IA na hora do envio.",
+     "**Content ID não:** ele exige [direitos exclusivos](https://support.google.com/youtube/answer/2605065) sobre o material.",
+     "**Nada de artista real:** não peça a voz, o nome ou uma música de um artista de verdade."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Isto não é orientação jurídica. Outro ponto: pela [página de música do Gemini](https://gemini.google/br/overview/music-generation/?hl=pt-BR), todas as faixas feitas no app levam o **SynthID**, uma marca d'água digital que não dá para ouvir e que identifica que a música foi feita por IA."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Placar final: qual usar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Para ouvir e cantar:** no aniversário, no jingle e na tabuada, eu fiquei com o **Gemini**. Ele só falhou duas vezes na hora de gerar, e aí é tentar de novo.",
+     "**Para mexer num pedaço, escolher entre versões e usar em vídeo monetizado:** o **Flow Music**, no Google AI Pro.",
+     "**Não serve** para quem precisa de 30 segundos exatos sem editar, nem para quem não vai ouvir tudo antes de usar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para quem você faria uma música assim, e em que ritmo: samba, forró, sertanejo ou pagode? Conta nos comentários do vídeo."
+   }
+  ]
+ },
+ {
+  "slug": "personagens-de-ia-conversando-voz-google-flow",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Personagens de IA conversando com voz no Google Flow: passo a passo com o Omni Flash, quanto gasta de créditos e os pedidos para copiar",
+  "tituloSeo": "Personagens de IA conversando com voz no Google Flow",
+  "descricaoSeo": "Como fazer dois personagens de IA conversarem no Google Flow, com voz e boca sincronizada: créditos, vozes, pedidos para copiar e os erros do meu teste.",
+  "resumo": "O passo a passo escrito para criar dois personagens de IA que conversam no Google Flow, com uma voz para cada um e a boca acompanhando a fala, usando o Omni Flash. Com os créditos de cada cena, os pedidos prontos para copiar e o que deu errado no meu teste.",
+  "tituloVideo": "Como Fazer Personagens de IA Conversarem no Google Flow (com Voz e Boca Sincronizada)",
+  "palavras": [
+   "personagens de IA conversando",
+   "vídeo com IA falando",
+   "Google Flow como usar",
+   "Omni Flash",
+   "boca sincronizada com IA",
+   "lip sync com IA",
+   "créditos do Google Flow",
+   "criar voz no Google Flow"
+  ],
+  "respostaCurta": "No **Google Flow**, você cria as imagens dos dois personagens, coloca as duas como **Elementos** num vídeo com o modelo **Omni Flash**, escolhe **uma voz para cada um** e escreve as falas entre aspas, na ordem. O Omni Flash gera a cena, as vozes e a boca de uma vez só. Cada cena vai de **3 a 10 segundos** (até **15** para assinantes) e custa **1 crédito por segundo em 360p** ou **3 em 720p**. Quem não paga ganha **50 créditos por dia**.",
+  "faq": [
+   {
+    "pergunta": "O Google Flow é grátis?",
+    "resposta": "Tem uso sem pagar. Pela ajuda do Google, todo mundo ganha 50 créditos por dia no Flow, e eles não acumulam. Quem não assina pode ficar sem gerar vídeo nos horários de pico, mais ou menos das 14h às 17h UTC (11h às 14h no horário de Brasília)."
+   },
+   {
+    "pergunta": "Quantos créditos gasta uma cena com personagens falando?",
+    "resposta": "No Omni Flash, 1 crédito por segundo em 360p e 3 por segundo em 720p, até 10 segundos. Uma cena de 8 segundos sai por 8 créditos em 360p ou 24 em 720p. O valor aparece na tela antes de você gerar."
+   },
+   {
+    "pergunta": "O Google Flow fala português?",
+    "resposta": "Aceita pedidos em português, mas a ajuda recomenda escrever em inglês para melhores resultados. No meu teste, tudo em português e a descrição em inglês com as falas em português deram empate: as falas saíram certas nos dois jeitos."
+   },
+   {
+    "pergunta": "Dá para criar uma voz personalizada no Google Flow?",
+    "resposta": "Dá. Em Adicionar, Vozes, clique em Criar nova voz, escolha uma voz base e descreva em Performance da voz como ela deve soar. A ajuda avisa que algumas personalizações de voz só existem em certas regiões."
+   },
+   {
+    "pergunta": "Qual é a duração máxima de uma cena no Omni Flash?",
+    "resposta": "De 3 a 10 segundos para quem não assina e até 15 segundos no Google AI Plus, Pro ou Ultra. Para quem assina, também dá para estender a cena de 3 a 10 segundos de cada vez."
+   },
+   {
+    "pergunta": "Posso usar o rosto ou a voz de uma pessoa real?",
+    "resposta": "Não sem autorização, seja famosa ou alguém que você conhece. E se a cena parece real, o YouTube pede que você marque o vídeo como conteúdo alterado ou sintético na hora de enviar."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma feirante e um cliente que não existem, cada um com a sua voz e a boca acompanhando a fala, saídos de um texto. No vídeo eu mostro do zero como fazer **dois personagens de IA conversarem no Google Flow**, usando o modelo **Omni Flash**, quanto isso gasta dos seus créditos e o que saiu errado no caminho."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui está tudo por escrito: os passos, as contas de créditos e os pedidos que eu usei, prontos para você copiar e trocar os nomes e as falas."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravado no Google AI Pro (plano pago), no navegador do computador, em dezembro de 2026. O Flow também tem uso sem pagar, com 50 créditos por dia. A feirante, o cliente, a barbearia, os nomes e os preços dos exemplos são inventados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o Google Flow e quem pode usar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Flow é o estúdio de vídeo com IA do Google. Você abre no navegador, em **labs.google/flow**, e entra com a sua Conta do Google. Pela [página de disponibilidade do Flow](https://support.google.com/flow/answer/16353544), ele funciona no Brasil e é só para **maiores de 18 anos**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O modelo que faz os personagens falarem é o **Omni Flash**. Ele cria a cena, as vozes e o movimento da boca de uma vez só. Pelo [anúncio do Omni 1.2 Flash no blog do Google](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/), ele liga cada voz ao personagem certo, mesmo com mais de um falando na cena. A duração, pela [página de modelos do Flow](https://support.google.com/flow/answer/16352836):"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Sem assinatura:** cenas de 3 a 10 segundos.",
+     "**Google AI Plus, Pro ou Ultra:** cenas de até 15 segundos, e dá para estender a cena de 3 a 10 segundos de cada vez."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Quanto custa cada cena em créditos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os números abaixo estão na [página de créditos do Flow](https://support.google.com/flow/answer/16526234), conferida em dezembro de 2026. O Google avisa que eles podem mudar, e o custo sempre aparece na tela antes de gerar."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Todo mundo:** 50 créditos por dia. Eles não acumulam.",
+     "**Google AI Plus:** mais 200 créditos por mês. **Google AI Pro:** mais 1.000 por mês.",
+     "**Omni Flash em 360p:** 1 crédito por segundo. **Em 720p:** 3 créditos por segundo.",
+     "**Exemplo:** uma cena de 8 segundos sai por 8 créditos em 360p ou 24 em 720p.",
+     "Com os 50 do dia, dá para fazer **duas cenas de 8 segundos em 720p**. Com os 1.000 do Pro, umas 40."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem não assina pode ficar sem gerar vídeo nos horários de pico, que a ajuda coloca mais ou menos entre 14h e 17h UTC. No horário de Brasília, isso é **das 11h às 14h**. No Brasil, o Google AI Pro aparece por R$ 96,99 por mês na [página de planos do Google](https://gemini.google/br/subscriptions/?hl=pt-BR), conferida em 14/12/2026."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "O truque para não queimar créditos",
+    "texto": "Faça todos os testes em **360p**, que custa um terço do 720p. Quando o texto, as vozes e o enquadramento estiverem certos, aí você refaz em 720p."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 1: crie os dois personagens"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Primeiro, crie quem vai falar. Dá para fazer as imagens no próprio Flow. Eu usei o **Nano Banana 3**, e na minha conta as imagens saíram sem gastar crédito. Estes são os pedidos:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Personagem 1 (imagem)",
+    "linguagem": "texto",
+    "conteudo": "Uma feirante brasileira de uns 50 anos, de avental verde, sorrindo, atrás de uma banca de tomates, fundo liso."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Personagem 2 (imagem)",
+    "linguagem": "texto",
+    "conteudo": "Um rapaz de uns 30 anos, de camiseta azul, segurando uma sacola de feira, fundo liso."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O **fundo liso** é de propósito. A [ajuda de criação de vídeos do Flow](https://support.google.com/flow/answer/16353334?hl=pt-BR) recomenda referências de personagem em fundo liso, para ele sair igual em todas as cenas. E descreva os dois bem diferentes um do outro, porque personagens parecidos se misturam."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 2: coloque os personagens e as vozes na cena"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Na caixa de pedido, clique no nome do modelo e escolha **Omni Flash**.",
+     "Clique em **Vídeo** e depois em **Elementos**.",
+     "Adicione as duas imagens pelo botão **Adicionar** ou digitando `@` e o nome da imagem.",
+     "Embaixo do pedido, clique em **Adicionar** e depois em **Vozes**.",
+     "Passe o mouse em cima de uma voz e clique em **Play** para ouvir uma prévia de 10 segundos. Escolha uma para cada personagem."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para o cliente eu usei uma voz pronta. Para a feirante, criei uma voz personalizada:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Em **Adicionar**, **Vozes**, clique em **Criar nova voz**.",
+     "Em **Voz base**, escolha uma voz pronta.",
+     "Em **Nome**, dê um nome. O meu foi **Feirante**.",
+     "Em **Performance da voz**, descreva como ela deve soar (texto abaixo).",
+     "Se quiser, escreva uma frase em **Exemplo de diálogo** para ouvir uma amostra.",
+     "Clique em **Sincronizar** e depois em **Salvar nova voz**."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Descrição da voz da feirante",
+    "linguagem": "texto",
+    "conteudo": "Animada, falando alto, como quem chama freguês na feira."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pela ajuda, as vozes só funcionam em vídeos feitos com **Elementos**, e algumas personalizações de voz só existem em certas regiões. Se o botão **Criar nova voz** não aparecer para você, use duas vozes prontas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 3: escreva a conversa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O pedido tem **quatro peças**: o lugar, quem está na cena, as falas entre aspas na ordem certa e o tom. Este é o meu, já com a correção que eu explico mais abaixo. Troque o nome das vozes pelos que aparecem na sua tela:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "A conversa (Omni Flash, com as duas imagens como elementos)",
+    "linguagem": "texto",
+    "conteudo": "Numa feira de rua de manhã, a feirante atrás da banca de tomates fala com o cliente. A feirante, com a voz Feirante, diz: \"Olha o tomate fresquinho, freguês, três por dez reais!\" O cliente, com a voz [nome da segunda voz], responde: \"Se fizer quatro por dez, eu levo dois quilos.\" Ela ri e diz: \"Fechado, mas só porque é você.\" Sem placas, sem preços escritos e sem nenhum texto na cena. Câmera parada, estilo filme."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Outro jeito de apontar a voz",
+    "texto": "A ajuda do Flow mostra que dá para chamar a voz no pedido com `@Voice`, por exemplo `@Voice: Feirante`. Use o jeito que funcionar melhor na sua tela."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Meu teste: o que saiu certo e o que saiu errado"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pedi **duas versões em 360p**, de 8 segundos, e esperei cerca de dois minutos. As duas falaram o texto certo, em português, cada personagem na sua vez. A boca acompanhou de forma razoável, não perfeita. E apareceu algo que eu não pedi: uma placa escrita \"tomate R$ 2,50\" no meio de uma conversa de três por dez."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A [página de idiomas do Flow](https://support.google.com/flow/answer/16893918) aceita português, mas recomenda pedidos em inglês. Então fiz a mesma cena de dois jeitos: tudo em português, e a descrição em inglês com as falas em português. Nas quatro versões as falas saíram certas, e nas quatro apareceu a placa. **Deu empate**, então escreva no idioma em que você pensa melhor."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Placa com preço inventado.** Acrescentei no pedido \"sem placas, sem preços escritos e sem nenhum texto\". Funcionou em 360p, mas na primeira em 720p a placa voltou. Só a segunda saiu limpa.",
+     "**Fala repetida ao estender a cena.** Veja no passo 4.",
+     "**Personagens parecidos.** Acontece quando a descrição dos dois é quase igual. Descreva idade, roupa e cabelo bem diferentes."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Passo 4: continue a conversa e baixe o vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para continuar, clique no **+** no fim da linha do tempo e em **Estender**. Pela ajuda, estender é para assinantes e custa o mesmo por segundo: 1 crédito em 360p e 3 em 720p. Eu aumentei 6 segundos em 720p por 18 créditos, com esta fala:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Continuação",
+    "linguagem": "texto",
+    "conteudo": "O cliente pergunta: \"E a cebola, tá quanto?\" A feirante aponta para a banca ao lado e responde: \"Essa eu deixo por cinco o quilo.\""
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A cena ficou com 14 segundos, mas a feirante repetiu \"cinco o quilo\" duas vezes e as placas voltaram, embaralhadas. **Assista até o fim antes de baixar.** Para salvar, eu escolhi **720p tamanho original**. A ajuda diz que assinantes podem aumentar para 1080p sem custo em cenas de até 10 segundos; na minha cena estendida, de 14, o menu de download só ofereceu 720p e GIF."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Segundo exemplo: anúncio para pequeno negócio"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Um uso prático: dois barbeiros apresentando a promoção de uma barbearia inventada, em formato em pé para status e Reels."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Anúncio da barbearia (fictícia)",
+    "linguagem": "texto",
+    "conteudo": "Dois barbeiros dentro da Barbearia Corte Certo olham para a câmera. O primeiro diz: \"Terça é dia de corte e barba por quarenta e cinco reais.\" O segundo completa: \"E quem trouxer um amigo ganha a sobrancelha.\" Formato em pé, clima animado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As falas e a boca ficaram boas, mas os dois saíram quase com o mesmo rosto e a tesoura deformou. Para corrigir, descreva cada barbeiro bem diferente do outro, ou crie as imagens antes e use como elementos, como na feira."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cuidados antes de postar e o meu veredito"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Não use o rosto ou a voz de uma pessoa real** sem autorização, seja famosa ou alguém que você conhece.",
+     "**Marque o vídeo no YouTube.** A [ajuda do YouTube](https://support.google.com/youtube/answer/14328491) pede que você informe quando a cena parece real e não aconteceu. A opção fica na hora do envio, em uso de IA.",
+     "**Preço é na edição.** Para mostrar preço, escreva o texto na edição do vídeo, não deixe a IA desenhar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**O que passou:** as falas em português e a voz de cada personagem. **O que não passou:** texto aparecendo sozinho na cena, repetição na extensão e rostos parecidos. Serve para um anúncio curto de bairro, desde que você confira cada segundo. Tudo o que eu mostrei, com a barbearia, custou **130 créditos** no meu teste."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Personagens com fundo liso.",
+     "Os dois como elementos no Omni Flash.",
+     "Uma voz para cada um.",
+     "No pedido: lugar, quem fala, falas entre aspas e tom.",
+     "Peça a cena sem nenhum texto.",
+     "Teste em 360p e só depois faça em 720p."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Que conversa você faria com dois personagens assim? Conta nos comentários do vídeo, que a mais criativa pode virar o próximo teste."
+   }
+  ]
+ },
+ {
+  "slug": "criar-app-com-ia-no-gemini-canvas-sem-programar",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Como criar um app com IA no Gemini sem programar: do desenho ao app de pedidos no Canvas, com o erro, o conserto e onde os dados ficam",
+  "tituloSeo": "Como criar um app no Gemini sem programar (Canvas)",
+  "descricaoSeo": "Do desenho ao app de pedidos no Canvas do Gemini: como desenhar, os pedidos para copiar, o erro e o conserto, onde os dados ficam e o teste no grátis.",
+  "resumo": "Desenhei a tela de um app de pedidos de bolo de pote e o Canvas do Gemini transformou em um app que funciona. Aqui está o passo a passo, os pedidos para copiar e as duas surpresas: o app quebrou no meio e os pedidos não ficaram onde eu pedi.",
+  "tituloVideo": "Como criar um app com IA no Gemini sem programar",
+  "palavras": [
+   "como criar um app com IA",
+   "criar app no Gemini",
+   "Gemini Canvas",
+   "criar app sem programar",
+   "transformar desenho em app",
+   "app de pedidos com IA",
+   "Canvas do Gemini grátis"
+  ],
+  "respostaCurta": "Desenhe a tela com o **nome de cada item**, abra o **Canvas** no Gemini, envie a imagem e peça: **transforme este desenho em um app que funciona**, informando valores e idioma. Depois teste, tente fazer o app errar e **recarregue a página**: no meu teste, a tela e as contas saíram certas de primeira, mas **guardar os pedidos precisou de um pedido extra**.",
+  "faq": [
+   {
+    "pergunta": "Dá para criar um app no Gemini de graça?",
+    "resposta": "O Canvas aparece no plano grátis, pela página oficial de planos. Na minha conta sem pagar o app foi criado e calculava o total, mas o limite acabou no mesmo dia, depois de outros testes. Não repeti ali o salvamento nem o conserto."
+   },
+   {
+    "pergunta": "Preciso saber programar para usar o Canvas?",
+    "resposta": "Não. Eu só escrevi pedidos em português. Quando apareceu erro, usei o botão Corrigir erro que veio no próprio aviso. O código fica disponível na aba Código, se você quiser ver."
+   },
+   {
+    "pergunta": "O app do Canvas salva os dados?",
+    "resposta": "Só depois que eu pedi. Na primeira versão, os pedidos sumiam ao recarregar. Depois do pedido, eles passaram a ficar num banco de dados na nuvem do Google, dentro do Canvas. A ajuda do Google diz que apps podem salvar dados entre sessões e aparelhos."
+   },
+   {
+    "pergunta": "Posso baixar o app e usar fora do Gemini?",
+    "resposta": "Abrir, abre. No meu teste, o arquivo baixado funcionou, mas a lista zerou ao recarregar, porque o banco de dados do Canvas não vai junto. Fora do Gemini, ele ainda não guarda os pedidos."
+   },
+   {
+    "pergunta": "Quem tem o link do app pode mexer nos dados?",
+    "resposta": "Pode. Pela ajuda do Google, qualquer pessoa com o link público consegue ver e editar os dados do app. Por isso não compartilhe um app com pedidos ou dados de clientes reais."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Dá para **criar um app com IA no Gemini sem programar**, partindo de um desenho. Eu desenhei a tela de um app de pedidos para uma lojinha de bolo de pote, e o **Canvas** transformou em um app que calcula o total, anota o pedido, separa os potes por sabor e monta a mensagem para o cliente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Só que no meio ele quebrou, e depois eu descobri que os pedidos não estavam guardados onde eu pedi. Aqui está tudo por escrito, do começo ao fim, com os pedidos para copiar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravado numa conta com o Google AI Pro (plano pago), no navegador do computador, em 13/12/2026. Também testei numa conta sem pagar, e conto o resultado no fim. A lojinha, os clientes e os pedidos são inventados, e os desenhos foram feitos no computador, imitando uma folha."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como desenhar a tela para dar certo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Não precisa ser bonito. O que importa é **escrever o nome de cada coisa**, porque cada palavra vira uma pista para a IA. No meu desenho tinha: o título, o campo do nome do cliente, a escolha do sabor com as três opções, um botão de menos e um de mais para a quantidade, o total, o botão de adicionar e a lista de pedidos embaixo. Três cuidados:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Escreva com **letra de forma**, para a foto ser lida sem dúvida.",
+     "Desenhe **caixa** onde a pessoa digita e **retângulo** onde ela clica.",
+     "Coloque as **opções por extenso**, como chocolate, ninho e morango. Se escrever só \"sabor\", ele vai ter que adivinhar."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como enviar o desenho no Canvas"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra o [Gemini](https://gemini.google.com) no navegador.",
+     "No meu teste, cliquei no botão **+**, depois em **Mais ferramentas**, e escolhi **Canvas**.",
+     "Clique no **+** outra vez, em **Enviar arquivos**, e escolha a imagem do desenho.",
+     "Escreva o pedido e envie."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O próprio Google mostrou esse caminho num [post oficial de novembro de 2026](https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/), com a foto de um rascunho e um pedido curto em inglês. O meu pedido foi este:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Primeiro pedido, junto com a imagem",
+    "linguagem": "texto",
+    "conteudo": "Transforme este desenho em um app que funciona. Cada bolo de pote custa R$ 12. Escreva tudo em português."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Repare que eu informei o **preço**, porque ele não estava no desenho, e pedi o **idioma**, para os botões não saírem em inglês."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A primeira versão e os testes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O título saiu igual ao do desenho, os sabores viraram uma lista, o menos e o mais funcionaram e o total já aparecia calculado. No canto de cima dá para alternar entre **Prévia**, que é o app funcionando, e **Código**, que é o que ele escreveu. Ver bonito não basta, tem que clicar:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Caminho certo:** Ana, chocolate, 3 potes. O total foi para R$ 36. Depois Bruno, morango, 1 pote. A lista somou R$ 48, que está certo.",
+     "**Tentando errar:** apaguei o nome e cliquei em adicionar. Ele mostrou um aviso pedindo o nome. Cliquei várias vezes no menos e a quantidade parou em 1. Eu não pedi essas proteções, ele colocou sozinho.",
+     "**Recarregando:** recarreguei a página e a lista voltou **vazia**. Para uma lojinha, isso é perder encomenda."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Sempre recarregue antes de confiar",
+    "texto": "Se o app guarda alguma coisa, feche e abra de novo antes de usar de verdade. É assim que você descobre se ele lembra das informações ou só parece lembrar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Pedindo para salvar, o erro e o conserto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Voltei para a conversa e pedi, em português comum, para salvar os pedidos. No mesmo passo, pedi o resumo de produção e a mensagem para o WhatsApp:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para salvar",
+    "linguagem": "texto",
+    "conteudo": "Os pedidos somem quando eu recarrego. Faça o app salvar os pedidos neste aparelho."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Resumo do dia e mensagem para o WhatsApp",
+    "linguagem": "texto",
+    "conteudo": "Adicione um resumo do dia com quantos potes de cada sabor eu preciso fazer, e um botão que monta a mensagem do pedido para o WhatsApp."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E aqui ele quebrou. Apareceu o aviso **Algo deu errado**, dizendo que houve um problema ao executar o código, e o botão de adicionar parou de funcionar. O conserto foi um clique: no próprio aviso tinha o botão **Corrigir erro**. O Gemini leu o problema, mexeu no código e devolveu uma versão nova."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se o erro continuar, descreva com as suas palavras o que você clicou e o que deveria ter acontecido. Pela [ajuda oficial do Canvas](https://support.google.com/gemini/answer/16047321), dentro de **Código** também existe a opção **Show console**, que mostra os erros da prévia, se você quiser ver o que aconteceu."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois de um conserto, **repita os testes desde o começo**. Lancei 3 potes de chocolate para a Ana, 1 de morango para o Bruno e 3 de ninho para a Carla. Recarreguei e os três continuaram lá. Conta: 7 potes a R$ 12 dá R$ 84. Bateu."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O resumo de produção e a mensagem para o WhatsApp"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Embaixo da lista apareceu **quantos potes faltam de cada sabor**. Quando marquei o pedido da Ana como entregue, o nome ficou riscado e o chocolate que faltava caiu de 3 para 0. Em cada pedido também veio um ícone verde: ele **não envia nada sozinho**, só copia um texto pronto com nome, quantidade, sabor e total. Você abre a conversa e cola. Conferi e os números batiam."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Onde os pedidos ficam guardados (a surpresa)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Eu pedi para salvar **neste aparelho**, e não foi isso que ele fez. Olhando o código, o Gemini ligou o app a um **banco de dados do Google, na nuvem**, que funciona dentro do Canvas. A [ajuda do Google](https://support.google.com/gemini/answer/16047321) confirma que apps do Canvas podem salvar dados entre sessões e aparelhos. Por isso os pedidos não somem mais."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Fora do Gemini:** baixei o código e abri o arquivo no computador. O app funcionou, mas ao recarregar a lista zerou. O banco de dados do Canvas não vai junto.",
+     "**Exportar:** no meu teste apareceram duas opções, levar para o Google Sites ou baixar o código. Só testei o arquivo baixado.",
+     "**Compartilhar:** cria um link público. Pela ajuda do Google, **qualquer pessoa com o link pode ver e editar os dados do app**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado com os dados",
+    "texto": "Não coloque no app documento, endereço completo, telefone ou cartão de ninguém. E não compartilhe o link de um app que tem pedidos de clientes reais."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Segundo teste: um caderno de fiado"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para ver se não foi sorte, desenhei um **caderno de fiado**: nome, valor, o que a pessoa levou, um botão de anotar, um de pagou e o total a receber. O pedido foi ainda mais curto:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do caderno de fiado",
+    "linguagem": "texto",
+    "conteudo": "Transforme este desenho em um app que funciona. Escreva tudo em português."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Saiu um caderno com cara de papel. Anotei R$ 25,50 e R$ 12,00, e o total a receber mostrou R$ 37,50, com um botão de pagou em cada linha. Na resposta, o Gemini escreveu que o total **ficava salvo automaticamente no navegador**. Recarreguei e o caderno voltou em branco, pelo menos dentro do Canvas. **Não acredite no que a resposta diz que o app faz. Acredite no que você testou.**"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Para que serve, e como foi na conta sem pagar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nos dois desenhos, a tela e as contas saíram certas de primeira. O que falhou foi **guardar as informações**. Quando o seu app precisar lembrar de algo, peça com todas as letras e faça o teste de recarregar. Na minha opinião, serve para tirar uma ideia do papel, mostrar para alguém e organizar os pedidos de um negócio pequeno dentro do Gemini. Ainda não serve para uma loja com várias pessoas anotando, para cobrar pagamento ou para guardar dado sensível. Nos primeiros dias, anote também no caderno e compare."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na conta sem pagar, com o mesmo desenho e o mesmo pedido, o Canvas estava lá e o app foi criado, com o total calculando. O visual saiu diferente, porque cada vez ele monta de um jeito. Não repeti o salvamento nem o conserto, e o limite acabou no mesmo dia, depois de outros testes. Pela [página oficial de planos](https://gemini.google/br/subscriptions/), o Canvas faz parte do plano grátis, e o limite renova a cada 5 horas, até um máximo por semana."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Desenhe a tela com o nome de cada item.",
+     "Abra o Canvas e envie a imagem.",
+     "Peça para transformar em um app que funciona, com os valores e o idioma.",
+     "Teste o caminho certo, tente fazer errar e recarregue a página.",
+     "Se precisar guardar, peça para salvar e teste de novo."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Que tela você desenharia primeiro: agenda de horários, lista de compras ou controle de fiado? Conta nos comentários do vídeo."
+   }
+  ]
+ },
+ {
+  "slug": "plugins-gemini-como-usar-gratis-passo-a-passo",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Plugins do Gemini: como usar de graça, passo a passo, com os testes da Central de produtividade, do Planejamento de viagens e do Negócios",
+  "tituloSeo": "Plugins do Gemini: como usar de graça, passo a passo",
+  "descricaoSeo": "Como instalar e chamar os plugins do Gemini com o @, os pedidos para copiar, o que deu certo e errado nos 3 testes e quando o limite do grátis acaba.",
+  "resumo": "Testei os três plugins do Gemini numa conta grátis. Aqui está onde eles ficam, como chamar do jeito certo com o @, os pedidos para copiar e o que cada um entregou, com os erros.",
+  "tituloVideo": "Plugins no Gemini: como usar de graça, passo a passo",
+  "palavras": [
+   "plugins do Gemini",
+   "como usar plugins no Gemini",
+   "plugins do Gemini são de graça",
+   "Central de produtividade Gemini",
+   "Planejamento de viagens Gemini",
+   "plugin Negócios Gemini",
+   "Gemini organizar caixa de entrada",
+   "limite do Gemini grátis"
+  ],
+  "respostaCurta": "No meu teste, **instalar e usar os plugins do Gemini não pediu pagamento** na conta grátis. Você instala em **Personalizar**, na aba **Descobrir**, e chama o plugin na conversa digitando **@** e **clicando no nome dele na lista**. O que cobra é o **limite de uso**: depois de seis pedidos pesados, o meu grátis acabou e só voltou horas depois.",
+  "faq": [
+   {
+    "pergunta": "Os plugins do Gemini são de graça?",
+    "resposta": "Na minha conta grátis, em 13/12/2026, instalar não pediu cartão e os três plugins funcionaram. Mas eles gastam o limite de uso do Gemini. Depois de seis pedidos, o meu limite daquele período chegou a 100%."
+   },
+   {
+    "pergunta": "Quem pode usar os plugins do Gemini?",
+    "resposta": "Pelo anúncio do Google, contas pessoais de maiores de 18 anos, clientes do Google Workspace e assinantes do Workspace Individual. A ajuda do Google também pede um idioma e uma região compatíveis. Em conta de trabalho, o administrador precisa ter o Gemini ligado."
+   },
+   {
+    "pergunta": "Por que o plugin não aparece para mim?",
+    "resposta": "Os motivos mais comuns são a idade da conta, o idioma ou a região, ou a liberação que ainda não chegou para você. Confira se está na conta certa e procure em Personalizar, na aba Descobrir, ou use a busca no alto."
+   },
+   {
+    "pergunta": "O Gemini usa o plugin sozinho depois de instalado?",
+    "resposta": "Não. Pela ajuda do Google, por enquanto o plugin só entra quando você menciona ele na conversa. Digite @ e clique no nome na lista. Se o nome ficar como texto comum, o plugin não foi chamado."
+   },
+   {
+    "pergunta": "Quanto custa para ter mais limite no Gemini?",
+    "resposta": "A oferta que apareceu para mim foi de R$ 24,99 por mês, que é o preço do Google AI Plus na página oficial de planos, conferida em 15/12/2026. O limite renova a cada 5 horas, até um máximo por semana."
+   },
+   {
+    "pergunta": "Como desinstalar um plugin do Gemini?",
+    "resposta": "No meu teste: abra a página do plugin, clique nos três pontinhos ao lado de Use agora mesmo e escolha Desinstalar. Os apps conectados você desliga na aba Conectores."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Google lançou os **plugins do Gemini** em 10 de dezembro de 2026, e a primeira dúvida de todo mundo é: precisa pagar? Eu testei os três numa conta grátis: **Central de produtividade**, **Planejamento de viagens** e **Negócios**. O Gemini achou um e-mail urgente no meio de 21 conversas, montou três pacotes de viagem e pesquisou docerias de um bairro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui estão, por escrito, o caminho para instalar, o jeito certo de chamar cada plugin (eu errei isso no primeiro teste), os pedidos para copiar e o que saiu errado em cada um."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Testei no plano grátis do Gemini, no navegador do computador, em 13/12/2026. Usei uma conta de teste: os e-mails, a agenda e o negócio são inventados, e troquei os nomes das lojas pesquisadas por letras. Telas, limites e preços podem mudar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que são os plugins do Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Um plugin é um pacote pronto. Dentro dele vêm **habilidades**, que são instruções já escritas para um tipo de tarefa, e os **apps conectados** que o Gemini precisa consultar, como o seu e-mail ou a sua agenda. Em vez de explicar tudo a cada conversa, você chama o pacote pelo nome. Pelo [anúncio oficial do Google](https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html), chegaram três:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Central de produtividade:** resumo do dia com reuniões, tarefas e e-mails perdidos, triagem da caixa de entrada, blocos de foco na agenda e resumo da semana.",
+     "**Planejamento de viagens:** ideias de destino, busca de voo e hotel, roteiro dia a dia, lista do que levar e checagem de visto e passaporte.",
+     "**Negócios:** comparar preço e avaliações com concorrentes, revisar o resultado do mês, preparar reunião com cliente e criar posts de divulgação."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Valem para contas pessoais de **maiores de 18 anos**, para clientes do Google Workspace e para o Workspace Individual. A [ajuda do Google sobre o Personalizar](https://support.google.com/gemini/answer/18736938) também pede que você use o Gemini num idioma e numa região compatíveis."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Onde ficam e como instalar sem pagar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Na barra da esquerda do Gemini, clique em **Personalizar**.",
+     "Fique na aba **Descobrir** e role a página. A Central de produtividade e o Negócios apareceram em **Recursos básicos para empresas**, mesmo sem eu ter empresa. O Planejamento de viagens estava mais para baixo, na parte de viagens. Se preferir, use o **Pesquisar** no alto.",
+     "Clique no **nome do plugin** antes de instalar. A página mostra pedidos de exemplo, os apps que ele usa e a lista de habilidades. A Central de produtividade tinha oito.",
+     "Clique em **Instalar**. Na ajuda do Google o botão aparece como **Adicionar**. Na minha conta não pediu cartão: o botão virou **Use agora mesmo** na hora."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Leia antes de liberar seus dados",
+    "texto": "A Central de produtividade consulta e-mail, agenda, arquivos e contatos. Se algum não estiver conectado, o Gemini pede para conectar. Se a sua caixa tem documento de cliente, exame ou dado de outras pessoas, pense duas vezes. No Negócios, abriu uma janela oferecendo Google Ads, Perfil da Empresa e Canva: são opcionais, eu não conectei nenhum e a pesquisa funcionou."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como chamar o plugin do jeito certo (o erro que eu cometi)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No primeiro teste eu digitei o @, escrevi o pedido e mandei, sem escolher o nome na lista. A resposta até parecia boa, mas ele tinha olhado **só a agenda**: nada de e-mail, nada de prazo. O plugin nem tinha entrado na conversa. A ajuda do Google confirma: por enquanto, **o plugin só funciona quando você menciona ele**. O jeito certo:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique na caixa de mensagem e digite **@**.",
+     "Abre uma lista com habilidades e conectores. Comece a escrever o nome, por exemplo `Central`.",
+     "Clique na opção. O nome tem que ficar **destacado, com o ícone colorido** ao lado. Se ficou como texto comum, não funcionou.",
+     "Só então complete o pedido e envie."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Teste 1 e 2: Central de produtividade"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Planejar o dia (escolha o plugin na lista do @)",
+    "linguagem": "texto",
+    "conteudo": "@Central de produtividade planeje meu dia de amanhã."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na primeira linha ele listou as fontes que consultou: **Agenda, Gmail dos últimos 7 dias, Tarefas e Keep**. Trouxe os três compromissos, avisou que nenhum tinha local ou link de vídeo, lembrou de um boleto de R$ 900 que vencia em dois dias e apontou duas pessoas esperando resposta. No fim, sugeriu blocos de foco e uma tarefa para pagar o boleto."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Organizar a caixa de entrada",
+    "linguagem": "texto",
+    "conteudo": "@Central de produtividade organize minha caixa de entrada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse demorou mais, e valeu. Ele analisou **21 conversas não lidas** e separou por cor: 1 urgente, 2 de prioridade alta, 3 médias, 3 baixas e 12 que não pedem nada. Nas que pedem resposta, deu a ação e uma estimativa em minutos. E entendeu que o \"amanhã\" de um e-mail de sábado já era hoje."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**O que saiu estranho:** sobraram códigos como `[cite: 3]` no meio do texto, um botão veio em inglês e o resumo é longo. Ponto a favor: ele **não enviou nem mudou nada**. Perguntou se eu queria rascunhos ou marcadores e esperou. Mesmo assim, leia cada rascunho antes de enviar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Teste 3: Planejamento de viagens"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Planejar uma viagem",
+    "linguagem": "texto",
+    "conteudo": "@Planejamento de viagens planeje 3 dias em Gramado para duas pessoas, saindo de São Paulo em março de 2027, com até 4 mil reais no total."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele sugeriu voar para Caxias do Sul, que fica perto, e montou três pacotes com voo, transporte até o hotel e duas diárias: **R$ 1.354**, **R$ 1.842** e **R$ 2.169**. Em cada um mostrou quanto sobrava para comida e passeios e de qual site veio o preço. Eu somei as linhas e as contas fecham."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira antes de reservar",
+    "texto": "Um valor de transporte ele mesmo marcou como estimativa, e passagem muda de uma hora para outra. Ele também não achou a política de cancelamento. Use como mapa de opções e confirme tudo na tela final do site antes de pagar. Eu não reservei nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Também perguntei se brasileira pode ir de avião para Buenos Aires só com o RG, pedindo a fonte oficial. Ele disse que sim e citou o Itamaraty, mas as etiquetas ao lado das frases eram de blogs e empresas, não do governo. **Em documento de viagem, abra a página oficial** do governo e leia a regra lá."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Teste 4: Negócios (pesquisa de concorrentes)"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pesquisar concorrentes",
+    "linguagem": "texto",
+    "conteudo": "@Negócios pesquise meus concorrentes: vendo bolo de pote por encomenda no meu bairro, a 12 reais a unidade."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo eu inventei uma vendedora no bairro Portão, em Curitiba. Veio uma tabela com destaque, preço publicado e avaliação de cada loja, depois onde eu ganho e onde perco, e três ações simples: informar o peso do pote, montar caixas de 6 ou 12 para festas e pedir avaliação a quem comprou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Onde a pesquisa falha:** o primeiro concorrente vendia torta no pote, outro nem ficava no bairro, e em três linhas o preço veio como `price not posted` (preço não publicado). Mais da metade da comparação de preço ficou em branco. Serve para descobrir **quem olhar**, não para decidir o seu preço. Essa conta você faz com o seu custo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Afinal, é de graça? O limite do plano grátis"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois de **seis pedidos**, contando o que deu errado, apareceu o aviso de limite atingido, com o horário de volta. Na página de uso, o limite daquele período estava em 100% e o da semana em 10%. Pela [página oficial de planos](https://gemini.google/br/subscriptions/), o limite renova **a cada 5 horas, até um máximo por semana**, e depende do tamanho do pedido. A oferta que apareceu foi o **Google AI Plus, por R$ 24,99 por mês** (preço conferido em 15/12/2026)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Resumindo: instalar e usar não custa nada, mas o grátis acaba rápido com pedidos pesados como a triagem da caixa de entrada. Comece pelo pedido que mais importa para você."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como desinstalar e o placar dos testes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meu teste, para tirar um plugin: abra a página dele, clique nos **três pontinhos** ao lado de **Use agora mesmo** e escolha **Desinstalar**. Os apps conectados você desliga na aba **Conectores**. Vale passar por lá e desligar o que não usa."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Central de produtividade:** cruzou agenda, e-mail e prazos. Confira os rascunhos antes de enviar.",
+     "**Planejamento de viagens:** comparou pacotes rápido. Confira preço, cancelamento e documentos.",
+     "**Negócios:** mostrou quem olhar e deu três ideias. Confira se o produto e o bairro batem.",
+     "**Nos três:** chame pelo nome na lista do @ e guarde os pedidos grandes para quando o limite estiver cheio."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Qual dos três resolveria um problema seu esta semana: o dia a dia, a viagem ou o negócio? Conta nos comentários do vídeo e mande o pedido que você quer ver testado no plano grátis."
+   }
+  ]
+ },
+ {
+  "slug": "claude-ia-gratis-quanto-custa-como-usar",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 8,
+  "titulo": "Claude IA é grátis? Quanto custa o Claude em reais, os planos e como usar: as 8 dúvidas mais buscadas, com os pedidos para copiar",
+  "tituloSeo": "Claude IA é grátis? Quanto custa e como usar (2026)",
+  "descricaoSeo": "O Claude tem plano grátis, com limite. Veja quanto custa cada plano, o preço em reais, como criar a conta, 4 pedidos para copiar e a chave de privacidade.",
+  "resumo": "As 8 dúvidas mais buscadas sobre o Claude, a IA da Anthropic, respondidas com a página oficial e a ajuda: se é grátis, quanto custa, preço em reais, conta, limite, Claude ou Gemini e privacidade, com os 4 pedidos do vídeo prontos para copiar.",
+  "tituloVideo": "Claude IA É Grátis? Quanto Custa e Como Usar: 8 Dúvidas Respondidas (2026)",
+  "palavras": [
+   "Claude IA é grátis",
+   "quanto custa o Claude",
+   "Claude preço em reais",
+   "como usar o Claude",
+   "planos do Claude",
+   "Claude Pro preço",
+   "limite do Claude grátis",
+   "Claude ou Gemini",
+   "Claude privacidade treinamento"
+  ],
+  "respostaCurta": "Sim, o **Claude tem plano grátis**, com uso limitado que renova a cada **5 horas** e também tem um **limite semanal**. Os planos pagos, na página oficial conferida em 15/12/2026, são: **Pro US$ 20 por mês** (ou US$ 200 por ano), **Max US$ 100** e **Ultra US$ 200** por mês, **sem impostos**. Em reais, o valor que vale é o que aparece **na sua tela de assinatura**, antes de confirmar.",
+  "faq": [
+   {
+    "pergunta": "O Claude é grátis?",
+    "resposta": "Sim. O plano Gratuito custa US$ 0 e inclui conversa na web, no computador e no celular, pesquisa na web, criação de arquivos, artefatos e conexão com apps. O uso é limitado e renova a cada 5 horas, com um limite semanal."
+   },
+   {
+    "pergunta": "Quanto custa o Claude Pro em reais?",
+    "resposta": "A página oficial mostra US$ 20 por mês, sem impostos. A ajuda do Claude diz que o preço pode aparecer na moeda do seu país e que no app de celular pode ser diferente. O valor que vale é o da sua tela de assinatura, antes de confirmar."
+   },
+   {
+    "pergunta": "Precisa de senha para entrar no Claude?",
+    "resposta": "Não. Pela ajuda oficial, você entra com a Conta do Google, com a Apple ou com e-mail, que manda um link de login. Não dá para criar uma senha só do Claude. Na primeira vez, ele pede um celular para verificação por SMS, e é preciso ter 18 anos ou mais."
+   },
+   {
+    "pergunta": "O que fazer quando o limite do Claude grátis acaba?",
+    "resposta": "No grátis, a saída é esperar renovar: o limite volta a cada 5 horas, e o semanal volta no dia que aparece em Configurações, Uso. Créditos extras só existem nos planos pagos."
+   },
+   {
+    "pergunta": "O Claude usa as minhas conversas para treinar a IA?",
+    "resposta": "Pode usar, se a opção estiver ligada. Para desligar: clique no seu nome, Configurações, Privacidade, e desligue a opção de ajudar a melhorar os modelos de IA. Os chats anônimos, do ícone de fantasma, não são usados no treinamento."
+   },
+   {
+    "pergunta": "Claude ou Gemini: qual é melhor?",
+    "resposta": "Depende da sua rotina. O Gemini usa a mesma conta do Gmail e cria imagens com o Nano Banana. O Claude pede uma conta à parte e aceita até 20 arquivos por conversa. O melhor teste é mandar o mesmo pedido para os dois."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O **Claude** apareceu entre os assuntos que mais cresceram nas buscas do Google no Brasil em 2026, e uma pergunta não para de aparecer: **quanto custa o Claude?** Eu juntei as oito dúvidas que o pessoal mais pesquisa sobre essa inteligência artificial e respondi cada uma, conferindo na página oficial e na ajuda do Claude."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui estão, por escrito, as respostas e os **4 pedidos do vídeo para copiar**: resumir um PDF, reescrever um e-mail difícil, organizar gastos numa tabela e criar um checklist. E no final, a dúvida que mais gente esquece: se as suas conversas treinam a IA."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Eu uso só o plano Gratuito, no navegador. Preços, limites e nomes de botões foram conferidos nas páginas oficiais em 15/12/2026 e podem mudar. Este post não é patrocinado. Os arquivos, nomes e valores dos exemplos são inventados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 1: o que é o Claude?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Claude é um assistente de inteligência artificial da **Anthropic**, uma empresa americana. Funciona como uma conversa: você escreve, manda arquivos, e ele responde, resume, reescreve e cria coisas, como tabelas, documentos e checklists. Dá para usar no navegador, no aplicativo para computador e no celular, com app para iPhone e Android, como mostra a [página Comece com Claude](https://support.claude.com/pt/articles/8114491-comece-com-claude)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 2: o Claude é grátis? Os planos e os preços"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Sim, existe o **plano Gratuito**, com uso limitado. Pela [página oficial de preços](https://claude.com/pricing), ele já inclui conversa na web, no computador e no celular, pesquisa na web, criação de arquivos, memória entre conversas, conexão com apps e artefatos. Os planos individuais, conferidos em 15/12/2026:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Gratuito:** US$ 0, com uso limitado a cada 5 horas e por semana.",
+     "**Pro:** US$ 20 por mês no plano mensal, ou US$ 200 por ano, pago de uma vez (sai US$ 17 por mês). Traz mais uso, o Claude Code para quem programa, Projetos e mais modelos.",
+     "**Max:** US$ 100 por mês, só mensal, com **5 vezes o uso do Pro**.",
+     "**Ultra:** US$ 200 por mês, só mensal. A página de preços diz que contas verificadas não têm o limite de 5 horas e têm **10 vezes o uso semanal do Pro**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na [ajuda em português sobre como escolher um plano](https://support.claude.com/pt/articles/11049762-escolha-um-plano-claude), o plano de US$ 200 ainda pode aparecer com o nome antigo, **Máx 20x**. Para quem só quer conversar, resumir e escrever, o grátis é o ponto de partida."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 3: quanto custa o Claude em reais?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A resposta honesta é: depende. A página de preços avisa que **os valores não incluem impostos**. A [ajuda do plano Pro](https://support.claude.com/pt/articles/8325606-o-que-e-o-plano-pro) diz que o preço aparece **na moeda do seu país, onde houver suporte**, que em algumas regiões o imposto já vem incluído e em outras entra no pagamento, e que no app de celular você deve olhar o valor na loja de aplicativos."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "O preço que vale é o da sua tela",
+    "texto": "Por isso eu não coloco aqui um número em reais que pode estar errado. Abra a tela de assinatura, veja o valor final e só confirme se fizer sentido para você. Os preços podem mudar a qualquer momento."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 4: como criar a conta e usar no celular"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Entre em **claude.ai**.",
+     "Escolha **Continuar com Google**, **Continuar com Apple** ou **Continuar com email**. No e-mail chega um link para você entrar, sem senha. Pela [ajuda de login](https://support.claude.com/pt/articles/13189465-faca-login-em-sua-conta-claude), não existe senha própria do Claude.",
+     "Na primeira vez, ele pede um **número de celular** e manda um código de 6 dígitos por SMS. Pela [ajuda da verificação](https://support.claude.com/pt/articles/8287232-verifique-seu-numero-de-telefone), não aceita telefone fixo nem número de aplicativo, e depois não dá para trocar o número.",
+     "É preciso ter **18 anos ou mais**.",
+     "Se aparecer a tela dos termos de uso, leia com calma antes de aceitar. Essa decisão é sua.",
+     "No celular, baixe o app **Claude** na Play Store ou na App Store e entre com a mesma conta."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se a tela vier em inglês: clique no **ícone do seu perfil**, no canto de baixo à esquerda, abra **Idioma** e escolha **Português (Brasileiro)**, como explica a [ajuda de idioma](https://support.claude.com/pt/articles/10769299-como-usar-claude-no-seu-idioma-preferido). Ele responde no idioma em que você escreve."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 5: o que dá para fazer? 4 pedidos para copiar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Pedido 1, resumir um PDF.** Clique no **+** no canto da caixa de mensagem, escolha **Adicionar arquivos ou fotos**, envie o PDF e cole o pedido. Pela [ajuda de arquivos](https://support.claude.com/pt/articles/8241126-carregar-arquivos-para-claude), ele lê o texto de PDFs de até **1.000 páginas** e também gráficos e imagens em PDFs de até **100 páginas**, com até **20 arquivos por conversa**."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 1: resumir um PDF (envie o arquivo junto)",
+    "linguagem": "texto",
+    "conteudo": "Resuma este PDF em 5 tópicos curtos, em linguagem simples. Depois, liste os prazos e números importantes que aparecem nele."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Pedido 2, reescrever um e-mail difícil.** Cole o seu rascunho no lugar indicado. Se a resposta vier longa, mande em seguida só `Deixa mais curto`."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 2: reescrever um e-mail de cobrança",
+    "linguagem": "texto",
+    "conteudo": "Reescreva este e-mail para ficar educado, firme e curto, sem parecer que eu estou brava. É uma cobrança de pagamento atrasado. [cole o seu rascunho aqui]"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Pedido 3, gastos numa tabela.** Cole a sua lista do jeito que ela estiver, bagunçada mesmo. Este é o exemplo inventado que eu usei:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 3: organizar gastos em tabela",
+    "linguagem": "texto",
+    "conteudo": "Organize estes gastos em uma tabela com as colunas Data, Item, Categoria e Valor, e some o total de cada categoria: 3/11 mercado 182,40; 4/11 uber 23,00; 6/11 farmácia 47,90; 9/11 padaria 18,50; 12/11 mercado 96,30; 15/11 ônibus 10,00; 18/11 internet 99,90; 22/11 farmácia 25,00"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Depois: o arquivo de Excel",
+    "linguagem": "texto",
+    "conteudo": "Agora crie um arquivo de Excel com essa tabela para eu baixar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pela [ajuda de criação de arquivos](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude), criar arquivos de Excel, Word, PowerPoint e PDF funciona **em todos os planos, inclusive no grátis**. Se não funcionar, abra **Configurações**, depois **Capacidades**, e ligue a opção de **criar e editar arquivos**. Confira os totais antes de usar a tabela. As planilhas interativas que rodam dentro do Claude, o Sheets, são só dos planos pagos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Pedido 4, um artefato.** O Claude abre o resultado numa janela separada, do lado da conversa, que dá para ajustar e exportar."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 4: checklist de mudança",
+    "linguagem": "texto",
+    "conteudo": "Crie um checklist de mudança de casa, dividido em 4 semanas, com as tarefas de cada semana."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pela [ajuda de artefatos](https://support.claude.com/pt/articles/17153992-o-que-sao-artefatos-e-como-usa-los), qualquer plano cria artefatos, e um documento pode ser exportado para **PDF, Word ou Google Docs**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 6: o limite do grátis acabou. E agora?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Não é um número fixo de mensagens. O uso renova a cada **5 horas**, e também existe um **limite semanal**. Pela [ajuda sobre limites de uso](https://support.claude.com/en/articles/11647753-understanding-usage-limits), conversa longa, arquivo, apps conectados e pesquisa na web gastam mais. Três dicas para render:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Comece uma **conversa nova** quando a atual ficar muito longa.",
+     "**Desligue os apps conectados** que você não está usando naquela conversa.",
+     "Peça para ele **não pesquisar na web** quando você não precisa de informação atual."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em **Configurações**, depois **Uso**, você vê quanto já usou na sessão e quando o limite semanal volta. Créditos extras só existem nos planos pagos. No grátis, a saída é esperar renovar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 7: Claude ou Gemini?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os dois têm plano grátis e fazem muita coisa parecida. Em vez de dizer qual é melhor, aqui vão diferenças práticas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Conta:** o Gemini usa a mesma Conta do Google do seu Gmail. O Claude pede uma conta à parte, com confirmação de celular.",
+     "**Conexões:** os dois se conectam ao Gmail e ao Drive. Pela [ajuda dos conectores do Google](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors), no Claude o Gmail, a Agenda e o Drive estão disponíveis para todos os usuários.",
+     "**Imagens:** o Gemini cria imagens com o [Nano Banana](https://gemini.google/br/overview/image-generation/). O Claude é mais voltado para texto, arquivos e artefatos.",
+     "**Arquivos:** o Claude aceita até 20 arquivos por conversa e PDFs longos."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se a sua rotina já está toda no Google, o Gemini está ali do lado. Se você trabalha muito com documentos e textos longos, vale testar o Claude. O melhor teste é mandar **o mesmo pedido para os dois** e comparar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Dúvida 8: as suas conversas treinam a IA?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pode ser que sim, se a opção estiver ligada. Para decidir, siga o caminho da [página oficial de privacidade](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings):"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique no seu nome ou na sua foto.",
+     "Abra **Configurações** e depois **Privacidade**.",
+     "Veja a opção de **ajudar a melhorar os modelos de IA** (em inglês, Help improve our AI models). Se não quiser, desligue."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Desligada, as conversas novas não entram no treinamento. O que já foi usado antes não sai. Para uma pergunta que você não quer no histórico, use o **chat anônimo**: o **ícone de fantasma**, no canto de cima à direita de uma conversa nova. Pela [ajuda do chat anônimo](https://support.claude.com/pt/articles/12260368-use-incognito-chats), ele não fica no histórico, não usa a memória e não é usado no treinamento, e funciona em todos os planos."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Regra de sempre",
+    "texto": "Nunca coloque senha, número de documento, dado bancário ou dado de saúde em nenhuma IA, nem no chat anônimo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ficou alguma dúvida que não estava nesta lista? Deixe nos comentários do vídeo, porque ela pode virar o próximo."
+   }
+  ]
+ },
+ {
+  "slug": "como-usar-o-gemini-do-zero-guia-para-iniciantes",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Como usar o Gemini do zero: guia para iniciantes da IA grátis do Google, com a fórmula do bom pedido e os pedidos para copiar",
+  "tituloSeo": "Como usar o Gemini do zero: guia grátis para iniciantes",
+  "descricaoSeo": "Como usar o Gemini do zero: entrar no PC e no celular, a fórmula do bom pedido, PDF, Deep Research, imagens, habilidades, Live e os 5 erros de iniciante.",
+  "resumo": "A aula de Gemini do zero por escrito: como entrar, conhecer a tela, pedir do jeito certo, mandar PDF, pesquisar com fontes, criar imagem e habilidade, conversar por voz, proteger a sua privacidade e fugir dos 5 erros de iniciante.",
+  "tituloVideo": "Como Usar o Gemini do Zero: Curso Grátis para Iniciantes (2026)",
+  "palavras": [
+   "como usar o gemini",
+   "gemini do zero",
+   "gemini para iniciantes",
+   "gemini é grátis",
+   "como usar o gemini no celular",
+   "prompt gemini",
+   "habilidades gemini",
+   "ia do google grátis"
+  ],
+  "respostaCurta": "Entre em **gemini.google.com** no computador ou baixe o app **Gemini** do Google no celular e faça login com a sua conta do Google. Escreva o pedido na caixa de texto, de preferência com a fórmula **quem ele deve ser + o que você quer + o contexto + o formato da resposta**. O uso básico é **grátis**, com limites; os planos pagos dão limites maiores e recursos extras.",
+  "faq": [
+   {
+    "pergunta": "O Gemini é grátis?",
+    "resposta": "É. Pela página oficial de planos, conferida em 15/12/2026, o plano sem custo inclui seleção automática de modelo (com o Gemini 4 Hydrogen), criar e editar imagens, Deep Research, Gemini Live, Canvas e habilidades. O Google AI Plus, o Pro e o Ultra dão limites maiores e extras, como gerar vídeo."
+   },
+   {
+    "pergunta": "Como usar o Gemini no celular?",
+    "resposta": "Instale o app Gemini do Google pela Play Store (Android) ou pela App Store (iPhone), abra e entre com a sua conta do Google. Com o histórico ativado, as conversas aparecem também no computador."
+   },
+   {
+    "pergunta": "Qual a idade mínima para usar o Gemini?",
+    "resposta": "Com conta pessoal, dá para usar a partir dos 13 anos (ou a idade do seu país). Alguns recursos são só para maiores de 18, como o Nano Banana 3, o Deep Research, as habilidades e as Tarefas."
+   },
+   {
+    "pergunta": "Como fazer um bom prompt no Gemini?",
+    "resposta": "Diga quem ele deve ser, o que você quer, o contexto (para quem e qual a situação) e o formato da resposta, como uma tabela ou uma lista. Peça uma coisa de cada vez e continue a conversa para ajustar."
+   },
+   {
+    "pergunta": "O que aconteceu com os Gems?",
+    "resposta": "Eles viraram habilidades. Pela ajuda oficial, nas contas pessoais de maiores de 18, os Gems ficaram só para leitura em 17/11/2026 e saem do Gemini em 17/12/2026, quando são convertidos em habilidades automaticamente."
+   },
+   {
+    "pergunta": "Como apagar o histórico do Gemini?",
+    "resposta": "Nas configurações do Gemini, abra o Histórico. Dá para apagar uma conversa, um período ou tudo, e escolher a exclusão automática: o padrão é 18 meses, e dá para trocar para 3 ou 36 meses."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Nunca abriu o **Gemini** na vida? Esta aula é para você. O Gemini é a inteligência artificial do Google: você conversa com ele escrevendo ou falando, e ele explica um assunto difícil, escreve uma mensagem, organiza uma lista, analisa uma foto ou cria uma imagem."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui está, por escrito, tudo o que eu mostro no vídeo: como entrar, conhecer a tela, pedir do jeito certo e usar os recursos principais, um por um, com os pedidos prontos para copiar. No fim, os 5 erros de iniciante. Um aviso desde já: **o Gemini pode errar**, e a decisão final é sempre sua."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravado em dezembro de 2026, no computador (gemini.google.com) e no app do celular, com uma conta de teste sem plano pago. O contrato, a lanchonete e os dados dos exemplos são inventados. Nunca mande senha, número de cartão ou documento numa conversa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O Gemini é grátis? O que é pago"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Sim, com uma conta do Google você usa sem pagar. Pela [página oficial de planos do Gemini](https://gemini.google/br/subscriptions/), o plano sem custo inclui:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Seleção automática de modelo**, com acesso ao Gemini 4 Hydrogen.",
+     "**Criar e editar imagens.**",
+     "**Deep Research**, a pesquisa aprofundada.",
+     "**Gemini Live**, a conversa por voz, e o **Canvas**.",
+     "**Habilidades** e o **Gemini Notebook**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os planos **Google AI Plus**, **Pro** e **Ultra** dão limites de uso maiores e recursos extras, como gerar vídeo dentro do app. Para começar, você não precisa pagar nada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como entrar no computador e no celular"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**No computador:** abra o navegador (Chrome, Edge, Firefox ou Safari) e entre em gemini.google.com. Clique em **Fazer login** e use a sua conta do Google, a mesma do Gmail. Também existe o app do Gemini para Windows.",
+     "**No Android:** abra a Play Store, procure Gemini e instale o app do Google.",
+     "**No iPhone:** na App Store, procure Gemini e baixe o app oficial do Google.",
+     "Entre com a sua conta. Com o histórico ativado, as conversas do celular aparecem no computador, e o contrário também."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com conta pessoal, a idade mínima é 13 anos (ou a do seu país). Alguns recursos são só para maiores de 18, e eu aviso em cada um. Dá para testar sem login em alguns aparelhos, mas histórico, envio de arquivos e criação de imagem pedem a conta, segundo a [ajuda oficial de como usar o Gemini](https://support.google.com/gemini/answer/13275745?hl=en&co=GENIE.Platform%3DAndroid)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**A tela:** no meio fica a caixa de texto. Nela tem o botão de **+**, por onde você manda foto e PDF e abre ferramentas, e o menu de modelos, que você pode deixar no automático. Na lateral ficam as conversas recentes e o botão **Nova conversa**. Ao lado dele fica a conversa temporária, que não aparece nas conversas recentes nem na atividade e não é usada para treinar a IA do Google."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A primeira conversa e a fórmula do bom pedido"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Comece do jeito mais simples. Depois, continue a conversa, como num chat com uma amiga: ele lembra do que vocês estavam falando."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Primeira conversa",
+    "linguagem": "prompt",
+    "conteudo": "Me explica o que é inflação como se eu tivesse 12 anos.\n\nAgora me dá um exemplo com o preço do pão."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Errou o pedido? Clique em **Editar texto**, ao lado da sua mensagem, corrija e clique em **Atualizar**. Agora, o que mais muda o resultado: o pedido para a IA se chama **prompt**, e eu uso uma fórmula de quatro partes: **quem o Gemini deve ser + o que você quer + o contexto + o formato da resposta**. Olha a diferença:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido fraco",
+    "linguagem": "prompt",
+    "conteudo": "Faz um cardápio."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido bom (troque os detalhes)",
+    "linguagem": "prompt",
+    "conteudo": "Você é uma nutricionista. Monte um cardápio de almoço para 5 dias, para uma família de 4 pessoas, com comida simples e barata. Responda numa tabela com prato, ingredientes e tempo de preparo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meu teste, com o pedido fraco ele parou e perguntou para que era o cardápio. Com o pedido bom, a tabela veio pronta para usar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Mandar foto e PDF e pesquisar com fontes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique no **+** (Adicionar arquivos), depois em **Enviar arquivos**, e escolha uma foto ou um PDF. Pela [ajuda oficial de arquivos](https://support.google.com/gemini/answer/14903178), dá para mandar até 10 arquivos por pedido. Eu mandei um contrato de aluguel de exemplo e pedi:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Resumir um PDF (envie o arquivo junto)",
+    "linguagem": "prompt",
+    "conteudo": "Resuma este documento em 5 pontos e me mostre todos os prazos e valores numa lista."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com foto também funciona: mande a foto de um cardápio em outra língua e peça a tradução, ou a de uma planta e pergunte que planta é. Para novidades, no meu teste o modo automático respondeu que não tinha acesso à internet. A saída foi clicar no **+** e escolher **Pesquisar no Google**: aí a resposta veio com as fontes, e é só clicar para conferir."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para uma pesquisa grande, use o **Deep Research**: no **+**, escolha **Deep Research**, escreva o tema, confira o plano (dá para clicar em **Editar plano**) e clique em **Iniciar pesquisa**. Ele lê vários sites e monta um relatório, que costuma levar de 5 a 10 minutos. É para maiores de 18 e tem limite diário, segundo a [ajuda oficial do Deep Research](https://support.google.com/gemini/answer/15719111?hl=en&authuser=1)."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para o Deep Research",
+    "linguagem": "prompt",
+    "conteudo": "Compare os três tipos de financiamento de carro mais comuns no Brasil: como funcionam, vantagens, cuidados e para quem cada um é indicado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Canvas e imagens"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Também no **+** fica o **Canvas**, um espaço do lado da conversa onde o Gemini cria um documento, uma apresentação, uma página da web ou um aplicativo simples, e você ajusta ali mesmo. Quando ficar bom, abra **Compartilhar e exportar** para mandar para o Google Docs. Atenção: compartilhar cria um link que qualquer pessoa com ele consegue abrir."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para o Canvas",
+    "linguagem": "prompt",
+    "conteudo": "Crie uma página de cardápio para a minha lanchonete fictícia \"Lanche da Praça\", com 6 lanches, preços de exemplo e um botão de pedir pelo WhatsApp."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para imagem, clique em **Abrir barra lateral** e em **Imagens**. Escolha um modelo da galeria ou escreva o que quer. Por trás está o **Nano Banana 3**, para maiores de 18, com até 4 imagens por pedido sem plano, pela [ajuda oficial de imagens](https://support.google.com/gemini/answer/14286560?hl=en&co=GENIE.Platform%3DDesktop)."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido de imagem",
+    "linguagem": "prompt",
+    "conteudo": "Uma xícara de café em cima de uma mesa de madeira, com luz da manhã, estilo foto realista."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Habilidades, Gemini Live e Tarefas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os **Gems** estão virando **habilidades**. Pela [ajuda oficial da troca de Gems por habilidades](https://support.google.com/gemini/answer/18560919?hl=en-CO), nas contas pessoais de maiores de 18 eles ficaram só para leitura em 17/11/2026 e saem em 17/12/2026, quando viram habilidades sozinhos. Para criar uma: na barra lateral, **Personalizar**, depois **Habilidades**, **Criar** e **Criar manualmente**. Dê um nome, uma descrição e as instruções. Para usar, digite `/` (ou `@`, conforme a versão) na conversa e escolha."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Instruções da habilidade revisar-mensagem",
+    "linguagem": "texto",
+    "conteudo": "Revise a mensagem que eu colar. Deixe o texto educado, claro e curto, em português do Brasil, sem mudar o sentido. Depois me mostre a versão final e, embaixo, em uma linha, o que você mudou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O **Gemini Live** é a conversa por voz e, por enquanto, não funciona no site: é no app do celular. Toque em **Live**, na parte de baixo, e converse em voz alta. Dá para ligar a câmera ou compartilhar a tela, e para sair é só tocar em **Finalizar**. O Google lançou em novembro vozes regionais, incluindo o português do Brasil, que estão chegando aos poucos no app. Para trocar, entre nas configurações e em **Voz do Gemini**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As **Tarefas** fazem o trabalho em várias etapas enquanto você faz outra coisa: no computador, clique em **Tarefas**, abaixo da caixa de texto. São para maiores de 18, com conta pessoal. A página das Tarefas diz que são sem custo, com limites, mas a página de planos ainda as lista no Pro, então confira se o botão aparece na sua conta. No meu teste, ao pedir para enviar um e-mail, ele enviou sem perguntar: se for só rascunho, escreva \"não envie nada\"."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Apps conectados, Gemini Notebook e privacidade"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para chamar o Gmail, a Agenda ou o YouTube, digite `@` na caixa de texto e escolha o app. Na primeira vez, ele pede permissão. Os apps conectados precisam do histórico ativado, segundo a [ajuda oficial de apps conectados](https://support.google.com/gemini/answer/13695044?hl=en&amp=&co=GENIE.Platform%3DDesktop)."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Exemplo com o Gmail",
+    "linguagem": "prompt",
+    "conteudo": "@Gmail resuma os e-mails de hoje que precisam de resposta."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para estudar, use o **Gemini Notebook**, o antigo NotebookLM, que [mudou de nome em julho de 2026](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/?hl=en). Você cria um notebook, coloca os seus materiais, como PDFs e anotações, e pergunta. Ele também faz resumos em áudio, e os notebooks aparecem dentro do app do Gemini."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**Privacidade:** nas configurações do Gemini, abra o **Histórico**. Dá para apagar uma conversa, um período ou tudo, e escolher a exclusão automática. Pela [Central de Privacidade do Gemini](https://support.google.com/gemini/answer/13594961?hl=en), o padrão é **18 meses**, e dá para trocar para 3 ou 36 meses. Mesmo com o histórico desativado, as conversas ficam guardadas por um tempo, e uma parte é lida por revisores humanos. Por isso, não escreva nada confidencial."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os 5 erros de iniciante"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Pedido vago.** Use a fórmula: quem ele é, o que você quer, o contexto e o formato.",
+     "**Acreditar em tudo.** Confira nas fontes, principalmente sobre saúde, dinheiro ou lei.",
+     "**Colocar senha, documento ou cartão na conversa.** Nunca.",
+     "**Desistir na primeira resposta.** Continue a conversa e peça ajustes, como \"mais curto\" ou \"mais simples\".",
+     "**Pedir dez coisas num pedido só.** Divida em pedidos menores: uma coisa de cada vez, e a resposta melhora muito."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Qual foi o primeiro pedido que você fez para o Gemini? Me conta nos comentários do vídeo. Se ficou alguma dúvida, pergunta lá também."
+   }
+  ]
+ },
+ {
+  "slug": "tarefas-no-gemini-agente-de-ia-gratis-como-usar",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Tarefas no Gemini: como usar o agente de IA grátis do Google, do primeiro pedido ao agendamento, com 7 pedidos para copiar",
+  "tituloSeo": "Tarefas no Gemini: como usar o agente de IA grátis",
+  "descricaoSeo": "Como usar as Tarefas no Gemini, o agente de IA grátis do Google: requisitos, primeira tarefa, agendamentos, habilidades, segurança e 7 pedidos.",
+  "resumo": "O curso de Tarefas no Gemini por escrito: o que você precisa, como criar a primeira tarefa, acompanhar o agente, agendar uma tarefa para rodar sozinha e se proteger da injeção de comando, com os 7 pedidos do vídeo para copiar.",
+  "tituloVideo": "Agente de IA Grátis: Como Usar as Tarefas no Gemini (Curso Completo 2026)",
+  "palavras": [
+   "tarefas no gemini",
+   "agente de ia grátis",
+   "gemini tarefas como usar",
+   "gemini spark",
+   "agendamentos no gemini",
+   "habilidades do gemini",
+   "agente de ia do google",
+   "injeção de comando"
+  ],
+  "respostaCurta": "As **Tarefas no Gemini** (antes chamadas de Spark) são o agente de IA do Google: você descreve o objetivo e ele faz as etapas sozinho, como ler e-mails, pesquisar, criar planilha e usar o navegador. Para usar, clique em **Tarefas** abaixo da caixa de texto em gemini.google.com. O Google diz que é **sem custo para maiores de 18 anos em 190 países e territórios**, com **conta pessoal** e o **Histórico** ativado; o grátis tem limite de uso.",
+  "faq": [
+   {
+    "pergunta": "As Tarefas no Gemini são grátis no Brasil?",
+    "resposta": "Pela página oficial das Tarefas, sim: são sem custo para maiores de 18 anos em 190 países e territórios, e o Brasil não está entre as exceções (Espaço Econômico Europeu, Suíça, Reino Unido e Nigéria). O grátis tem limite de uso, e os planos pagos têm limite maior."
+   },
+   {
+    "pergunta": "Gemini Spark e Tarefas no Gemini são a mesma coisa?",
+    "resposta": "São. Spark era o nome da fase de testes. Hoje o nome oficial é Tarefas no Gemini."
+   },
+   {
+    "pergunta": "Conta de trabalho ou de escola funciona?",
+    "resposta": "Ainda não. Pela ajuda oficial, as Tarefas pedem uma Conta do Google pessoal, 18 anos ou mais e o Histórico do Gemini ativado."
+   },
+   {
+    "pergunta": "Quantos agendamentos dá para ter no plano grátis?",
+    "resposta": "Até 10 agendamentos ativos, cada um rodando até uma vez por dia, dentro de uma janela (madrugada, dia ou noite). Horário exato, mais de uma vez por dia e tarefas disparadas por e-mail recebido são do Google AI Pro e do Ultra, que permitem até 50 agendamentos."
+   },
+   {
+    "pergunta": "O Gemini pode enviar e-mail ou comprar sem eu deixar?",
+    "resposta": "O Google diz que ele pede confirmação antes de ações sensíveis, como enviar mensagens, apagar dados e fazer compras, mas avisa que ele pode errar. No meu teste, ao pedir para enviar um e-mail, ele enviou direto. Se for só rascunho, escreva \"não envie nada\"."
+   },
+   {
+    "pergunta": "Funciona no celular?",
+    "resposta": "Funciona no app do Gemini para celular, no app para Mac e em gemini.google.com. O Gemini usar o seu próprio Chrome para navegar é só no computador."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Enquanto eu tomava um café, o Gemini leu a minha caixa de entrada, separou o que era urgente, escreveu rascunhos de resposta e ainda montou uma planilha de cursos gratuitos com os links. Isso são as **Tarefas no Gemini**, o agente de IA do Google, que agora não exige plano pago."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Neste post está o curso do vídeo por escrito: os requisitos, a primeira tarefa, como acompanhar o agente, os agendamentos, as habilidades, o navegador e o capítulo mais importante, o de segurança. Os 7 pedidos estão prontos para copiar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravado em dezembro de 2026, no computador, em gemini.google.com, com uma conta de teste sem plano pago. Os e-mails, compromissos e a planilha de gastos são inventados. Nos primeiros testes, faça o mesmo: use uma conta sem nada importante. O recurso é experimental e pode errar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o modo Tarefas e o que muda do chat"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No chat normal, você pergunta e ele responde na hora. No modo Tarefas, você descreve o **objetivo** e o Gemini monta um plano, abre o seu e-mail, pesquisa, usa o navegador, cria arquivos e vai riscando cada etapa. Pode levar alguns minutos, e enquanto isso você faz outra coisa. É por isso que se chama agente: ele não só responde, ele age."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na fase de testes o recurso se chamava **Spark**. Pela [página oficial das Tarefas no Gemini](https://gemini.google/br/overview/productivity/?hl=pt-BR), ele é sem custo para maiores de 18 anos em 190 países e territórios."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que você precisa para usar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**18 anos ou mais.**",
+     "**Conta do Google pessoal.** Conta de escola ou de trabalho ainda não tem acesso.",
+     "**Estar num país com o recurso.** Ficam de fora o Espaço Econômico Europeu, a Suíça, o Reino Unido e a Nigéria.",
+     "**Histórico do Gemini ativado.**",
+     "**Onde:** app do Gemini no celular, app para Mac e gemini.google.com. O Gemini usar o seu Chrome é só no computador."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esses requisitos estão na [ajuda oficial das Tarefas](https://support.google.com/gemini/answer/17094507?hl=en). O grátis tem limite de uso, que depende de quantas tarefas você faz e de quão pesadas elas são. Dá para ter até **15 tarefas rodando ao mesmo tempo**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes da primeira tarefa, confira quais apps estão conectados. Na barra lateral, clique em **Personalizar** e depois em **Conectores**, e deixe ligados só os que você quer, como Gmail e Agenda."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Sua primeira tarefa passo a passo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Entre em gemini.google.com.",
+     "Clique em **Tarefas**, logo abaixo da caixa de texto.",
+     "Descreva o que você quer com detalhes, como se explicasse para uma pessoa.",
+     "Clique em **Enviar**."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 1: resumo da caixa de entrada",
+    "linguagem": "prompt",
+    "conteudo": "Leia os e-mails da minha caixa de entrada dos últimos 7 dias. Separe em três grupos: o que é urgente, o que pode esperar e o que é propaganda. Para os três e-mails mais importantes, escreva aqui na conversa um rascunho de resposta educado e curto. Não envie nada e não apague nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para acompanhar, clique no **ícone de progresso**, no topo da conversa: ali aparecem as etapas feitas, a atual e as planejadas. Mudou de ideia? Escreva uma nova instrução na caixa de texto, que ele ajusta. Para cancelar de vez, clique em **Parar**. Volte de vez em quando, porque ele pode pedir a sua ajuda."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meu teste, ele separou os e-mails em três grupos e escreveu os três rascunhos sem mandar nada para ninguém. Eu só copio o rascunho, ajeito e mando eu mesma."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Agenda, pesquisa e os seus arquivos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para quem tem a agenda cheia, este pedido devolve um roteiro do dia com os intervalos livres:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 2: resumo do dia",
+    "linguagem": "prompt",
+    "conteudo": "Olhe a minha Agenda de amanhã e me diga, em ordem, os compromissos, quanto tempo livre eu tenho entre eles e o que eu preciso preparar para cada um."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma das partes que eu mais gosto é a pesquisa que vira arquivo pronto:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 3: pesquisa que vira planilha e PDF",
+    "linguagem": "prompt",
+    "conteudo": "Pesquise cinco cursos gratuitos e online de informática para iniciantes, em português. Para cada um, anote o nome, quem oferece, a carga horária e o link da fonte. Monte uma Planilha Google com isso e também um PDF de uma página para eu imprimir."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele pode errar, então **clique nos links e confira** antes de confiar. Se a informação estiver num arquivo seu, clique em **Envio e Ferramentas** na caixa de texto e escolha enviar do computador, adicionar do Drive ou usar um notebook. Eu usei uma planilha de gastos de demonstração:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 4: analisar um arquivo seu",
+    "linguagem": "prompt",
+    "conteudo": "Analise essa planilha de gastos do mês e me faça um relatório curto: onde eu mais gastei e três ideias para economizar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Agendamentos: tarefas que rodam sozinhas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando você coloca **quando** no pedido, a tarefa vira um agendamento. Os dois pedidos do vídeo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 5: vigiar o preço de uma passagem",
+    "linguagem": "prompt",
+    "conteudo": "Toda segunda-feira, às 8h da manhã, pesquise no Google Voos o menor preço de passagem só de ida de São Paulo para Recife, para qualquer dia de março. Me diga o preço, a companhia e se ficou mais barato que na semana anterior. Só pesquise: não compre e não reserve nada."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 6: notícias da semana",
+    "linguagem": "prompt",
+    "conteudo": "Toda sexta-feira, às 18h, me traga as cinco notícias mais importantes da semana sobre inteligência artificial, em tópicos curtos, com o link de cada fonte."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Repare num detalhe: eu pedi um horário exato, mas no grátis ele marca uma janela do dia. Pela [ajuda oficial de agendamentos](https://support.google.com/gemini/answer/17094710?hl=en&co=GENIE.Platform%3DDesktop), é assim que funciona cada plano:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Sem plano ou no AI Plus:** até 10 agendamentos ativos, cada um até uma vez por dia, numa janela (madrugada, dia ou noite).",
+     "**No Google AI Pro e no Ultra:** até 50 agendamentos, horário exato, mais de uma vez por dia e tarefas disparadas por um e-mail que chega ou por um assunto que você acompanha.",
+     "Os agendamentos ficam numa página própria na barra lateral. Para dar um tempo, abra o agendamento, clique em **Mais opções** e em **Pausar**. Para voltar, **Retomar**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Nada sensível no piloto automático",
+    "texto": "Um agendamento roda quando você não está olhando. Deixe para ele só coisas como pesquisa e resumo, e sempre com \"não compre, não envie, não apague\" no pedido."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Habilidades e o navegador que ele usa por você"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se você pede sempre do mesmo jeito, salve isso como **habilidade**. Dá para criar pedindo ao próprio Gemini na conversa, ou na barra lateral, em **Personalizar** e depois **Habilidades**. Na hora de usar, digite `@` (ou `/`, conforme a versão) e escolha. Pela [ajuda oficial de habilidades](https://support.google.com/gemini/answer/17094296?hl=en&co=GENIE.Platform%3DDesktop), elas valem nas tarefas e nas conversas normais."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido 7: criar uma habilidade",
+    "linguagem": "prompt",
+    "conteudo": "Crie uma habilidade chamada resumo-curto: sempre que eu pedir um resumo, responda em no máximo cinco tópicos, com linguagem simples, e termine com uma frase dizendo o que eu preciso fazer."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando a tarefa precisa abrir um site, ele pede permissão e abre um navegador remoto. Clique em **Ver ao vivo** para assistir. Para fazer uma parte você mesma, clique em **Assumir tarefa**; quando terminar, **Voltar para o Gemini**, e ele continua. No computador, ele também pode usar o seu próprio Chrome, com os sites em que você já está logada. Por isso, cuidado redobrado."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Segurança: confirmações e o golpe da injeção de comando"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Google diz que o Gemini pede confirmação antes de enviar mensagens, apagar dados, compartilhar informação sensível, fazer compras, enviar formulários e fazer login, mas avisa que ele pode errar. **No meu teste, pedi para enviar um e-mail para mim mesma e ele enviou direto, sem perguntar.** Então:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "Se for só rascunho, escreva **\"não envie nada\"** no pedido.",
+     "Leia cada pedido de confirmação com calma. Na dúvida, não confirme.",
+     "Nunca digite senha ou dados de cartão na conversa da tarefa. Se precisar, assuma o controle e digite direto no site."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E o golpe escondido: a **injeção de comando**. Alguém esconde uma instrução dentro de um site, de um e-mail ou de um documento. Você nem vê, mas o agente lê, e ele pode, por exemplo, mandar e-mails seus para outra pessoa. A própria ajuda do Google avisa sobre isso. Três regras: acompanhe as tarefas importantes, leia cada confirmação e, se ele fizer algo que você não pediu, clique em **Parar** na hora."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Como desligar o modo Tarefas",
+    "texto": "No site, entre em **Configurações**, depois em **Configurações de tarefas**, e desative a opção de usar o modo de tarefa. As conversas, tarefas e arquivos continuam salvos, e os agendamentos ficam pausados, não apagados. O que é apagado são os dados do navegador remoto e da execução de código."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Comece com coisas simples, como resumo de e-mail e pesquisa, e só depois passe para tarefas maiores. Qual tarefa chata você vai passar primeiro para o Gemini? Me conta nos comentários do vídeo."
+   }
+  ]
+ },
+ {
+  "slug": "prompt-foto-anos-80-caricatura-desenho-nano-banana-3",
+  "cat": "IA & Google",
+  "data": "2026-12-15",
+  "min": 9,
+  "titulo": "Prompt para foto anos 80 no Gemini: Nano Banana 3 grátis, com caricatura, foto em desenho, foto em família e figurinha para copiar",
+  "tituloSeo": "Prompt foto anos 80 no Gemini grátis (Nano Banana 3)",
+  "descricaoSeo": "Prompt para foto anos 80, caricatura, foto em desenho, foto em família e figurinha no Nano Banana 3 grátis, com a frase para não mudar o rosto.",
+  "resumo": "Os prompts de foto que mais cresceram nas buscas do Brasil em 2026, prontos para copiar no Nano Banana 3 do Gemini, mais a frase que segura o rosto e o jeito de mudar um detalhe só da imagem.",
+  "tituloVideo": "Prompt Foto Anos 80, Caricatura e Desenho: Nano Banana 3 Grátis no Gemini (2026)",
+  "palavras": [
+   "prompt para foto anos 80",
+   "trend dos anos 80 Gemini",
+   "Nano Banana 3",
+   "prompt para caricatura",
+   "transformar foto em desenho",
+   "prompt foto em família",
+   "prompt para não mudar o rosto",
+   "figurinha com fundo transparente"
+  ],
+  "respostaCurta": "Abra o **Gemini**, clique em **Imagens**, envie a sua foto e cole o prompt da foto anos 80 que está logo abaixo. O segredo é dizer primeiro **o que fica igual** (rosto, olhos, nariz, tom de pele) e só depois **o que muda** (roupa, cabelo e fundo). O **Nano Banana 3** é grátis para quem tem **18 anos ou mais**, com limite de uso, até **4 imagens por pedido** e download em **1K** sem plano pago.",
+  "faq": [
+   {
+    "pergunta": "O Nano Banana 3 é grátis?",
+    "resposta": "É. Pelo anúncio oficial do Google, de 08/12/2026, todo usuário do Gemini com 18 anos ou mais tem acesso. O limite de uso muda conforme o plano. Sem plano, dá para criar até 4 imagens por pedido e o download sai em 1K."
+   },
+   {
+    "pergunta": "Qual é o prompt para não mudar o rosto?",
+    "resposta": "Diga o que fica igual antes de dizer o que muda: \"Mantenha exatamente o mesmo rosto da foto original: mesmos olhos, nariz, boca, formato do rosto, tom de pele e expressão. Mude apenas a roupa e o fundo.\" Se o rosto mudar, peça na mesma conversa para manter o rosto da foto original."
+   },
+   {
+    "pergunta": "Como fazer a trend dos anos 80 no Gemini?",
+    "resposta": "Abra gemini.google.com, clique em Abrir barra lateral e em Imagens, envie uma foto sua de frente e bem iluminada e cole o prompt da foto anos 80. Depois, na mesma conversa, peça as variações de cabine de shopping ou polaroid."
+   },
+   {
+    "pergunta": "Quantas imagens eu posso criar de graça?",
+    "resposta": "Até 4 imagens por pedido sem plano, e até 10 no Google AI Pro e no Ultra. O número de pedidos por dia tem limite, que o Google não divulga e que muda com o plano. Se aparecer o aviso de limite, espere e tente mais tarde."
+   },
+   {
+    "pergunta": "Dá para fazer figurinha com fundo transparente?",
+    "resposta": "Dá. Peça \"fundo transparente\" no prompt. Pela ajuda oficial do Gemini, a imagem com fundo transparente baixa como PNG, sem o quadrado branco em volta. Depois é só usar a imagem para criar a figurinha no WhatsApp."
+   },
+   {
+    "pergunta": "Menor de 18 anos pode usar?",
+    "resposta": "Para o Nano Banana 3 e para editar fotos, não: os dois são para maiores de 18. Pela ajuda do Gemini, quem tem 13 anos ou mais pode criar imagens com os modelos mais antigos do Nano Banana."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A **trend dos anos 80** tomou conta das redes: a mesma pessoa, com cabelo volumoso, jaqueta jeans e fundo de estúdio com raio laser. **Prompt para foto anos 80** foi o pedido de IA que mais cresceu nas buscas do Google no Brasil em 2026, e caricatura, foto em desenho, foto em família e \"não mudar o rosto\" também estão no top 10."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No vídeo eu faço todos esses pedidos de graça no **Nano Banana 3**, o modelo de imagem mais novo do Gemini. Aqui estão, por escrito, os prompts prontos para copiar, a frase que segura o rosto e o jeito de mudar um detalhe só da foto sem estragar o resto."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Testado em dezembro de 2026, no computador, em gemini.google.com, com conta do Google sem plano pago. A foto do vídeo é de banco de imagem livre. Use só a sua foto ou a de quem autorizou, nunca foto de criança, e não use a IA para fazer alguém parecer estar onde não esteve."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os prompts de foto que mais cresceram em 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A lista é do levantamento anual do Google, o Year in Search, na parte de buscas que começam com \"prompt para\". A ordem, segundo a [matéria do Tecnoblog sobre o ranking](https://tecnoblog.net/noticias/google-revela-os-usos-de-ia-mais-buscados-no-brasil-em-2026/):"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Foto anos 80",
+     "Foto profissional",
+     "Figurinha (da Copa 2026)",
+     "Restaurar foto antiga",
+     "Criar caricatura",
+     "Transformar foto em desenho",
+     "Fazer foto em família",
+     "Não mudar o rosto",
+     "Estudar para concurso",
+     "Decorar ambientes"
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É um ranking de **crescimento**, ou seja, dos termos que mais subiram em relação a 2025. Neste post eu foco nos pedidos de foto que eu ainda não tinha ensinado: anos 80, caricatura, desenho, família, figurinha e a regra do rosto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o Nano Banana 3 e o que é grátis"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Nano Banana 3 chegou ao Gemini em 08/12/2026, segundo o [anúncio oficial do Google](https://blog.google/intl/pt-br/novidades/tecnologia/nano-banana-3-gemini-app/). Ele trouxe uma galeria de modelos e estilos, estilos próprios com @, edição de um objeto só dentro da imagem e fundo transparente. O que vale no grátis, conferido na [ajuda oficial de imagens do Gemini](https://support.google.com/gemini/answer/14286560?hl=en&co=GENIE.Platform%3DDesktop):"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Idade:** 18 anos ou mais para o Nano Banana 3 e para editar fotos.",
+     "**Imagens por pedido:** até 4 sem plano, até 10 no Google AI Pro e no Ultra.",
+     "**Download:** 1K sem plano; 2K no AI Plus, no Pro e no Ultra.",
+     "**Limite de uso:** existe e muda com o plano. Se aparecer o aviso, espere e tente mais tarde, sem pagar nada.",
+     "**Marca d'água:** toda imagem sai com o SynthID, uma marca invisível que mostra que foi feita com IA."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como abrir e a regra para não mudar o rosto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No computador, entre em gemini.google.com, clique em **Abrir barra lateral**, no canto de cima à esquerda, e depois em **Imagens**. Também dá para ir direto em `gemini.google.com/images`. No app do celular, no meu teste, o caminho foi o menu do canto de cima e depois **Imagens**. Para mandar a sua foto, use o botão de **+** na caixa de texto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes de qualquer prompt, três regras: use uma foto de frente, bem iluminada, sem óculos escuros e sem nada tampando o rosto; diga com todas as letras o que fica igual e só depois o que muda; e peça **uma mudança de cada vez**. Cole esta frase no fim de qualquer pedido, trocando o colchete:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Frase para não mudar o rosto",
+    "linguagem": "texto",
+    "conteudo": "Mantenha exatamente o mesmo rosto da foto original: mesmos olhos, nariz, boca, formato do rosto, tom de pele e expressão. Mude apenas [a roupa e o fundo]."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se o rosto mudou um pouco, não comece do zero. Responda na mesma conversa:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Correção na mesma conversa",
+    "linguagem": "prompt",
+    "conteudo": "Mantenha o rosto igual ao da foto original e mude só o que eu pedi."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompt 1: foto anos 80 (e as variações)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Envie a sua foto pelo **+** e cole o pedido. Em alguns segundos, a roupa e o fundo mudam e o rosto continua o mesmo."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Foto anos 80",
+    "linguagem": "prompt",
+    "conteudo": "Transforme a pessoa desta foto num retrato de estúdio dos anos 80. Mantenha exatamente o mesmo rosto, os mesmos traços, o tom de pele e a expressão. Mude só a roupa, o cabelo e o cenário: cabelo volumoso com franja, jaqueta jeans com ombreiras, fundo de estúdio azul com raios de luz laser, flash suave, textura de filme fotográfico antigo e cores um pouco desbotadas. Formato retrato."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gostou? Na mesma conversa, peça as variações, uma por mensagem:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Variações da foto anos 80",
+    "linguagem": "prompt",
+    "conteudo": "Agora faça como uma foto de cabine de shopping dos anos 80, com o mesmo rosto.\n\nAgora faça como uma foto polaroid com borda branca, com o mesmo rosto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para baixar, passe o mouse em cima da imagem e clique no ícone de **baixar em tamanho real**. No grátis, sai em 1K, que é ótimo para rede social e WhatsApp."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompt 2 e 3: caricatura e foto em desenho"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na caricatura, o truque é dizer **o que a pessoa está fazendo**. Eu coloquei segurando um notebook, mas pode ser cozinhando, de bicicleta ou com o seu cachorro. Troque o que está entre colchetes:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Caricatura",
+    "linguagem": "prompt",
+    "conteudo": "Crie uma caricatura divertida da pessoa desta foto, com a cabeça grande e o corpo pequeno. Exagere de leve o sorriso e o cabelo, mas mantenha o rosto reconhecível: os mesmos olhos, o mesmo nariz e o mesmo tom de pele. Estilo de desenho digital colorido, traço limpo, fundo liso [amarelo]. A pessoa está [segurando um notebook]. Sem texto na imagem."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A foto em desenho é a mais versátil, porque você só troca o estilo no colchete. Outros estilos que funcionam: desenho a lápis, giz pastel, história em quadrinhos e desenho animado 3D."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Transformar foto em desenho",
+    "linguagem": "prompt",
+    "conteudo": "Transforme esta foto em um desenho no estilo [aquarela suave]. Mantenha a mesma pose, a mesma composição e os traços do rosto da pessoa. Fundo simples, sem texto."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Trocar o estilo na mesma conversa",
+    "linguagem": "prompt",
+    "conteudo": "Agora faça no estilo [desenho a lápis]."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Estilo com nome de técnica",
+    "texto": "Use nomes de técnicas, como aquarela, lápis ou quadrinhos, em vez do nome de um estúdio ou de um artista famoso. O resultado fica bonito do mesmo jeito e é todo seu. E não precisa mandar a foto de novo: ele continua de onde parou."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompt 4: foto em família"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É juntar numa foto só pessoas que estão em fotos separadas. Envie uma foto de cada pessoa, **só de quem autorizou**, e cole:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Foto em família",
+    "linguagem": "prompt",
+    "conteudo": "Junte as pessoas destas [3] fotos numa única foto de família, lado a lado, num [sofá de sala clara], sorrindo para a câmera. Mantenha o rosto, o cabelo e o tom de pele de cada pessoa exatamente como nas fotos originais. Mesma luz para todos, roupas em tons [bege e branco], aparência de foto real tirada com câmera profissional, formato paisagem."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Conte para a família que a foto foi montada com IA. É uma lembrança carinhosa, não o registro de algo que aconteceu."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Seu estilo próprio e a edição de um detalhe só"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para usar sempre o mesmo visual, crie um estilo: **Abrir barra lateral**, depois **Biblioteca**, e em **Estilos** clique no quadro vazio. Dê um nome (eu usei \"meu retrô\") e adicione imagens de referência, como as fotos anos 80 que você gerou. Dá para escolher cores e fontes também. Pela [ajuda oficial de estilos](https://support.google.com/gemini/answer/19038835?hl=en), é preciso ter 18 anos ou mais, estar com a conta conectada e com o **Histórico** do Gemini ativado. Depois, é só chamar o estilo com @:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Usar o estilo com @",
+    "linguagem": "prompt",
+    "conteudo": "Uma foto minha tomando café na cozinha, no estilo @[meu retrô]."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para mudar um detalhe só, abra a imagem (ela fica na **Biblioteca**) e use a ferramenta de selecionar: clique e segure em cima da jaqueta, por exemplo, e escreva \"mude a cor da jaqueta para vermelho\". Tem também a borracha, para apagar o que sobra no fundo, e o desfazer. Se você não achar o botão, funciona por escrito:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Editar um detalhe só",
+    "linguagem": "prompt",
+    "conteudo": "Mude só a cor da [jaqueta] para [vermelho] e não mexa em mais nada da imagem."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Prompt 5: figurinha com fundo transparente"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O segredo é pedir **fundo transparente**. A imagem baixa como PNG, sem o quadrado branco em volta, e depois é só usar essa imagem para criar a figurinha no próprio WhatsApp."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Figurinha com fundo transparente",
+    "linguagem": "prompt",
+    "conteudo": "Crie uma figurinha de [um cachorro caramelo sorrindo de óculos escuros], com a frase [BOM DIA], estilo adesivo, contorno branco grosso, cores vivas, fundo transparente, imagem quadrada."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Figurinha com a sua foto",
+    "linguagem": "prompt",
+    "conteudo": "Transforme a pessoa desta foto numa figurinha estilo adesivo, com o mesmo rosto, vestindo uma camiseta nas cores [verde e branco], sem escudo nem logotipo, contorno branco grosso, fundo transparente, imagem quadrada."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidados que valem para todos os prompts",
+    "texto": "Só a sua foto ou a de quem autorizou. Nunca use IA para enganar alguém ou para mostrar uma pessoa num lugar onde ela não esteve. Qualquer pessoa pode perguntar ao Gemini se uma imagem foi feita com a IA do Google, por causa da marca SynthID."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Qual desses você vai testar primeiro? Me conta nos comentários do vídeo."
+   }
+  ]
+ },
+ {
   "slug": "google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos",
   "cat": "IA & Google",
   "data": "2026-12-14",
