@@ -1,5 +1,543 @@
 [
  {
+  "slug": "planilha-vira-video-de-mapa-animado-antigravity",
+  "cat": "IA & Google",
+  "data": "2026-12-16",
+  "min": 11,
+  "titulo": "Planilha vira vídeo de mapa animado: passo a passo no Antigravity com voz grátis do AI Studio",
+  "tituloSeo": "Planilha vira mapa animado no Antigravity: passo a passo",
+  "descricaoSeo": "Transforme uma planilha por estado em vídeo de mapa animado no Antigravity, sem programar. Com a skill para baixar, os pedidos e a voz grátis do AI Studio.",
+  "resumo": "Uma planilha de três colunas virou um vídeo de mapa animado de um minuto, sem programar. Mostro a planilha, a skill planilha-vira-mapa (para baixar aqui), o pedido no Antigravity, a conferência dos números e a narração grátis no AI Studio.",
+  "tituloVideo": "Transforme uma planilha em vídeo de mapa animado (Antigravity + voz grátis)",
+  "palavras": [
+   "mapa animado com ia",
+   "planilha vira mapa",
+   "vídeo de mapa animado",
+   "antigravity tutorial",
+   "skill antigravity",
+   "ai studio voz grátis",
+   "vídeo de dados para shorts",
+   "dados ibge por estado"
+  ],
+  "respostaCurta": "Para transformar uma planilha em vídeo de mapa animado, monte **três colunas** (Estado, o número e, se quiser comparar, a base), **baixe a skill planilha-vira-mapa**, coloque-a na pasta **.agents/skills** do seu projeto e peça no **Antigravity** o vídeo, pedindo para **ver as falas antes de gerar**. Confira cada número com a planilha e, para a voz, cole as falas no **AI Studio** e gere o áudio de graça.",
+  "faq": [
+   {
+    "pergunta": "Preciso saber programar para fazer o mapa animado?",
+    "resposta": "Não. Você escreve o pedido em português no Antigravity. O que precisa é ler o que ele propõe antes de autorizar e conferir os números com a planilha."
+   },
+   {
+    "pergunta": "O Antigravity é grátis?",
+    "resposta": "Ele tem um plano grátis com limite menor, para maiores de 18 anos. Eu gravei no plano Google AI Pro. No meu teste, cada vídeo gastou entre 1% e 3% do limite de cinco horas. Limites e planos podem mudar."
+   },
+   {
+    "pergunta": "Faz mapa de cidades ou de outro país?",
+    "resposta": "Esta versão da skill faz só o Brasil por estado, em vídeo vertical (9:16), pronto para Shorts e Reels."
+   },
+   {
+    "pergunta": "Preciso de chave de API para a narração?",
+    "resposta": "Não. O jeito mais fácil é copiar o arquivo de falas, colar no AI Studio, gerar um único áudio e salvar na pasta. A chave só ajuda quem faz muitos vídeos e quer gerar as vozes de uma vez."
+   },
+   {
+    "pergunta": "Por que o Antigravity pediu para instalar Python e FFmpeg?",
+    "resposta": "O Python roda o programa que desenha o mapa e o FFmpeg junta imagem e som em vídeo. Os dois são gratuitos e a instalação acontece só na primeira vez. Leia o que ele quer instalar e autorize."
+   },
+   {
+    "pergunta": "De onde vêm os números do exemplo?",
+    "resposta": "Do IBGE: rebanho bovino de 2025 na Pesquisa da Pecuária Municipal e população do Censo 2022, no Sidra. Como os anos são diferentes, o vídeo mostra isso na tela."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Você tem uma tabela cheia de números e sabe que ninguém vai ler. Neste passo a passo a mesma tabela vira um **vídeo de mapa animado**: o estado acende, a câmera aproxima e os desenhos fazem a conta por você. Tudo no **Antigravity**, sem programar, com narração grátis no **AI Studio**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O exemplo responde uma pergunta curiosa com dado oficial: **o Brasil tem mais boi do que gente?** São cerca de 234 milhões de bois para 203 milhões de pessoas, e em 11 estados o boi ganha. No fim você fica com um vídeo em pé, de mais ou menos um minuto, pronto para Shorts e Reels."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravei em 16/12/2026 no plano **Google AI Pro**. O Antigravity também tem plano grátis, com limite menor, para maiores de 18 anos. Você precisa de um computador e de uma conta do Google. Limites e planos podem mudar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O caminho em quatro momentos"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Montar a planilha** com a pergunta certa.",
+     "**Pedir o mapa** no Antigravity com a skill.",
+     "**Ajustar do seu jeito** e conferir os números.",
+     "**Gravar a voz** no AI Studio e juntar tudo."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "1. A pergunta vem primeiro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É a pergunta que faz a pessoa parar de rolar a tela. Uma boa pergunta para mapa tem três coisas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Todo mundo quer se procurar:** quando o assunto é estado, a pessoa vai atrás do dela.",
+     "**Surpresa:** \"qual estado tem mais gente\" todo mundo sabe; \"onde tem mais boi do que gente\" dá vontade de conferir.",
+     "**Cabe numa frase:** se precisa explicar, é comprida demais para um minuto."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outras ideias com número oficial: qual estado tem mais cidades, qual produz mais café, onde tem mais carro por pessoa e qual é o maior em área."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2. A planilha em três colunas"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Estado:** nome inteiro ou sigla, um por linha.",
+     "**O número que você quer mostrar:** no exemplo, Bois.",
+     "**A base de comparação (opcional):** no exemplo, Pessoas. Sem ela o mapa mostra quem tem mais; com ela, quantos para cada um."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os números do exemplo vêm do Sidra, o banco de tabelas do IBGE: a [tabela 3939](https://sidra.ibge.gov.br/tabela/3939) traz os rebanhos (2025) e a [tabela 4714](https://sidra.ibge.gov.br/tabela/4714) traz a população do Censo 2022. Como os anos são diferentes, escreva isso na tela: quem assiste tem o direito de saber de quando é o número."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando terminar, baixe a planilha em **Arquivo > Fazer download**, em Excel ou CSV (a skill lê os dois), e coloque o arquivo numa pasta só dele, por exemplo `mapa`."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3. A conta que faz o mapa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na quarta coluna, escreva o título \"Por pessoa\" e divida um número pelo outro. Depois puxe o quadradinho do canto da célula até a última linha e deixe uma casa depois da vírgula."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Bois por pessoa (linha 2)",
+    "linguagem": "texto",
+    "conteudo": "=B2/C2"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado perto do 1",
+    "texto": "A Bahia tem 0,98 boi por pessoa. Com uma casa só, aparece 1,0 e parece empate, mas ela fica de fora. Perto do 1, mostre duas casas. A skill calcula sozinha, mas faça a coluna mesmo assim: é com ela que você confere as falas depois."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4. Como instalar a skill"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A skill é uma receita que fica na pasta do projeto: em vez de explicar tudo do zero, o Antigravity lê a receita e já sabe o que fazer. Dentro dela tem as instruções, o programa que desenha o mapa, o contorno dos estados (malha do IBGE) e exemplos prontos. Você não precisa abrir nenhum arquivo."
+   },
+   {
+    "tipo": "cta",
+    "titulo": "Baixe a skill planilha-vira-mapa",
+    "texto": "Arquivo zip grátis, com as instruções, o programa do mapa e a planilha de exemplo do boi.",
+    "textoBotao": "Baixar a skill (zip)",
+    "link": "/downloads/skill-planilha-vira-mapa.zip"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Baixe o arquivo **skill-planilha-vira-mapa.zip** no botão acima.",
+     "Clique nele com o botão direito e escolha **Extrair tudo**.",
+     "Dentro da pasta do seu projeto, crie a pasta `.agents` e, dentro dela, a pasta `skills`.",
+     "Copie para `skills` a pasta **planilha-vira-mapa**, a que tem o arquivo `SKILL.md` direto dentro dela.",
+     "No Antigravity, abra a pasta do projeto e peça: \"Use a skill planilha-vira-mapa\"."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No fim, o caminho fica assim:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Onde a skill fica",
+    "linguagem": "texto",
+    "conteudo": "mapa/\n  sua-planilha.csv\n  .agents/\n    skills/\n      planilha-vira-mapa/\n        SKILL.md\n        scripts/\n        assets/\n        exemplo/"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5. Pedindo o mapa no Antigravity"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Crie um projeto, escolha a sua pasta e conte o que você quer com as suas palavras:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido que eu usei",
+    "linguagem": "prompt",
+    "conteudo": "Use a skill planilha-vira-mapa com a planilha desta pasta. Quero um vídeo de um minuto sobre onde tem mais boi do que gente no Brasil. A fonte é o IBGE, bois de 2025 e pessoas do Censo 2022. Antes de gerar, me mostre as falas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A última frase é o que evita vídeo com informação torta. No meu teste ele perguntou antes de cada passo, conferiu os números na planilha e me mostrou as falas antes de gerar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Na primeira vez",
+    "texto": "Se você nunca fez nada parecido, o Antigravity vai pedir para instalar o **Python** (roda o programa que desenha o mapa) e o **FFmpeg** (junta desenho e som em vídeo). Os dois são gratuitos. Leia o que ele quer instalar, autorize e espere terminar. Isso acontece uma vez só."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Se der erro"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Não achou a coluna de estados:** deixe um estado por linha, só o nome ou a sigla, sem linha de total no meio.",
+     "**Números estranhos:** deixe só o número na célula (nada de \"17 milhões de cabeças\") e explique no título da coluna.",
+     "**Desenho que não combina:** diga qual desenho você quer, em português.",
+     "**Outro erro:** copie a mensagem inteira e cole para o Antigravity com \"explique o que aconteceu e conserte\"."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "6. Confira antes de gerar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com as falas na tela, confira número por número com a planilha. A IA escreve com muita segurança, inclusive quando erra. Na gravação ele escreveu que Mato Grosso tinha 8,7 bois por pessoa, e o certo é **8,6**: um arredondamento feito duas vezes. Pedi a correção e ele ajustou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele também gera uma **prévia**, uma imagem com vários momentos do vídeo. Procure letra cortada, mapa incompleto e desenho que não combina com o assunto. É bem mais rápido do que esperar o vídeo todo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "7. Deixe do seu jeito"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Peça para trocar o título, o desenho ou quantos estados aparecem de perto:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Trocar o desenho",
+    "linguagem": "prompt",
+    "conteudo": "Troque o boi por uma xícara de café e mostre cinco estados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Use os nomes das partes do vídeo para pedir mudanças: **abertura** (o mapa se montando e a pergunta), **destaque** (cada estado que sobe), **gráfico** (com a linha pontilhada do 1 para 1) e **final** (o mapa inteiro, a fonte e a pergunta). \"Mostre cinco destaques\" funciona melhor do que \"melhore o vídeo\"."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A mesma receita serve para outros assuntos. Uma professora de geografia pode mostrar qual estado tem mais cidades com só duas colunas, Estado e Cidades: Minas Gerais lidera com 853, depois São Paulo com 645 e o Rio Grande do Sul com 497. Sem planilha, cole uma lista no pedido ou peça para ele buscar numa fonte oficial e mostrar a tabela antes."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "8. A voz grátis no AI Studio"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Entre em [aistudio.google.com/generate-speech](https://aistudio.google.com/generate-speech) com a sua conta do Google.",
+     "Clique em **Create new dialog** para abrir a caixa de texto.",
+     "Em **Speaker settings**, clique no nome da voz e escolha uma na lista (eu usei a Puck). Fique com a mesma voz nos próximos vídeos.",
+     "Abra o arquivo de falas que o Antigravity deixou na pasta, copie tudo e cole na caixa, **com uma linha em branco entre as falas** (é na pausa que a skill corta cada cena).",
+     "Clique em **Run**, ouça e clique em **Download**. Salve o áudio na mesma pasta."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Mande só o texto da fala",
+    "texto": "Se você escrever \"fale com animação\" antes do texto, o modelo pode ler a instrução em voz alta."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem faz um vídeo por dia pode usar uma **chave de API**: no AI Studio, abra Chaves de API, clique em Criar chave de API, dê um nome e escolha o projeto. A skill procura a chave na variável de ambiente `GEMINI_API_KEY`. Trate a chave como senha de banco: nada de vídeo, grupo ou pasta compartilhada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os limites da voz grátis"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Limite por minuto e por dia:** veja o da sua conta em [aistudio.google.com/rate-limit](https://aistudio.google.com/rate-limit). Colando tudo de uma vez, o vídeo inteiro usa um pedido só.",
+     "**Privacidade:** no plano grátis, o Google informa que usa o conteúdo para melhorar os produtos. Nada de nome de cliente, dado de aluno ou informação da empresa.",
+     "**Pronúncia:** ouça tudo. Escrever número grande por extenso costuma ajudar.",
+     "**Preço e limite mudam:** o que está aqui vale para o dia da gravação."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "9. Juntando tudo"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido final",
+    "linguagem": "prompt",
+    "conteudo": "Gere o vídeo de novo usando a voz da pasta voz."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cada cena se ajusta à sua narração. No meu computador, o vídeo de um minuto levou uns 20 minutos para ficar pronto. Assista do começo ao fim, com som, antes de publicar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Antes de publicar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Título:** pode ser a própria pergunta.",
+     "**Descrição:** fonte e ano dos dados, com o endereço.",
+     "**Música:** só liberada para uso, como a biblioteca de áudio do YouTube.",
+     "**Celular:** veja o vídeo no celular, porque letra que parece grande no computador fica miúda na mão.",
+     "**Correção nos comentários:** agradeça, confira e, se a pessoa estiver certa, avise no comentário fixado."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Tarefa de hoje: pegue uma tabela do IBGE sobre um assunto que você gosta, monte as colunas e gere o seu primeiro mapa. Se você nunca usou o Antigravity, comece pela aula do zero aqui no blog."
+   }
+  ]
+ },
+ {
+  "slug": "planilha-de-clientes-vira-app-gemini-gratis",
+  "cat": "IA & Google",
+  "data": "2026-12-16",
+  "min": 9,
+  "titulo": "Sua planilha de clientes vira um app grátis no celular com o Gemini e o Apps Script (sem programar)",
+  "tituloSeo": "Planilha de clientes vira app grátis com Gemini e Apps Script",
+  "descricaoSeo": "Transforme uma planilha de clientes do Google Planilhas em app no celular com busca, filtro e botão de WhatsApp, usando Gemini grátis e Apps Script.",
+  "resumo": "Caso do começo ao fim: a planilha de clientes de um estúdio de estética inventado vira um app para computador e celular, com busca, filtro de quem chamar de volta, botão de WhatsApp e cadastro que grava na planilha. Com o pedido pronto do Gemini e o kit para baixar.",
+  "tituloVideo": "Transforme sua Planilha de Clientes em um App Grátis com IA",
+  "palavras": [
+   "transformar planilha em app",
+   "planilha de clientes",
+   "google apps script app da web",
+   "gemini grátis",
+   "criar app sem programar",
+   "app de clientes grátis",
+   "google planilhas no celular",
+   "appsheet ou apps script"
+  ],
+  "respostaCurta": "Para transformar uma planilha de clientes em app grátis: renomeie a aba para **Clientes**, peça ao **Gemini grátis** os arquivos **Código.gs** e **Index.html**, cole os dois em **Extensões > Apps Script**, publique em **Implantar > Nova implantação > App da Web** com acesso **Apenas eu** e abra o link no celular. Depois é só **Adicionar à tela inicial**.",
+  "faq": [
+   {
+    "pergunta": "Precisa pagar alguma coisa?",
+    "resposta": "Não. Usei uma conta Google gratuita, o Gemini grátis e o Apps Script, que vem junto com o Google Planilhas."
+   },
+   {
+    "pergunta": "Os dados das minhas clientes ficam expostos?",
+    "resposta": "Com Executar como Eu e Quem tem acesso Apenas eu, só você abre o app, logada na sua conta Google. Não mude para qualquer pessoa num app com telefone e dados de clientes."
+   },
+   {
+    "pergunta": "Por que aparece O Google não verificou este app?",
+    "resposta": "Porque o código foi criado na sua própria conta, e não por uma empresa revisada pelo Google. Se o código é seu ou foi conferido por você, clique em Avançado, depois em Acessar o projeto e em Permitir."
+   },
+   {
+    "pergunta": "Mudei o código e o app não mudou. O que fazer?",
+    "resposta": "Salvar não atualiza o link publicado. Vá em Implantar, Gerenciar implantações, edite a implantação, escolha Nova versão e implante de novo. O link continua o mesmo."
+   },
+   {
+    "pergunta": "Apps Script ou AppSheet: qual escolher?",
+    "resposta": "Para uma pessoa ou um negócio pequeno, o Apps Script com o Gemini sai de graça e você escolhe o visual. O AppSheet é grátis só para testar com até 10 usuários; o plano Core custa US$ 10 por usuário por mês e vem em muitos planos pagos do Google Workspace."
+   },
+   {
+    "pergunta": "Funciona no iPhone?",
+    "resposta": "Funciona no navegador. No Safari, toque em Compartilhar e depois em Adicionar à Tela de Início. No Android, no Chrome, toque nos três pontinhos e em Adicionar à tela inicial."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Sabe quando uma cliente manda mensagem no meio do atendimento e você precisa abrir a planilha no celular, dar zoom e rolar linha por linha para achar o último serviço dela? Neste caso do começo ao fim, a planilha vira um **app para computador e celular**, com busca, filtro de quem chamar de volta, **botão de WhatsApp com mensagem pronta** e cadastro que grava direto na planilha."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O exemplo é o Studio Clara Estética, um estúdio inventado, com clientes, telefones e valores inventados. O jeito serve para qualquer negócio que atende clientes: salão, consultório, oficina, escritório."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/planilha-de-clientes-vira-app-gemini-gratis/app-no-computador.webp",
+    "largura": 1048,
+    "altura": 590,
+    "alt": "App de clientes do Studio Clara Estética no computador, com total de clientes, chamar de volta, soma dos atendimentos, busca, filtros e botões de WhatsApp",
+    "legenda": "O app pronto no computador."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "O que você precisa (tudo grátis)",
+    "texto": "Uma conta Google, o Google Planilhas com a sua lista de clientes e o [Gemini grátis](https://gemini.google.com). Se não quiser gerar o código, baixe o kit com a planilha de exemplo e os dois arquivos prontos mais abaixo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "1. Organize a planilha e renomeie a aba"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na linha 1, coloque estas seis colunas, nesta ordem:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**A, Nome:** Ana Paula Ribeiro",
+     "**B, WhatsApp:** (11) 90000-0101",
+     "**C, Serviço:** Limpeza de Pele",
+     "**D, Última visita:** 02/12/2026",
+     "**E, Valor:** 180 (só o número)",
+     "**F, Status:** VIP, Retornar ou Ativa"
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Detalhe obrigatório",
+    "texto": "Dê dois cliques no nome da aba lá embaixo (que nasce como Página1) e renomeie para **Clientes**, com C maiúsculo e sem espaço no final. É por esse nome que o app acha os dados."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2. Peça o app ao Gemini grátis"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o Gemini e envie o pedido abaixo. Se as suas colunas forem outras, troque os nomes no texto."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para o Gemini",
+    "linguagem": "prompt",
+    "conteudo": "Tenho uma planilha no Google Planilhas com a aba chamada Clientes e as colunas nesta ordem: Nome, WhatsApp, Serviço, Última visita, Valor e Status (VIP, Retornar, Ativa).\nCrie um App da Web no Google Apps Script em dois arquivos (Código.gs e Index.html) com:\n1. Cartões de resumo no topo (total de clientes, quantas estão em Retornar e soma dos valores);\n2. Barra de busca por nome ou serviço e filtros em botões (Todas, Retornar, VIP, Ativa);\n3. Botão verde de WhatsApp em cada cliente já abrindo conversa com mensagem educada de retorno usando o primeiro nome dela;\n4. Botão \"+ Nova cliente\" que abre um formulário simples e grava direto na última linha da aba Clientes;\n5. Visual limpo, responsivo para celular e pronto para usar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele devolve dois arquivos. Em palavras simples: o **Código.gs** é o motor, que lê e grava na planilha; o **Index.html** é a tela que você vê. O motor do vídeo é este:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Código.gs (o motor)",
+    "linguagem": "Apps Script",
+    "conteudo": "function doGet() {\n  return HtmlService.createHtmlOutputFromFile('Index')\n    .setTitle('Clientes - Studio Clara Estetica')\n    .addMetaTag('viewport', 'width=device-width, initial-scale=1');\n}\n\nfunction getAbaClientes() {\n  var ss = SpreadsheetApp.getActiveSpreadsheet();\n  var aba = ss.getSheetByName('Clientes');\n  if (!aba) {\n    throw new Error('Aba \"Clientes\" nao encontrada. Renomeie a aba da planilha para Clientes.');\n  }\n  return aba;\n}\n\nfunction listarClientes() {\n  var aba = getAbaClientes();\n  var dados = aba.getDataRange().getValues();\n  if (dados.length <= 1) return [];\n  var lista = [];\n  for (var i = 1; i < dados.length; i++) {\n    var l = dados[i];\n    if (!l[0]) continue;\n    lista.push({\n      nome: String(l[0]),\n      whatsapp: String(l[1] || ''),\n      servico: String(l[2] || ''),\n      ultimaVisita: l[3] instanceof Date ? Utilities.formatDate(l[3], Session.getScriptTimeZone(), 'dd/MM/yyyy') : String(l[3] || ''),\n      valor: Number(l[4]) || 0,\n      status: String(l[5] || 'Ativa')\n    });\n  }\n  return lista.reverse();\n}\n\nfunction adicionarCliente(c) {\n  var aba = getAbaClientes();\n  aba.appendRow([\n    c.nome,\n    c.whatsapp,\n    c.servico,\n    c.ultimaVisita,\n    Number(c.valor) || 0,\n    c.status || 'Ativa'\n  ]);\n  return listarClientes();\n}\n"
+   },
+   {
+    "tipo": "cta",
+    "titulo": "Baixe o kit do app de clientes",
+    "texto": "Zip grátis com a planilha de exemplo (clientes inventados) e os arquivos Codigo.gs e Index.html prontos e testados.",
+    "textoBotao": "Baixar o kit (zip)",
+    "link": "/downloads/kit-app-de-clientes.zip"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3. Cole no Apps Script e publique como App da Web"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Na planilha, clique em **Extensões > Apps Script**.",
+     "No arquivo **Código.gs**, apague a função `myFunction` vazia e cole o motor.",
+     "Ao lado de **Arquivos**, clique no **+**, escolha **HTML**, digite **Index** (com I maiúsculo) e aperte Enter. Cole a tela (Index.html).",
+     "Clique em **Salvar projeto** (Ctrl + S).",
+     "No canto de cima, clique em **Implantar > Nova implantação**.",
+     "Na engrenagem ao lado de **Selecionar tipo**, escolha **App da Web**.",
+     "Em **Executar como**, deixe **Eu**. Em **Quem tem acesso**, escolha **Apenas eu**, para proteger o telefone e os dados das clientes.",
+     "Clique em **Implantar** e copie a **URL do App da Web**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O passo a passo de publicação segue o [guia oficial de Apps da Web do Google](https://developers.google.com/apps-script/guides/web): o projeto precisa da função `doGet`, que é a primeira do motor."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4. A tela \"O Google não verificou este app\""
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na primeira vez, o Google mostra um alerta porque o código foi criado na sua própria conta, e não por uma empresa revisada por ele. Só avance se o código é seu ou foi conferido por você."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique em **Avançado**.",
+     "Clique em **Acessar** seguido do nome do seu projeto **(não seguro)**.",
+     "Clique em **Permitir**."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5. Use no celular como aplicativo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o link do app no navegador do celular, logada na mesma conta Google:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Android (Chrome):** três pontinhos > **Adicionar à tela inicial**.",
+     "**iPhone (Safari):** Compartilhar > **Adicionar à Tela de Início**."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/planilha-de-clientes-vira-app-gemini-gratis/app-no-celular.webp",
+    "largura": 820,
+    "altura": 1640,
+    "alt": "App de clientes aberto no celular com o botão Nova cliente, os cartões de resumo, a busca, os filtros e os cartões das clientes com botão de WhatsApp",
+    "legenda": "O mesmo app no celular."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Teste a busca, os filtros e o botão de WhatsApp. Depois cadastre uma cliente pelo **+ Nova cliente** e abra a planilha: ela aparece na última linha."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2 erros comuns e o conserto"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**App em branco ou erro `Cannot read properties of null (reading 'getDataRange')`:** a aba ainda se chama Página1. Renomeie para **Clientes**.",
+     "**Editei o código e o app não mudou:** clique em **Implantar > Gerenciar implantações**, edite, escolha **Nova versão** e implante. O link continua o mesmo."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Apps Script com Gemini ou AppSheet?"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Apps Script com Gemini:** grátis na conta Google, visual do seu jeito. Bom para quem trabalha sozinho ou num negócio pequeno.",
+     "**[AppSheet](https://about.appsheet.com/pricing):** grátis só para testar, com até 10 usuários. O plano Core custa US$ 10 por usuário por mês e vem incluído em muitos planos pagos do Google Workspace. Bom para equipes, uso sem internet e permissões por pessoa."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Preços conferidos na página do AppSheet em 16/12/2026. Tarefa de hoje: pegue a sua planilha de clientes, renomeie a aba e publique o app só para você. Qual outra planilha você transformaria em app?"
+   }
+  ]
+ },
+ {
   "slug": "fechamento-do-mes-com-ia-gemini-planilhas-docs-slides",
   "cat": "IA & Google",
   "data": "2026-12-16",
