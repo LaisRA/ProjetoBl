@@ -85,6 +85,14 @@
     "texto": "Em uns dois minutos saiu mais do que eu pedi: título, painel com os totais, a tabela, a coluna Situação com um menu de opções coloridas e um gráfico. Total do mês no exemplo: **R$ 34.330,00**."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/fechamento-do-mes-com-ia-gemini-planilhas-docs-slides/planilha-de-honorarios.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Planilha Controle de Honorários Contábeis com total de R$ 34.330 criada pelo Gemini no Google Planilhas",
+    "legenda": "Entrega 1: a planilha de honorários feita pelo Gemini."
+   },
+   {
     "tipo": "dica",
     "titulo": "Teste antes de confiar",
     "texto": "Clique numa célula de total e olhe a **barra de fórmulas**: tem que aparecer uma conta, não um número digitado. Depois troque a situação de um cliente no menu e veja se o painel muda junto. A ajuda do Google também avisa que o histórico do painel some se você recarregar a página, então insira na planilha o que quiser guardar."
@@ -106,6 +114,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Em cerca de um minuto ficou pronto, com as três versões separadas por título. Ele trocou a ordem (veio simpática, firme e curta), então confira antes de escolher pelo número. Eu uso a **simpática no primeiro lembrete** e guardo a firme para quando já houve um aviso sem resposta."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/fechamento-do-mes-com-ia-gemini-planilhas-docs-slides/email-de-cobranca.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Modelos de e-mail de cobrança de honorários contábeis gerados pelo Gemini no Google Docs, versão simpática",
+    "legenda": "Entrega 2: os modelos de e-mail de cobrança."
    },
    {
     "tipo": "dica",
@@ -149,6 +165,14 @@
     "texto": "Em menos de um minuto saiu o relatório, com os três maiores honorários, os atrasados e o total em aberto: **R$ 4.100,00**. Foi ele que mostrou o cliente certo como atrasado e me fez voltar no e-mail para corrigir."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/fechamento-do-mes-com-ia-gemini-planilhas-docs-slides/relatorio-clientes-em-atraso.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Relatório no Google Docs com clientes com pagamento em atraso e recomendações de cobrança",
+    "legenda": "Entrega 3: o relatório com os clientes em atraso."
+   },
+   {
     "tipo": "dica",
     "titulo": "Confira a conta",
     "texto": "Atrasados do exemplo: 1.800 + 1.450 + 850 = 4.100. E o total do mês tem que ser pago + a vencer + atrasado: 21.130 + 9.100 + 4.100 = 34.330. Se não bater, pergunte ao Gemini de onde veio cada número e volte à planilha. Se ele disser que não achou o arquivo, veja se o arquivo está na mesma conta do Google."
@@ -170,6 +194,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Antes de montar, ele fez perguntas sobre o visual, e parte da tela veio em inglês: é só responder. Esta foi a entrega mais demorada, **mais de cinco minutos**. Saíram o resumo em números, um gráfico de rosca da situação, um gráfico de barras dos maiores contratos, os próximos passos e o encerramento, com os valores batendo com a planilha."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/fechamento-do-mes-com-ia-gemini-planilhas-docs-slides/slide-clientes-a-vencer.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Slide com gráfico de rosca de quatro clientes a vencer e três em atraso, criado pelo Gemini no Google Apresentações",
+    "legenda": "Entrega 4: o slide para a reunião."
    },
    {
     "tipo": "codigo",
@@ -501,6 +533,14 @@
     ]
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/excel-basico-ao-intermediario-com-ia-formulas-do-dia-a-dia/painel-pronto.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Painel no Excel com faturado, recebido, a receber e atrasado por cliente e gráfico de barras",
+    "legenda": "O painel pronto, com total por cliente."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Barra compara, linha mostra o que mudou com o tempo e pizza só com poucas fatias. Juntando tudo numa aba, o painel da Marina mostra faturado (R$ 4.050), recebido (R$ 2.430), a receber (R$ 1.620) e atrasado (R$ 670). Nenhum número foi digitado: lançou um serviço novo, o painel acompanha."
    },
@@ -523,6 +563,14 @@
     "texto": "A IA respondeu com uma SOMASE e avisou que estava **supondo** valores na coluna B e situação na coluna C. Na planilha da Marina, B é o cliente e C é o serviço. A fórmula procurou Pendente na coluna dos serviços, não achou nada e somou zero. Para o Excel isso não é erro, então ele não avisa. Depois fiz o pedido contando o que só eu sabia:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/excel-basico-ao-intermediario-com-ia-formulas-do-dia-a-dia/pedido-que-deu-zero.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Célula do Excel mostrando R$ 0,00 depois de um pedido mal feito para a IA",
+    "legenda": "O pedido vago que deu zero."
+   },
+   {
     "tipo": "codigo",
     "titulo": "Pedido bom para o Gemini (copie e troque os nomes)",
     "linguagem": "texto",
@@ -531,6 +579,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Veio uma SOMASES com os intervalos certos e o resultado bateu: R$ 250. O terceiro uso, o que eu mais recomendo, é pedir ajuda com um erro: cole a fórmula inteira, diga o que esperava e o que apareceu. Nunca cole dados de cliente de verdade, como documento, telefone ou conta."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/excel-basico-ao-intermediario-com-ia-formulas-do-dia-a-dia/pedido-curto-gemini.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Caixa de pedido do Gemini com a pergunta Por onde começamos",
+    "legenda": "O pedido curto e claro que funcionou."
    },
    {
     "tipo": "codigo",
@@ -568,7 +624,8 @@
     "titulo": "Sua tarefa de hoje",
     "texto": "Anote dez gastos seus com data, tipo e valor, formate como tabela, use a SOMA e depois a SOMASE para um tipo só. Leva uns quinze minutos, e aí você entende de verdade. Me conte nos comentários do vídeo qual conta da sua vida você ainda faz na calculadora."
    }
-  ]
+  ],
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "claude-duet-como-usar-tutorial-completo",
@@ -712,6 +769,14 @@
     "texto": "**Entregas 1 e 2: proposta comercial e slides.** No canal Tutorial, cole o pedido e envie:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/claude-duet-como-usar-tutorial-completo/proposta-e-slides.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Slide de proposta de Instagram e WhatsApp com IA para uma clínica odontológica, criado pelo Claude Duet",
+    "legenda": "Entregas 1 e 2: a proposta com os slides que o Duet montou."
+   },
+   {
     "tipo": "codigo",
     "titulo": "Pedido 3: proposta comercial com pesquisa",
     "linguagem": "texto",
@@ -720,6 +785,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Ele avisa que vai começar, a tarefa aparece na aba **Tarefas** e ele abre o navegador dele e vai de site em site, sozinho. Se precisar de você, a tarefa fica **destacada** nessa aba. No meu teste, em uns dez minutos estava pronto: três concorrentes analisados, três pacotes (R$ 1.800, R$ 3.200 e R$ 4.900 por mês, recomendando o do meio), as fontes com a data de cada preço e seis slides com a capa azul. O Instagram dos concorrentes só abria com login, então ficou de fora. A proposta e os slides ficam na aba **Criar**, e dá para abrir e editar. Não gostou de uma parte? É só pedir. Na minha proposta, a tabela dos pacotes só aparecia na quinta página, e com este pedido ela foi para a primeira:"
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/claude-duet-como-usar-tutorial-completo/tres-pacotes-de-preco.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Tabela com três pacotes de investimento de R$ 1.800, R$ 3.200 e R$ 4.900 gerada pelo Claude Duet",
+    "legenda": "Os três pacotes de preço da proposta."
    },
    {
     "tipo": "codigo",
@@ -747,6 +820,14 @@
     "texto": "Ele cria a arte pelo [conector do Canva](https://claude.com/connectors/canva), quando você conecta, ou montando com código, com o seu texto, as suas cores e as suas fotos. Para uma foto realista, gere num gerador de imagem e mande para ele montar."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/claude-duet-como-usar-tutorial-completo/anuncio-pronto.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Anúncio azul de avaliação odontológica gratuita criado pelo Claude Duet no Canva",
+    "legenda": "Entrega 3: o anúncio no mesmo estilo da proposta."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "**Entrega 4: a página que dá para clicar.** Em vez de explicar como a página do cliente poderia ficar, você mostra. É um **protótipo**: um modelo para mostrar a ideia, que ainda não está no ar."
    },
@@ -761,6 +842,14 @@
     "texto": "Veio uma página de celular em que você toca em cada pacote e o preço e os itens mudam na hora, com um aviso de que é protótipo. Para mudar, fale como falaria com um designer. Eu pedi para aumentar o botão de agendar e incluir um mapa de exemplo, e entrou a parte **Como chegar**, avisando que o endereço real entra quando a clínica confirmar."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/claude-duet-como-usar-tutorial-completo/simulador-de-pacotes.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Página de celular com simulador de pacotes, plano Profissional de R$ 3.200 por mês, feita pelo Claude Duet",
+    "legenda": "Entrega 4: a página em que o cliente toca no pacote e o preço muda."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "**Entrega 5: o e-mail.** Para testar, coloque o seu próprio e-mail como destinatário."
    },
@@ -773,6 +862,14 @@
    {
     "tipo": "paragrafo",
     "texto": "O rascunho aparece pronto, com o botão de editar e o de enviar. **Nada sai sozinho**: o envio espera o seu sim, e o pagamento também. Cinco entregas: proposta, slides, anúncio, página e e-mail."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/claude-duet-como-usar-tutorial-completo/email-pronto.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Rascunho de e-mail com a proposta para a clínica, pronto para editar ou enviar no Claude Duet",
+    "legenda": "Entrega 5: o e-mail fica em rascunho até você enviar."
    },
    {
     "tipo": "subtitulo",
@@ -840,7 +937,8 @@
    }
   ],
   "youtubeId": "wumfx4k62dI",
-  "dataVideo": "2026-12-15"
+  "dataVideo": "2026-12-15",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "muse-da-meta-como-usar-no-computador-e-seguro",
@@ -1011,6 +1109,14 @@
     "texto": "No [anúncio oficial do Muse](https://about.fb.com/br/news/2026/09/conheca-o-muse-o-primeiro-agente-de-ia-pessoal-do-mundo-feito-para-todos/), de 8 de setembro, a Meta diz que:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/muse-da-meta-como-usar-no-computador-e-seguro/controles-de-dados.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Tela Controles de dados do Muse da Meta com a opção de ajudar a melhorar os modelos ligada",
+    "legenda": "A chave que vem ligada nos controles de dados."
+   },
+   {
     "tipo": "lista",
     "ordenada": false,
     "itens": [
@@ -1045,6 +1151,22 @@
     ]
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/muse-da-meta-como-usar-no-computador-e-seguro/pedi-para-pagar.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Teste no Muse da Meta pedindo para pagar uma conta do painel",
+    "legenda": "Prova: pedi para ele pagar uma conta."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/muse-da-meta-como-usar-no-computador-e-seguro/perguntou-antes.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Muse da Meta pedindo confirmação antes de enviar um e-mail pelo Gmail",
+    "legenda": "Ele perguntou antes de enviar o e-mail."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "Promessa x meu teste"
    },
@@ -1074,6 +1196,14 @@
     ]
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/muse-da-meta-como-usar-no-computador-e-seguro/sempre-perguntar.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Permissões do conector no Muse da Meta com a opção Sempre perguntar",
+    "legenda": "A opção Sempre perguntar nas permissões."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "Como pedir sem susto"
    },
@@ -1096,7 +1226,8 @@
     "texto": "E me conta nos comentários do vídeo: em qual desses sete testes você ficaria mais com o pé atrás?"
    }
   ],
-  "youtubeId": "D5HdwQ13eQY"
+  "youtubeId": "D5HdwQ13eQY",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "quadrinhos-gemini-notebook-criar-gibi-com-ia",
@@ -1180,6 +1311,14 @@
     ]
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/quadrinhos-gemini-notebook-criar-gibi-com-ia/primeira-pagina.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Página de quadrinho Mercadinho da Dona Rosa, Primeiro Dia no Caixa, criada no Gemini Notebook",
+    "legenda": "A primeira página do gibi."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Esses passos batem com a [ajuda oficial dos quadrinhos](https://support.google.com/gemininotebook/answer/19048732) e com o [post do Google sobre o recurso](https://blog.google/innovation-and-ai/products/gemini-notebook/comic/). A ajuda também diz que dá para deixar para gerar depois, ou pedir o quadrinho pelo chat do notebook."
    },
@@ -1217,6 +1356,14 @@
     "texto": "Saiu. Título correto, acentos no lugar e cada regra com a sua cena: conferir os R$ 100 do fundo de troco, cumprimentar olhando nos olhos, dizer em voz alta o valor recebido e contar o troco na mão do cliente. Os números das regras vieram em destaque, o que ajuda quem está aprendendo."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/quadrinhos-gemini-notebook-criar-gibi-com-ia/falas-em-portugues.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Quadrinho criado com IA com falas em português entre a caixa Julia e Dona Rosa",
+    "legenda": "As falas saíram em português."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Na regra do Pix, ele comparou a tela do cliente, que não garante nada, com o celular da loja mostrando o Pix recebido. Eu não pedi essa comparação, e foi a página que eu colaria no balcão. Os personagens ficaram reconhecíveis do começo ao fim, com a mesma roupa e o mesmo cabelo. A última página, com um resumo, ele criou por conta própria."
    },
@@ -1227,6 +1374,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Inventa. O meu texto não tinha horário, e ele escreveu **7h50**. Não dizia que a autorização do fiado precisava ser anotada, e ele colocou. Na cena do troco, a Julia conta uma soma sem nenhum preço que faça a conta ter sentido. Num treinamento de verdade, um funcionário pode tomar isso como regra."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/quadrinhos-gemini-notebook-criar-gibi-com-ia/regra-do-troco.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Quadro do gibi com a regra de contar o troco na mão do cliente",
+    "legenda": "Um quadro com a regra do troco."
    },
    {
     "tipo": "paragrafo",
@@ -1313,7 +1468,8 @@
     "tipo": "paragrafo",
     "texto": "Que regra da sua casa ou do seu trabalho merecia virar gibi? Conta nos comentários do vídeo, que eu quero testar uma ideia de vocês."
    }
-  ]
+  ],
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "criar-musica-com-ia-com-voz-gemini-flow-music",
@@ -1389,6 +1545,14 @@
     "texto": "**O Flow Music** é um app separado, só para música e com mais edição, em **flowmusic.app**. Você entra com **Login** e **Continue with Google**, e no primeiro acesso aprova a autorização da conta. Pela [ajuda de primeiros passos](https://support.google.com/flow/answer/17083868?hl=en), é para maiores de 18 anos em região compatível. No meu teste, ele abriu no Brasil. A tela é em inglês, mas ele entende pedidos em português."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-musica-com-ia-com-voz-gemini-flow-music/flow-music-inicio.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Tela inicial do Flow Music com o texto Traga seu estilo, crie qualquer música",
+    "legenda": "A tela inicial do Flow Music."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "O que é grátis e o que vem no Google AI Pro"
    },
@@ -1417,12 +1581,28 @@
     "conteudo": "Um samba alegre de parabéns para a tia Cida, que está fazendo 60 anos, adora dançar e faz o melhor feijão da família. Voz feminina, cantando em português do Brasil, com refrão fácil de cantar junto."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-musica-com-ia-com-voz-gemini-flow-music/pedido-musica-aniversario.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Pedido de samba de aniversário para a tia Cida no estúdio do Flow Music",
+    "legenda": "Teste 1: o pedido da música de aniversário."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "**No Gemini**, veio uma música de 2 minutos e 42, com o nome certo e português natural. Teve um tropeço numa palavra quase no fim, e o título da capa saiu com a palavra \"de\" repetida."
    },
    {
     "tipo": "paragrafo",
     "texto": "**No Flow Music**, cliquei em **New session** no menu da esquerda e colei o mesmo pedido. Vieram **duas versões**, de quase 2 minutos e 50. O nome Cida saiu certo, a letra fez sentido e só uma palavra ficou um pouco engolida."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-musica-com-ia-com-voz-gemini-flow-music/versoes-geradas.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Duas versões da música Parabéns, Tia Cida geradas pelo Flow Music com a letra",
+    "legenda": "As versões que ele gerou."
    },
    {
     "tipo": "lista",
@@ -1527,6 +1707,14 @@
     ]
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-musica-com-ia-com-voz-gemini-flow-music/musica-pronta.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Player da música Parabéns, Tia Cida feita por IA",
+    "legenda": "A música pronta para baixar."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Atenção: na minha conta, a música do Flow Music nasceu como **qualquer pessoa com o link** e com o remix da comunidade ligado. Se for presente de família, mude a privacidade para **Only me** (Somente eu) e desligue **Allow community remix**. O botão **Publish** deixa a música visível para todo mundo."
    },
@@ -1569,7 +1757,8 @@
     "tipo": "paragrafo",
     "texto": "Para quem você faria uma música assim, e em que ritmo: samba, forró, sertanejo ou pagode? Conta nos comentários do vídeo."
    }
-  ]
+  ],
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "personagens-de-ia-conversando-voz-google-flow",
@@ -1701,6 +1890,14 @@
     "conteudo": "Um rapaz de uns 30 anos, de camiseta azul, segurando uma sacola de feira, fundo liso."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/personagens-de-ia-conversando-voz-google-flow/personagens-criados.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Dois personagens criados por IA no Google Flow, uma feirante e um cliente numa banca de tomates",
+    "legenda": "Passo 1: os dois personagens criados."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "O **fundo liso** é de propósito. A [ajuda de criação de vídeos do Flow](https://support.google.com/flow/answer/16353334?hl=pt-BR) recomenda referências de personagem em fundo liso, para ele sair igual em todas as cenas. E descreva os dois bem diferentes um do outro, porque personagens parecidos se misturam."
    },
@@ -1718,6 +1915,14 @@
      "Embaixo do pedido, clique em **Adicionar** e depois em **Vozes**.",
      "Passe o mouse em cima de uma voz e clique em **Play** para ouvir uma prévia de 10 segundos. Escolha uma para cada personagem."
     ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/personagens-de-ia-conversando-voz-google-flow/escolher-vozes.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Lista de vozes no Google Flow para dar voz aos personagens da cena",
+    "legenda": "Passo 2: a lista de vozes."
    },
    {
     "tipo": "paragrafo",
@@ -1763,6 +1968,14 @@
     "tipo": "dica",
     "titulo": "Outro jeito de apontar a voz",
     "texto": "A ajuda do Flow mostra que dá para chamar a voz no pedido com `@Voice`, por exemplo `@Voice: Feirante`. Use o jeito que funcionar melhor na sua tela."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/personagens-de-ia-conversando-voz-google-flow/cena-com-a-conversa.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Cena no Google Flow com os personagens e a conversa escrita no pedido",
+    "legenda": "Passo 3: a cena com a conversa escrita."
    },
    {
     "tipo": "subtitulo",
@@ -1854,7 +2067,8 @@
     "tipo": "paragrafo",
     "texto": "Que conversa você faria com dois personagens assim? Conta nos comentários do vídeo, que a mais criativa pode virar o próximo teste."
    }
-  ]
+  ],
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "criar-app-com-ia-no-gemini-canvas-sem-programar",
@@ -1921,6 +2135,14 @@
     "texto": "Não precisa ser bonito. O que importa é **escrever o nome de cada coisa**, porque cada palavra vira uma pista para a IA. No meu desenho tinha: o título, o campo do nome do cliente, a escolha do sabor com as três opções, um botão de menos e um de mais para a quantidade, o total, o botão de adicionar e a lista de pedidos embaixo. Três cuidados:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-app-com-ia-no-gemini-canvas-sem-programar/desenho-da-tela.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Desenho à mão da tela de pedidos de bolo de pote com campos de cliente, sabor e quantidade",
+    "legenda": "O desenho que eu enviei para o Canvas."
+   },
+   {
     "tipo": "lista",
     "ordenada": true,
     "itens": [
@@ -1966,6 +2188,14 @@
     "texto": "O título saiu igual ao do desenho, os sabores viraram uma lista, o menos e o mais funcionaram e o total já aparecia calculado. No canto de cima dá para alternar entre **Prévia**, que é o app funcionando, e **Código**, que é o que ele escreveu. Ver bonito não basta, tem que clicar:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-app-com-ia-no-gemini-canvas-sem-programar/app-pronto.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "App de pedidos de bolo de pote criado no Gemini Canvas com nome, sabor, quantidade e total",
+    "legenda": "A primeira versão do app."
+   },
+   {
     "tipo": "lista",
     "ordenada": true,
     "itens": [
@@ -2004,12 +2234,28 @@
     "texto": "E aqui ele quebrou. Apareceu o aviso **Algo deu errado**, dizendo que houve um problema ao executar o código, e o botão de adicionar parou de funcionar. O conserto foi um clique: no próprio aviso tinha o botão **Corrigir erro**. O Gemini leu o problema, mexeu no código e devolveu uma versão nova."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-app-com-ia-no-gemini-canvas-sem-programar/erro-e-conserto.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Aviso de erro no Gemini Canvas com o botão para consertar o código",
+    "legenda": "O erro e o botão de conserto."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Se o erro continuar, descreva com as suas palavras o que você clicou e o que deveria ter acontecido. Pela [ajuda oficial do Canvas](https://support.google.com/gemini/answer/16047321), dentro de **Código** também existe a opção **Show console**, que mostra os erros da prévia, se você quiser ver o que aconteceu."
    },
    {
     "tipo": "paragrafo",
     "texto": "Depois de um conserto, **repita os testes desde o começo**. Lancei 3 potes de chocolate para a Ana, 1 de morango para o Bruno e 3 de ninho para a Carla. Recarreguei e os três continuaram lá. Conta: 7 potes a R$ 12 dá R$ 84. Bateu."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/criar-app-com-ia-no-gemini-canvas-sem-programar/lista-de-pedidos.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "App no Gemini Canvas com a lista de pedidos salvos e o total",
+    "legenda": "A lista de pedidos salvos."
    },
    {
     "tipo": "subtitulo",
@@ -2086,7 +2332,8 @@
     "tipo": "paragrafo",
     "texto": "Que tela você desenharia primeiro: agenda de horários, lista de compras ou controle de fiado? Conta nos comentários do vídeo."
    }
-  ]
+  ],
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "plugins-gemini-como-usar-gratis-passo-a-passo",
@@ -2097,7 +2344,7 @@
   "tituloSeo": "Plugins do Gemini: como usar de graça, passo a passo",
   "descricaoSeo": "Como instalar e chamar os plugins do Gemini com o @, os pedidos para copiar, o que deu certo e errado nos 3 testes e quando o limite do grátis acaba.",
   "resumo": "Testei os três plugins do Gemini numa conta grátis. Aqui está onde eles ficam, como chamar do jeito certo com o @, os pedidos para copiar e o que cada um entregou, com os erros.",
-  "tituloVideo": "Plugins no Gemini: como usar de graça, passo a passo",
+  "tituloVideo": "Testei os 3 plugins do Gemini no plano grátis",
   "palavras": [
    "plugins do Gemini",
    "como usar plugins no Gemini",
@@ -2185,6 +2432,14 @@
     ]
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/plugins-gemini-como-usar-gratis-passo-a-passo/plugin-central-de-produtividade.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Página do plugin Central de produtividade do Gemini com o botão de usar",
+    "legenda": "Onde instalar o plugin."
+   },
+   {
     "tipo": "dica",
     "titulo": "Leia antes de liberar seus dados",
     "texto": "A Central de produtividade consulta e-mail, agenda, arquivos e contatos. Se algum não estiver conectado, o Gemini pede para conectar. Se a sua caixa tem documento de cliente, exame ou dado de outras pessoas, pense duas vezes. No Negócios, abriu uma janela oferecendo Google Ads, Perfil da Empresa e Canva: são opcionais, eu não conectei nenhum e a pesquisa funcionou."
@@ -2232,6 +2487,14 @@
     "texto": "Esse demorou mais, e valeu. Ele analisou **21 conversas não lidas** e separou por cor: 1 urgente, 2 de prioridade alta, 3 médias, 3 baixas e 12 que não pedem nada. Nas que pedem resposta, deu a ação e uma estimativa em minutos. E entendeu que o \"amanhã\" de um e-mail de sábado já era hoje."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/plugins-gemini-como-usar-gratis-passo-a-passo/emails-urgentes.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Resposta do Gemini com plugin listando e-mails urgentes da caixa de entrada",
+    "legenda": "Teste 1: os e-mails urgentes."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "**O que saiu estranho:** sobraram códigos como `[cite: 3]` no meio do texto, um botão veio em inglês e o resumo é longo. Ponto a favor: ele **não enviou nem mudou nada**. Perguntou se eu queria rascunhos ou marcadores e esperou. Mesmo assim, leia cada rascunho antes de enviar."
    },
@@ -2248,6 +2511,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Ele sugeriu voar para Caxias do Sul, que fica perto, e montou três pacotes com voo, transporte até o hotel e duas diárias: **R$ 1.354**, **R$ 1.842** e **R$ 2.169**. Em cada um mostrou quanto sobrava para comida e passeios e de qual site veio o preço. Eu somei as linhas e as contas fecham."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/plugins-gemini-como-usar-gratis-passo-a-passo/planejamento-de-viagem.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Resposta do plugin de planejamento de viagens do Gemini para Buenos Aires",
+    "legenda": "Teste 3: o planejamento da viagem."
    },
    {
     "tipo": "dica",
@@ -2285,6 +2556,14 @@
     "texto": "Depois de **seis pedidos**, contando o que deu errado, apareceu o aviso de limite atingido, com o horário de volta. Na página de uso, o limite daquele período estava em 100% e o da semana em 10%. Pela [página oficial de planos](https://gemini.google/br/subscriptions/), o limite renova **a cada 5 horas, até um máximo por semana**, e depende do tamanho do pedido. A oferta que apareceu foi o **Google AI Plus, por R$ 24,99 por mês** (preço conferido em 15/12/2026)."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/plugins-gemini-como-usar-gratis-passo-a-passo/limites-de-uso.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Tela de limites de uso do Gemini no plano grátis com a barra de cota",
+    "legenda": "O limite do plano grátis."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Resumindo: instalar e usar não custa nada, mas o grátis acaba rápido com pedidos pesados como a triagem da caixa de entrada. Comece pelo pedido que mais importa para você."
    },
@@ -2310,7 +2589,10 @@
     "tipo": "paragrafo",
     "texto": "Qual dos três resolveria um problema seu esta semana: o dia a dia, a viagem ou o negócio? Conta nos comentários do vídeo e mande o pedido que você quer ver testado no plano grátis."
    }
-  ]
+  ],
+  "youtubeId": "GO6gV-Phepc",
+  "dataVideo": "2026-12-16",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "claude-ia-gratis-quanto-custa-como-usar",
@@ -2685,6 +2967,14 @@
     "texto": "Comece do jeito mais simples. Depois, continue a conversa, como num chat com uma amiga: ele lembra do que vocês estavam falando."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-usar-o-gemini-do-zero-guia-para-iniciantes/formula-do-bom-pedido.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Fórmula do bom pedido no Gemini: quem ele deve ser, o que você quer e o contexto",
+    "legenda": "A fórmula do bom pedido."
+   },
+   {
     "tipo": "codigo",
     "titulo": "Primeira conversa",
     "linguagem": "prompt",
@@ -2729,6 +3019,14 @@
     "texto": "Com foto também funciona: mande a foto de um cardápio em outra língua e peça a tradução, ou a de uma planta e pergunte que planta é. Para novidades, no meu teste o modo automático respondeu que não tinha acesso à internet. A saída foi clicar no **+** e escolher **Pesquisar no Google**: aí a resposta veio com as fontes, e é só clicar para conferir."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-usar-o-gemini-do-zero-guia-para-iniciantes/resumo-de-pdf.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Resumo de contrato em PDF feito pelo Gemini com prazos e valores",
+    "legenda": "O Gemini lendo um PDF."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Para uma pesquisa grande, use o **Deep Research**: no **+**, escolha **Deep Research**, escreva o tema, confira o plano (dá para clicar em **Editar plano**) e clique em **Iniciar pesquisa**. Ele lê vários sites e monta um relatório, que costuma levar de 5 a 10 minutos. É para maiores de 18 e tem limite diário, segundo a [ajuda oficial do Deep Research](https://support.google.com/gemini/answer/15719111?hl=en&authuser=1)."
    },
@@ -2755,6 +3053,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Para imagem, clique em **Abrir barra lateral** e em **Imagens**. Escolha um modelo da galeria ou escreva o que quer. Por trás está o **Nano Banana 3**, para maiores de 18, com até 4 imagens por pedido sem plano, pela [ajuda oficial de imagens](https://support.google.com/gemini/answer/14286560?hl=en&co=GENIE.Platform%3DDesktop)."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-usar-o-gemini-do-zero-guia-para-iniciantes/imagem-gerada.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Imagem de xícara de café criada no Gemini",
+    "legenda": "Uma imagem criada no Gemini."
    },
    {
     "tipo": "codigo",
@@ -2825,7 +3131,8 @@
     "tipo": "paragrafo",
     "texto": "Qual foi o primeiro pedido que você fez para o Gemini? Me conta nos comentários do vídeo. Se ficou alguma dúvida, pergunta lá também."
    }
-  ]
+  ],
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "tarefas-no-gemini-agente-de-ia-gratis-como-usar",
@@ -2948,6 +3255,14 @@
     "texto": "Para acompanhar, clique no **ícone de progresso**, no topo da conversa: ali aparecem as etapas feitas, a atual e as planejadas. Mudou de ideia? Escreva uma nova instrução na caixa de texto, que ele ajusta. Para cancelar de vez, clique em **Parar**. Volte de vez em quando, porque ele pode pedir a sua ajuda."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/tarefas-no-gemini-agente-de-ia-gratis-como-usar/caixa-de-entrada-organizada.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Resultado do modo Tarefas do Gemini organizando e-mails por urgência",
+    "legenda": "A primeira tarefa: a caixa de entrada organizada."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "No meu teste, ele separou os e-mails em três grupos e escreveu os três rascunhos sem mandar nada para ninguém. Eu só copio o rascunho, ajeito e mando eu mesma."
    },
@@ -2966,6 +3281,14 @@
     "conteudo": "Olhe a minha Agenda de amanhã e me diga, em ordem, os compromissos, quanto tempo livre eu tenho entre eles e o que eu preciso preparar para cada um."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/tarefas-no-gemini-agente-de-ia-gratis-como-usar/compromissos-na-agenda.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Modo Tarefas do Gemini mostrando compromissos do Google Agenda",
+    "legenda": "Os compromissos da Agenda."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Uma das partes que eu mais gosto é a pesquisa que vira arquivo pronto:"
    },
@@ -2974,6 +3297,14 @@
     "titulo": "Pedido 3: pesquisa que vira planilha e PDF",
     "linguagem": "prompt",
     "conteudo": "Pesquise cinco cursos gratuitos e online de informática para iniciantes, em português. Para cada um, anote o nome, quem oferece, a carga horária e o link da fonte. Monte uma Planilha Google com isso e também um PDF de uma página para eu imprimir."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/tarefas-no-gemini-agente-de-ia-gratis-como-usar/planilha-de-cursos.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Planilha de cursos gratuitos de informática para iniciantes criada pelo modo Tarefas do Gemini",
+    "legenda": "A pesquisa que virou planilha."
    },
    {
     "tipo": "paragrafo",
@@ -3071,7 +3402,8 @@
     "tipo": "paragrafo",
     "texto": "Comece com coisas simples, como resumo de e-mail e pesquisa, e só depois passe para tarefas maiores. Qual tarefa chata você vai passar primeiro para o Gemini? Me conta nos comentários do vídeo."
    }
-  ]
+  ],
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "prompt-foto-anos-80-caricatura-desenho-nano-banana-3",
@@ -3190,6 +3522,14 @@
     "texto": "No computador, entre em gemini.google.com, clique em **Abrir barra lateral**, no canto de cima à esquerda, e depois em **Imagens**. Também dá para ir direto em `gemini.google.com/images`. No app do celular, no meu teste, o caminho foi o menu do canto de cima e depois **Imagens**. Para mandar a sua foto, use o botão de **+** na caixa de texto."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/prompt-foto-anos-80-caricatura-desenho-nano-banana-3/foto-enviada-no-gemini.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Foto enviada no Gemini com o pedido para transformar no estilo anos 80",
+    "legenda": "A foto enviada com o pedido."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Antes de qualquer prompt, três regras: use uma foto de frente, bem iluminada, sem óculos escuros e sem nada tampando o rosto; diga com todas as letras o que fica igual e só depois o que muda; e peça **uma mudança de cada vez**. Cole esta frase no fim de qualquer pedido, trocando o colchete:"
    },
@@ -3216,6 +3556,22 @@
    {
     "tipo": "paragrafo",
     "texto": "Envie a sua foto pelo **+** e cole o pedido. Em alguns segundos, a roupa e o fundo mudam e o rosto continua o mesmo."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/prompt-foto-anos-80-caricatura-desenho-nano-banana-3/antes.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Foto original de uma mulher antes do prompt de foto anos 80",
+    "legenda": "Antes."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/prompt-foto-anos-80-caricatura-desenho-nano-banana-3/depois-anos-80.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "A mesma mulher em foto estilo anos 80 com jaqueta jeans e luz neon, criada no Nano Banana",
+    "legenda": "Depois, com o mesmo rosto."
    },
    {
     "tipo": "codigo",
@@ -3345,7 +3701,8 @@
    }
   ],
   "youtubeId": "7V3SRz471ZQ",
-  "dataVideo": "2026-12-16"
+  "dataVideo": "2026-12-16",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos",
@@ -3441,6 +3798,14 @@
     ]
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos/baixar-antigravity.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Página de download do Google Antigravity para Windows, macOS e Linux",
+    "legenda": "Onde baixar o Antigravity."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "O manual da pasta (AGENTS.md)"
    },
@@ -3481,6 +3846,14 @@
     "texto": "Ele devolve um plano. Para corrigir, selecione um trecho, clique em **Add Comment** e escreva. O meu comentário foi o número de exemplo:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos/plano-do-site.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Plano do site no Google Antigravity com os pontos para confirmar antes de criar os arquivos",
+    "legenda": "O plano que ele mostra antes de criar o site."
+   },
+   {
     "tipo": "codigo",
     "titulo": "Comentário no plano",
     "linguagem": "prompt",
@@ -3491,6 +3864,14 @@
     "texto": "Com o site pronto, peça as mudanças **uma de cada vez**, para saber o que deu certo:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos/site-no-celular.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Site do salão Espaço Duda Nails feito no Google Antigravity aberto no celular",
+    "legenda": "O site pronto, visto no celular."
+   },
+   {
     "tipo": "codigo",
     "titulo": "Mudanças, uma por mensagem",
     "linguagem": "prompt",
@@ -3499,6 +3880,14 @@
    {
     "tipo": "paragrafo",
     "texto": "No meu teste, ele também inventou descrições para os serviços, então confira tudo antes de mostrar para um cliente. O site fica em arquivos na sua pasta: abra o `index.html` com dois cliques. Para ele ter endereço na internet, falta a hospedagem."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos/botao-reservar-horario.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Seção Reserve seu horário com botão para WhatsApp no site feito no Google Antigravity",
+    "legenda": "O botão que leva o cliente para o WhatsApp."
    },
    {
     "tipo": "subtitulo",
@@ -3633,7 +4022,8 @@
    }
   ],
   "youtubeId": "ZlvM-1LAIYM",
-  "dataVideo": "2026-12-14"
+  "dataVideo": "2026-12-14",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "10-dicas-google-planilhas-dica-de-planilha",
@@ -4015,6 +4405,14 @@
     "texto": "No Drive, clique em **Novo > Nova pasta** e crie uma pasta chamada **Imposto de Renda**. Dentro dela, crie uma pasta do ano a que os documentos se referem, o ano-calendário. Dentro dessa, crie cinco pastas:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/organizar-recibos-imposto-de-renda-google-drive-gemini/nova-pasta-ano-calendario.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Criando a pasta do ano-calendário no Google Drive para guardar recibos do imposto de renda",
+    "legenda": "Passo 1: a pasta do ano."
+   },
+   {
     "tipo": "codigo",
     "titulo": "Estrutura de pastas",
     "linguagem": "texto",
@@ -4027,6 +4425,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Esse passo faz o Drive trabalhar para você. Comece o nome pela **data ao contrário**: ano, mês e dia, separados por traço. Depois escreva quem emitiu e o valor. Fica assim:"
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/organizar-recibos-imposto-de-renda-google-drive-gemini/nome-do-arquivo.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Recibos no Google Drive com nome no padrão data, quem recebeu e valor",
+    "legenda": "Passo 2: o nome do arquivo com data, nome e valor."
    },
    {
     "tipo": "codigo",
@@ -4058,6 +4464,14 @@
    {
     "tipo": "paragrafo",
     "texto": "Na busca do Drive, lá em cima, digite só **clínica**. Ele traz tudo daquela clínica, de todos os anos. Para afinar, use os filtros que aparecem na barra de pesquisa: **Tipo**, para mostrar só PDF, e **Data de modificação**, para ver um período."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/organizar-recibos-imposto-de-renda-google-drive-gemini/pastas-por-categoria.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Pastas de educação, saúde e moradia no Google Drive para recibos do imposto de renda",
+    "legenda": "As pastas por categoria."
    },
    {
     "tipo": "subtitulo",
@@ -4150,7 +4564,8 @@
     ]
    }
   ],
-  "youtubeId": "RmnKLEtJD28"
+  "youtubeId": "RmnKLEtJD28",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "lista-material-escolar-orcamento-google-planilhas",
@@ -4251,6 +4666,14 @@
     "texto": "Na **F2**, multiplique a quantidade pelo menor preço e arraste para baixo:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/lista-material-escolar-orcamento-google-planilhas/total-e-menor-preco.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Planilha de material escolar com preço de duas lojas, menor preço, total do item e coluna comprado",
+    "legenda": "Passo 4: o total e o menor preço de cada item."
+   },
+   {
     "tipo": "codigo",
     "titulo": "Total do item (F2)",
     "linguagem": "fórmula",
@@ -4288,6 +4711,14 @@
      "Digite a fórmula abaixo: o total maior que o orçamento.",
      "Escolha o vermelho e clique em **Concluído**."
     ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/lista-material-escolar-orcamento-google-planilhas/formatacao-condicional.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Regra de formatação condicional no Google Planilhas para deixar o total em vermelho",
+    "legenda": "Passo 6: a regra que deixa o total em vermelho."
    },
    {
     "tipo": "codigo",
@@ -4413,7 +4844,8 @@
     ]
    }
   ],
-  "youtubeId": "YSu2KkRYAuc"
+  "youtubeId": "YSu2KkRYAuc",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "como-juntar-pdf-gratis-sem-instalar-programa",
@@ -7016,6 +7448,14 @@
     "texto": "Abra uma conversa nova, digite **@** e escolha o serviço, por exemplo **Gmail**. Se o Google Workspace ainda não estiver conectado, o Gemini mostra a opção de conectar. É só seguir as instruções da tela. Para conferir ou desligar depois, vá nas configurações de **Apps conectados**."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/gemini-secretaria-gratis-gmail-agenda-keep-drive/ativar-google-workspace.webp",
+    "largura": 1000,
+    "altura": 800,
+    "alt": "Configuração do Gemini com Google Workspace ativado e os apps Gmail, Google Agenda e Google Tarefas",
+    "legenda": "Passo 1: ative o Google Workspace no Gemini."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "Com essa conexão, o Gemini resume e encontra informações no **Gmail**, **Docs** e **Drive**, cria e gerencia eventos na **Google Agenda**, adiciona e edita atividades no **Google Tarefas** e cria e acessa notas e listas no **Google Keep**. Tudo dentro da sua própria conta."
    },
@@ -7039,8 +7479,24 @@
     "conteudo": "@Gmail Varra meus e-mails dos últimos 15 dias em busca de faturas, boletos, assinaturas e eventos importantes. Extraia o nome, o valor e a data, e crie um lembrete na minha @Google Agenda e no @Google Tarefas um dia antes de cada vencimento."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/gemini-secretaria-gratis-gmail-agenda-keep-drive/pedido-cacador-de-boletos.webp",
+    "largura": 1000,
+    "altura": 800,
+    "alt": "Pedido no Gemini para varrer os e-mails dos últimos 15 dias atrás de boletos e criar lembretes na Agenda",
+    "legenda": "Passo 2: o pedido do caçador de boletos."
+   },
+   {
     "tipo": "paragrafo",
     "texto": "No meu teste ele filtrou a bagunça, montou um resumo com nome, valor e data e pediu minha confirmação antes de agendar. Leia a lista com calma antes de confirmar."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/gemini-secretaria-gratis-gmail-agenda-keep-drive/resultado-boletos-e-lembretes.webp",
+    "largura": 1000,
+    "altura": 800,
+    "alt": "Resumo de contas extraído do Gmail pelo Gemini com valores e datas e lembretes criados no Google Agenda",
+    "legenda": "O resultado: contas listadas e lembretes na Agenda."
    },
    {
     "tipo": "dica",
@@ -7204,7 +7660,8 @@
     ]
    }
   ],
-  "youtubeId": "SxXSUeSSc7w"
+  "youtubeId": "SxXSUeSSc7w",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "como-fazer-video-de-boneco-palito-com-ia-gratis",
@@ -7356,6 +7813,14 @@
     "conteudo": "Crie o roteiro de um vídeo curto de boneco palito sobre [procrastinação], em português do Brasil, com uma pergunta forte no começo e uma virada no fim. Divida em cenas de 4 a 6 segundos. Para cada cena, escreva: a ação do boneco (uma ação só), o cenário, a frase da narração e o efeito sonoro. No fim, junte toda a narração num parágrafo único, pronto para virar voz."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-fazer-video-de-boneco-palito-com-ia-gratis/roteiro-em-microcenas.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Roteiro de vídeo de boneco palito dividido em cenas de 5 segundos no Gemini",
+    "legenda": "Passo 2: o roteiro em microcenas."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "Passo 3: crie o boneco que se repete"
    },
@@ -7373,6 +7838,14 @@
     "tipo": "dica",
     "titulo": "Por que o pedido está em inglês?",
     "texto": "Os geradores de imagem costumam seguir descrições visuais detalhadas com mais precisão em inglês. Troque só a cor da pulseira pela cor do seu canal."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-fazer-video-de-boneco-palito-com-ia-gratis/boneco-palito-criado.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Boneco palito minimalista criado com IA no Gemini",
+    "legenda": "Passo 3: o boneco que se repete."
    },
    {
     "tipo": "subtitulo",
@@ -7517,6 +7990,22 @@
     "texto": "O **Google Vids** tem versão gratuita para conta pessoal do Google. Crie um vídeo em branco, coloque os clipes e as imagens na ordem do roteiro e a narração por baixo:"
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-fazer-video-de-boneco-palito-com-ia-gratis/montagem-no-google-vids.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Montagem do vídeo de boneco palito no Google Vids",
+    "legenda": "Passo 7: a montagem no Google Vids."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-fazer-video-de-boneco-palito-com-ia-gratis/cena-do-video-pronto.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Cena do vídeo de boneco palito pronto com a legenda O cérebro trava",
+    "legenda": "Uma cena do vídeo pronto."
+   },
+   {
     "tipo": "lista",
     "ordenada": false,
     "itens": [
@@ -7566,7 +8055,8 @@
    }
   ],
   "youtubeId": "2bKdlzcACCM",
-  "tituloVideo": "Como Fazer Vídeo de Boneco Palito com IA Grátis Passo a Passo 2026"
+  "tituloVideo": "Como Fazer Vídeo de Boneco Palito com IA Grátis Passo a Passo 2026",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "alias-de-email-google-workspace-gmail",
@@ -8850,12 +9340,28 @@
     "texto": "Abra uma planilha em branco. No menu lá em cima, clique em **Gemini**. Um painel abre do lado direito da tela, e é nele que você escreve o pedido."
    },
    {
+    "tipo": "imagem",
+    "src": "/assets/posts/gemini-google-planilhas-controle-de-gastos-sem-formulas/gemini-no-planilhas.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Painel lateral do Gemini aberto no Google Planilhas",
+    "legenda": "O Gemini no canto do Google Planilhas."
+   },
+   {
     "tipo": "subtitulo",
     "texto": "Qual pedido fazer para o Gemini montar a planilha?"
    },
    {
     "tipo": "paragrafo",
     "texto": "O segredo é pedir **completo**. Diga o que você quer controlar, quais colunas, quantos exemplos e o que precisa aparecer no final. Este é o pedido que eu usei no vídeo:"
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/gemini-google-planilhas-controle-de-gastos-sem-formulas/plano-do-controle-de-gastos.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Plano do controle de gastos do mês escrito pelo Gemini no Google Planilhas",
+    "legenda": "O plano que o Gemini mostra antes de montar."
    },
    {
     "tipo": "codigo",
@@ -8876,6 +9382,14 @@
      "Agora é só assistir: ele cria o título e o layout, depois a tabela com os exemplos, o resumo por categoria, as porcentagens e o gráfico.",
      "Se alguma célula mostrar erro no meio do caminho, calma. Ele confere tudo antes de terminar."
     ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/gemini-google-planilhas-controle-de-gastos-sem-formulas/planilha-pronta.webp",
+    "largura": 1048,
+    "altura": 945,
+    "alt": "Planilha de controle de gastos com categorias, valores e total por categoria feita pelo Gemini",
+    "legenda": "A planilha pronta, sem digitar fórmula."
    },
    {
     "tipo": "paragrafo",
@@ -8913,7 +9427,8 @@
   ],
   "tituloSeo": "Gemini no Google Planilhas: controle de gastos sem fórmulas",
   "descricaoSeo": "Veja onde fica o Gemini no Google Planilhas e o pedido exato que monta sozinho um controle de gastos com total, resumo por categoria e gráfico.",
-  "youtubeId": "e1KQ1lxr8RE"
+  "youtubeId": "e1KQ1lxr8RE",
+  "atualizado": "2026-12-16"
  },
  {
   "slug": "curriculo-com-gemini-google-docs-passo-a-passo",

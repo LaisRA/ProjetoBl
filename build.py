@@ -89,6 +89,13 @@ def bloco(b):
         rel = "sponsored noopener" if "impact.com" in b["link"] else "noopener"
         return (f'<div class="chamada"><h3>{rico(b["titulo"])}</h3><p>{rico(b["texto"])}</p>'
                 f'<a class="btn btn-principal" href="{e(b["link"])}" rel="{rel}">{e(b["textoBotao"])}</a></div>')
+    if tipo == "imagem":
+        src = b["src"]
+        menor = src.replace(".webp", "-640.webp")
+        srcset = f' srcset="{e(menor)} 640w, {e(src)} {b["largura"]}w" sizes="(max-width: 760px) calc(100vw - 48px), 712px"' if (RAIZ / menor.lstrip("/")).exists() else ""
+        leg = f"<figcaption>{rico(b['legenda'])}</figcaption>" if b.get("legenda") else ""
+        return (f'<figure class="print"><img src="{e(src)}"{srcset} alt="{e(b["alt"])}" width="{b["largura"]}" height="{b["altura"]}" '
+                f'loading="lazy" decoding="async">{leg}</figure>')
     raise ValueError("tipo de bloco desconhecido: " + tipo)
 
 
@@ -276,8 +283,35 @@ def faixas_ecossistema():
     return '<div class="ecossistema" aria-hidden="true">' + "".join(linhas) + "</div>"
 
 
+TRILHAS = [
+    ("IA &amp; Google", ["IA & Google"]),
+    ("Planilhas &amp; Finanças", ["Gestão Financeira", "Google Workspace"]),
+    ("Automação", ["Automação Comercial"]),
+]
+
+
+def home_trilhas(posts, ja_mostrados, por_trilha=4):
+    """Blocos por trilha na Home: os posts mais novos de cada assunto, sem repetir os de cima."""
+    colunas = []
+    for nome, cats in TRILHAS:
+        dela = [p for p in posts if p["cat"] in cats and p["slug"] not in ja_mostrados][:por_trilha]
+        if not dela:
+            continue
+        itens = "".join(f'<li><a href="/artigo/{p["slug"]}/">{e(p["titulo"])}</a></li>' for p in dela)
+        links = " · ".join(f'<a href="{url_categoria(c)}">{"Ver todos" if len(cats) == 1 else e(c)} →</a>' for c in cats)
+        total = sum(1 for p in posts if p["cat"] in cats)
+        colunas.append(f'<div class="trilha-bloco"><h3>{nome}</h3><p class="miudo">{total} posts</p><ul>{itens}</ul><p class="trilha-links">{links}</p></div>')
+    return f"""<section class="secao container revela">
+<div class="cab-secao"><div><p class="eyebrow">Por assunto</p><h2>Escolha sua <span class="serif">trilha</span></h2></div></div>
+<div class="trilhas">
+{"".join(colunas)}
+</div>
+</section>"""
+
+
 def home(posts):
-    ultimos = "\n".join(card_post(p) for p in posts[:3])
+    ultimos = "\n".join(card_post(p) for p in posts[:6])
+    trilhas = home_trilhas(posts, {p["slug"] for p in posts[:6]})
     conteudo = f"""<section class="abertura grade">
 <span class="bolha b1" aria-hidden="true"></span><span class="bolha b2" aria-hidden="true"></span>
 {faixas_ecossistema()}
@@ -321,6 +355,8 @@ def home(posts):
 {ultimos}
 </div>
 </section>
+
+{trilhas}
 
 {paginas_extra.secao_gratis_home()}"""
     return pagina("Lais Raniele: IA, Gestão Financeira e Automação Google",
@@ -456,7 +492,9 @@ def artigo(p, anterior, proximo, posts=()):
     if vid:
         video = (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e(vid)}" title="Vídeo: {e(p["titulo"])}" '
                  'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>'
-                 f'<p class="ver-no-youtube"><a href="https://www.youtube.com/watch?v={e(vid)}" rel="noopener">Assistir no YouTube</a> · inscreva-se no canal <a href="{YOUTUBE}" rel="noopener">@laisranieletech</a></p>')
+                 f'<div class="inscreva"><p>Gostou do vídeo? <b>Inscreva-se no canal @laisranieletech</b> para ver os próximos tutoriais.</p>'
+                 f'<a class="btn btn-principal" href="{YOUTUBE}?sub_confirmation=1" rel="noopener">Inscrever-se no canal</a>'
+                 f'<a class="btn btn-suave" href="https://www.youtube.com/watch?v={e(vid)}" rel="noopener">Assistir no YouTube</a></div>')
     modelo = ""
     if p.get("linkTemplate"):
         itens = "".join(f"<li>{rico(i)}</li>" for i in p.get("itensTemplate", []))
@@ -486,6 +524,7 @@ def artigo(p, anterior, proximo, posts=()):
 {corpo}
 {modelo}
 </div>
+{paginas_extra.cartao_pix()}
 {paginas_extra.cartao_gratis_post()}
 <div style="margin-top:48px">{bloco_workspace("h3")}</div>
 {relacionados(p, posts)}
@@ -493,6 +532,7 @@ def artigo(p, anterior, proximo, posts=()):
 </article>"""
     imagem = capa_og(p["slug"]) or (miniatura_video(vid) if vid else None)
     imagens = [i for i in (imagem, miniatura_video(vid) if vid else None) if i]
+    imagens += [SITE + b["src"] for b in blocos if b["tipo"] == "imagem"][:3]
     post_ld = {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
@@ -710,8 +750,11 @@ def main():
     urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/planilhas-e-modelos-gratis/", None), ("/sobre/", None), ("/privacidade/", None)] + [
         (url_categoria(c), max(p.get("atualizado") or p["data"] for p in posts if p["cat"] == c)) for c in CATEGORIAS if any(p["cat"] == c for p in posts)] + [(u, None) for _, _, u in paginas_planilha] + [
         (f"/artigo/{p['slug']}/", p.get("atualizado") or p["data"]) for p in posts]
-    gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n")
+    prints = {f"/artigo/{p['slug']}/": [b["src"] for b in p.get("blocos", []) if b["tipo"] == "imagem"] for p in posts}
+    gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+           + "".join(f"<url><loc>{SITE}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "")
+                     + "".join(f"<image:image><image:loc>{SITE}{i}</image:loc></image:image>" for i in prints.get(u, []))
+                     + "</url>\n" for u, d in urls) + "</urlset>\n")
     gravar("llms.txt", llms(posts))
     gravar("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     gravar("CNAME", "laisraniele.com.br\n")

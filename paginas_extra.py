@@ -250,6 +250,7 @@ def _pagina_planilha(p, pagina):
 </div>
 <p class="miudo">Doação opcional, de qualquer valor. O botão de doar abre a minha página no BotaPix em outra aba, e o download começa aqui.</p>
 </dialog>
+{cartao_pix()}
 </section>
 <section class="secao container" style="padding-top:0">
 <div class="cab-secao"><div><h2 style="margin:0">Mais planilhas grátis</h2></div><a href="{HUB_URL}" style="font-weight:600;padding:12px 0">Ver todas →</a></div>
@@ -352,6 +353,14 @@ def secao_gratis_home():
 {cards}
 </div>
 </section>"""
+
+
+def cartao_pix():
+    """Bloco discreto de apoio por Pix, no fim dos posts e das planilhas grátis."""
+    return f"""<aside class="mini-pix" aria-label="Apoie o blog">
+<span class="mini-pix-txt"><b>Este conteúdo te ajudou?</b><small>O blog e as planilhas são grátis. Se quiser apoiar, um Pix de qualquer valor me ajuda a continuar fazendo tutoriais.</small></span>
+<a class="btn btn-suave" href="{e(LINK_DOACAO)}" target="_blank" rel="noopener" data-doar-rodape>Apoiar com Pix</a>
+</aside>"""
 
 
 def cartao_gratis_post():

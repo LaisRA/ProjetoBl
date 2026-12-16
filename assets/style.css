@@ -341,3 +341,31 @@ img{max-width:100%;height:auto}
 .temas{margin:4px 0 28px;font-size:15px;color:var(--texto2)}
 .temas a{font-weight:600}
 .cab-pagina .trilha{margin-bottom:18px}
+
+/* Prints dos vídeos dentro dos posts */
+.print{margin:28px 0}
+.print img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--borda);background:var(--cartao)}
+.print figcaption{font-size:14px;color:var(--texto2);padding:8px 4px 0;text-align:center}
+
+/* Chamada para se inscrever, logo abaixo do vídeo */
+.inscreva{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px;margin:-12px 0 28px;padding:16px 20px;border-radius:var(--raio);background:var(--bruma)}
+.inscreva p{margin:0;flex:1 1 260px;font-size:15px;color:var(--tinta)}
+.inscreva .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* Apoio por Pix, discreto, no fim dos posts e das planilhas */
+.mini-pix{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px;margin:24px 0 0;padding:16px 20px;border-radius:var(--raio);border:1px dashed var(--borda);background:var(--cartao)}
+.mini-pix-txt{display:flex;flex-direction:column;gap:2px;flex:1 1 260px}
+.mini-pix-txt b{font-size:16px}
+.mini-pix-txt small{font-size:14px;color:var(--texto2)}
+.mini-pix .btn{min-height:42px;padding:0 18px;font-size:15px}
+
+/* Home: blocos por trilha */
+.trilhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.trilha-bloco{background:var(--cartao);border:1px solid var(--borda);border-radius:var(--raio);padding:24px}
+.trilha-bloco h3{margin:0;font-size:21px}
+.trilha-bloco .miudo{margin:4px 0 12px;font-family:var(--mono);font-size:12px;color:var(--texto3)}
+.trilha-bloco ul{margin:0 0 14px;padding-left:18px}
+.trilha-bloco li{margin-bottom:8px;font-size:15px;line-height:1.4}
+.trilha-bloco li a{color:var(--tinta)}
+.trilha-bloco li a:hover{color:var(--vinho)}
+.trilha-links{margin:0;font-weight:600;font-size:14px}
