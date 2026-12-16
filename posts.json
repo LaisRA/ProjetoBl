@@ -1,5 +1,253 @@
 [
  {
+  "slug": "fechamento-do-mes-com-ia-gemini-planilhas-docs-slides",
+  "cat": "IA & Google",
+  "data": "2026-12-16",
+  "min": 9,
+  "titulo": "Fechamento do mês com IA: planilha, cobrança, relatório e slides com o Gemini (teste com placar)",
+  "tituloSeo": "Fechamento do mês com IA no Gemini: passo a passo e prompts",
+  "descricaoSeo": "Planilha de honorários, e-mail de cobrança, relatório e slides com o Gemini no Google Planilhas, Docs e Slides. Prompts para copiar e o que conferir.",
+  "resumo": "Testei o fechamento do mês de um escritório de contabilidade em 5 entregas com o Gemini: planilha de honorários, e-mail de cobrança, relatório, apresentação e lembrete mensal. Com os pedidos para copiar, o placar e o erro que eu cometi.",
+  "tituloVideo": "Fechamento do mês com IA: 5 entregas no Docs, Planilhas e Slides com Gemini",
+  "palavras": [
+   "fechamento do mês com ia",
+   "gemini no google planilhas",
+   "gemini no google docs",
+   "gemini no google slides",
+   "e-mail de cobrança de honorários",
+   "relatório mensal com ia",
+   "ia para escritório de contabilidade",
+   "prompts gemini para empresa"
+  ],
+  "respostaCurta": "Dá para fechar o mês com o Gemini em cinco pedidos: **planilha de honorários** no Google Planilhas, **e-mail de cobrança** no Docs, **relatório com a planilha anexada**, **apresentação** no Slides e um **lembrete mensal**. Use o botão **Peça ao Gemini**, diga as colunas e os dados, anexe o arquivo em vez de digitar números e **confira nome, valor e data** antes de enviar qualquer coisa. Precisa de um plano com IA do Google, como o Google AI Pro.",
+  "faq": [
+   {
+    "pergunta": "Preciso de conta empresarial para usar o Gemini nas Planilhas, no Docs e no Slides?",
+    "resposta": "Não. Gravei numa conta pessoal com o Google AI Pro, sem empresa e sem domínio próprio. A ajuda do Google pede um plano qualificado com IA do Google ou do Google Workspace."
+   },
+   {
+    "pergunta": "O Gemini manda o e-mail de cobrança sozinho?",
+    "resposta": "Nesse teste ele só escreveu o texto no documento. Quem copia, revisa e envia é você, e vale manter assim, porque uma cobrança enviada para o cliente errado não volta."
+   },
+   {
+    "pergunta": "Posso colocar dados de clientes de verdade?",
+    "resposta": "Leia antes as regras de privacidade do seu plano e do seu escritório. Não coloque documento, senha ou dado bancário em pedido para IA. No teste usei só dados inventados."
+   },
+   {
+    "pergunta": "E se o Gemini inventar um número?",
+    "resposta": "Trate cada número como rascunho até conferir na planilha. Anexar o arquivo pelo sinal de mais, em Adicionar do Drive, evita digitar números de cabeça."
+   },
+   {
+    "pergunta": "Não apareceu o botão do Gemini na minha planilha. O que fazer?",
+    "resposta": "Confira se está na conta certa, porque é comum ter duas contas abertas no mesmo navegador. Procure Peça ao Gemini no canto de cima e atualize a página. Se não aparecer, pode ser o plano ou uma regra da empresa que administra a conta."
+   },
+   {
+    "pergunta": "Quanto tempo o Gemini leva para montar a apresentação?",
+    "resposta": "No meu teste, mais de cinco minutos para criar os seis slides e mais alguns para trocar o visual. A planilha levou uns dois minutos e o relatório menos de um."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Fim do mês, catorze clientes, três honorários atrasados, a diretoria pedindo relatório e a reunião marcada para amanhã cedo. Neste teste eu entreguei esse fechamento inteiro para o Gemini e contei os pontos: **planilha de honorários, e-mail de cobrança, relatório, apresentação e lembrete mensal**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O exemplo é um escritório de contabilidade inventado, com clientes, valores e datas inventados. O jeito de pedir serve para qualquer empresa que fecha o mês com cobrança e relatório. No fim tem o placar e **o erro que foi meu e que a IA não percebeu**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravei em 15/12/2026 numa conta pessoal com o **Google AI Pro**, que é um plano pago. A ajuda oficial do Google diz que o Gemini dentro das Planilhas pede um [plano qualificado com IA do Google ou do Google Workspace](https://support.google.com/docs/answer/14356410?hl=pt-BR). Numa conta grátis de testes o botão apareceu no Docs e nas Planilhas, mas não testei as cinco entregas nela."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Entrega 1: a planilha de honorários"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra uma planilha em branco no Google Planilhas.",
+     "No canto de cima, à direita, clique em **Peça ao Gemini** (o ícone de estrela). O painel abre do lado direito.",
+     "Escreva o pedido dizendo **quais colunas** você quer. Se pedir só \"uma planilha de clientes\", ele escolhe as colunas por você.",
+     "Ele mostra um **plano em etapas** antes de mexer na planilha. Leia e só então clique em **Aprovar**. Se o botão não aparecer, role o painel até o fim."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido da planilha",
+    "linguagem": "texto",
+    "conteudo": "Monte uma tabela de honorários de um escritório de contabilidade com 14 clientes inventados. Colunas: Cliente, Serviço, Valor mensal em reais, Dia do vencimento e Situação (Pago, A vencer ou Atrasado). Crie no topo um painel com o total do mês, o total pago, a vencer e atrasado, e um gráfico da situação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em uns dois minutos saiu mais do que eu pedi: título, painel com os totais, a tabela, a coluna Situação com um menu de opções coloridas e um gráfico. Total do mês no exemplo: **R$ 34.330,00**."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Teste antes de confiar",
+    "texto": "Clique numa célula de total e olhe a **barra de fórmulas**: tem que aparecer uma conta, não um número digitado. Depois troque a situação de um cliente no menu e veja se o painel muda junto. A ajuda do Google também avisa que o histórico do painel some se você recarregar a página, então insira na planilha o que quiser guardar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Entrega 2: o e-mail de cobrança em três tons"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra um documento novo no Google Docs, chame o Gemini pelo mesmo botão e peça as três versões. Ele escreve direto no documento, sem copiar de uma janela para outra."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido da cobrança",
+    "linguagem": "texto",
+    "conteudo": "Escreva 3 versões de um e-mail de cobrança para um cliente com o honorário de novembro atrasado: firme, simpática e curta. Empresa: [NOME DO CLIENTE]. Valor: R$ [VALOR]. Vencimento: [DATA]. Tom profissional, sem ameaças, com um jeito fácil de pagar no final."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em cerca de um minuto ficou pronto, com as três versões separadas por título. Ele trocou a ordem (veio simpática, firme e curta), então confira antes de escolher pelo número. Eu uso a **simpática no primeiro lembrete** e guardo a firme para quando já houve um aviso sem resposta."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "O erro que foi meu",
+    "texto": "Eu digitei o nome do cliente e o valor de cabeça e errei: a empresa que pus no pedido já tinha pagado, quem devia era outra. O Gemini escreveu exatamente o que eu mandei, sem avisar. **Em cobrança, nome e valor saem da planilha, nunca da memória.**"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como pedir melhor: a receita em quatro partes"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Contexto:** quem é você e para quem é o texto (escritório de contabilidade, cliente, diretoria).",
+     "**Tarefa:** o que você quer receber (planilha, e-mail, relatório, apresentação).",
+     "**Dados:** cole os números ou, melhor, anexe o arquivo.",
+     "**Limite:** tamanho, tom e o que não pode acontecer, como enviar algo sozinho."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando a resposta vier ruim, não apague tudo. Responda dizendo qual parte faltou, por exemplo \"mais curto\" ou \"use só os valores da planilha\", e ele ajusta a partir do que já fez."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Entrega 3: o relatório com a planilha anexada"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aqui está o que evita o erro da entrega 2: em vez de digitar números, mande a própria planilha. No painel do Gemini, clique no **sinal de mais**, escolha **Adicionar do Drive**, ache a planilha e confirme. Um ícone verde perto da caixa de texto mostra que o arquivo entrou."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do relatório (com a planilha anexada)",
+    "linguagem": "texto",
+    "conteudo": "Escreva o relatório de fechamento do mês para a diretoria, usando só os dados da planilha anexada: total de honorários, clientes pagos, a vencer e atrasados (com o valor de cada atrasado), os 3 maiores valores e 2 recomendações de cobrança. Texto curto, em tópicos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em menos de um minuto saiu o relatório, com os três maiores honorários, os atrasados e o total em aberto: **R$ 4.100,00**. Foi ele que mostrou o cliente certo como atrasado e me fez voltar no e-mail para corrigir."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Confira a conta",
+    "texto": "Atrasados do exemplo: 1.800 + 1.450 + 850 = 4.100. E o total do mês tem que ser pago + a vencer + atrasado: 21.130 + 9.100 + 4.100 = 34.330. Se não bater, pergunte ao Gemini de onde veio cada número e volte à planilha. Se ele disser que não achou o arquivo, veja se o arquivo está na mesma conta do Google."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Entrega 4: a apresentação para a reunião"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra uma apresentação no Google Slides. Se aparecer uma janela perguntando o que você quer criar, pode fechar e usar o painel do Gemini. Anexe a mesma planilha pelo sinal de mais."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido dos slides",
+    "linguagem": "texto",
+    "conteudo": "Crie 6 slides com o resumo do mês usando a planilha anexada: total de honorários, situação dos clientes (pago, a vencer e atrasado), os maiores valores, próximos passos e encerramento. Fundo escuro e títulos em verde-água."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes de montar, ele fez perguntas sobre o visual, e parte da tela veio em inglês: é só responder. Esta foi a entrega mais demorada, **mais de cinco minutos**. Saíram o resumo em números, um gráfico de rosca da situação, um gráfico de barras dos maiores contratos, os próximos passos e o encerramento, com os valores batendo com a planilha."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para trocar o visual inteiro",
+    "linguagem": "texto",
+    "conteudo": "Mude o visual da apresentação inteira: fundo claro, azul-escuro nos títulos e letras maiores, em todos os slides. Não mude textos, gráficos nem valores."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele listou o que ia fazer, aplicou em todos os slides e revisou no fim. O conteúdo ficou igual, só a cara mudou. Para sala clara e projetor, a versão clara costuma aparecer melhor."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Passe slide por slide",
+    "texto": "Veja se algum texto ficou cortado, se a cor dá para ler e se os números continuam iguais depois da troca de visual. No meu teste, a lista dos maiores contratos ficou com letra pequena para quem senta no fundo da sala."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Entrega 5: o lembrete que volta todo mês"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do lembrete (no Gemini)",
+    "linguagem": "texto",
+    "conteudo": "Todo dia 25, às 9h, me lembre de conferir os honorários em atraso e preparar as mensagens de cobrança. Não envie nada a ninguém."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A última frase é de propósito: quando um assistente pode agir por você, deixe o limite claro no pedido. Ele criou uma tarefa repetida no **Google Tarefas** e confirmou que nada seria enviado. Confira a data do primeiro lembrete: no meu caso caiu num feriado, então adiantei para o dia útil anterior. Dá para editar ou apagar a tarefa na sua lista quando quiser."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Quanto tempo levou e o placar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Planilha:** uns dois minutos depois de aprovar o plano. 1 ponto.",
+     "**Cobrança:** cerca de um minuto. 1 ponto com correção (o cliente errado foi meu).",
+     "**Relatório:** menos de um minuto. 1 ponto, e foi ele que achou o erro.",
+     "**Apresentação:** mais de cinco minutos, e a troca de visual mais alguns. 1 ponto.",
+     "**Lembrete:** poucos segundos. 1 ponto, com a data para ajustar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cinco entregas, duas correções. O Gemini é rápido para montar a estrutura, mas **quem responde pelo número continua sendo você**. Os seus tempos vão mudar com a internet, o tamanho do arquivo e o plano: só não peça a apresentação cinco minutos antes da reunião."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A revisão de um minuto antes de enviar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Nome:** é o cliente certo?",
+     "**Valor:** está igual ao da planilha, com a vírgula no lugar?",
+     "**Data:** o vencimento e o mês de referência fazem sentido?",
+     "**Tom:** você falaria isso olhando para a pessoa?"
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se uma dessas der dúvida, não envie ainda. Abra a planilha ao lado do texto e confira."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como começar hoje"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Comece pequeno: uma planilha com cinco clientes inventados, peça só o e-mail de cobrança de um deles e compare nome e valor com a planilha antes de copiar. Depois peça o relatório anexando o arquivo, e só então a apresentação. Um passo de cada vez mostra onde o seu escritório mais perde tempo."
+   }
+  ]
+ },
+ {
   "slug": "excel-basico-ao-intermediario-com-ia-formulas-do-dia-a-dia",
   "cat": "Gestão Financeira",
   "data": "2026-12-15",
@@ -590,7 +838,9 @@
     "tipo": "paragrafo",
     "texto": "Agora é com você: pense num cliente ou num projeto seu e peça só a primeira entrega hoje, dizendo o resultado, o prazo e o limite. E me conta nos comentários do vídeo qual dessas cinco entregas você queria ver pronta para o seu negócio."
    }
-  ]
+  ],
+  "youtubeId": "wumfx4k62dI",
+  "dataVideo": "2026-12-15"
  },
  {
   "slug": "muse-da-meta-como-usar-no-computador-e-seguro",
@@ -845,7 +1095,8 @@
     "tipo": "paragrafo",
     "texto": "E me conta nos comentários do vídeo: em qual desses sete testes você ficaria mais com o pé atrás?"
    }
-  ]
+  ],
+  "youtubeId": "D5HdwQ13eQY"
  },
  {
   "slug": "quadrinhos-gemini-notebook-criar-gibi-com-ia",
@@ -3092,7 +3343,9 @@
     "tipo": "paragrafo",
     "texto": "Qual desses você vai testar primeiro? Me conta nos comentários do vídeo."
    }
-  ]
+  ],
+  "youtubeId": "7V3SRz471ZQ",
+  "dataVideo": "2026-12-16"
  },
  {
   "slug": "google-ai-pro-vale-a-pena-antigravity-do-zero-3-projetos",
@@ -3378,7 +3631,9 @@
     "tipo": "paragrafo",
     "texto": "Sua dúvida não está aqui? Deixe nos comentários do vídeo, porque ela pode virar a próxima aula da série."
    }
-  ]
+  ],
+  "youtubeId": "ZlvM-1LAIYM",
+  "dataVideo": "2026-12-14"
  },
  {
   "slug": "10-dicas-google-planilhas-dica-de-planilha",
@@ -3894,7 +4149,8 @@
      "[Comece a usar o Gemini no Google Drive (Ajuda do Google Drive)](https://support.google.com/drive/answer/16686008?hl=pt-BR)"
     ]
    }
-  ]
+  ],
+  "youtubeId": "RmnKLEtJD28"
  },
  {
   "slug": "lista-material-escolar-orcamento-google-planilhas",
@@ -4156,7 +4412,8 @@
      "[Ordenar e filtrar dados no Google Planilhas](https://support.google.com/docs/answer/3540681?hl=pt-BR)"
     ]
    }
-  ]
+  ],
+  "youtubeId": "YSu2KkRYAuc"
  },
  {
   "slug": "como-juntar-pdf-gratis-sem-instalar-programa",
@@ -6946,7 +7203,8 @@
      "[Exportar respostas do Gemini (Ajuda do Gemini)](https://support.google.com/gemini/answer/14184041?hl=pt-BR&co=GENIE.Platform%3DDesktop)"
     ]
    }
-  ]
+  ],
+  "youtubeId": "SxXSUeSSc7w"
  },
  {
   "slug": "como-fazer-video-de-boneco-palito-com-ia-gratis",
@@ -7306,7 +7564,9 @@
     "tipo": "paragrafo",
     "texto": "Me conta nos comentários do vídeo qual vai ser o tema do seu primeiro vídeo de boneco palito!"
    }
-  ]
+  ],
+  "youtubeId": "2bKdlzcACCM",
+  "tituloVideo": "Como Fazer Vídeo de Boneco Palito com IA Grátis Passo a Passo 2026"
  },
  {
   "slug": "alias-de-email-google-workspace-gmail",
@@ -8652,7 +8912,8 @@
    }
   ],
   "tituloSeo": "Gemini no Google Planilhas: controle de gastos sem fórmulas",
-  "descricaoSeo": "Veja onde fica o Gemini no Google Planilhas e o pedido exato que monta sozinho um controle de gastos com total, resumo por categoria e gráfico."
+  "descricaoSeo": "Veja onde fica o Gemini no Google Planilhas e o pedido exato que monta sozinho um controle de gastos com total, resumo por categoria e gráfico.",
+  "youtubeId": "e1KQ1lxr8RE"
  },
  {
   "slug": "curriculo-com-gemini-google-docs-passo-a-passo",
