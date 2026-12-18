@@ -1,5 +1,341 @@
 [
  {
+  "slug": "como-criar-skill-claude-code-do-zero-desenho-animado",
+  "cat": "IA & Google",
+  "data": "2026-12-18",
+  "min": 10,
+  "titulo": "Como criar uma skill no Claude Code do zero: passo a passo com uma skill de desenho animado grátis",
+  "tituloSeo": "Como criar uma skill no Claude Code do zero (passo a passo)",
+  "descricaoSeo": "Crie uma skill no Claude Code do zero: o pedido completo, o SKILL.md, o campo description e duas skills grátis de desenho animado com IA para baixar.",
+  "resumo": "Gravei a criação de uma skill no Claude Code do pedido até o vídeo pronto. Aqui está o pedido completo para copiar, o que é o SKILL.md, por que o campo description decide tudo, a voz grátis do Gemini e duas skills de desenho animado para baixar.",
+  "tituloVideo": "Como Criar uma Skill no Claude Code do Zero (Passo a Passo + Skill Grátis de Desenho Animado)",
+  "palavras": [
+   "como criar skill claude code",
+   "skill claude code",
+   "claude code skill do zero",
+   "SKILL.md",
+   "claude code tutorial",
+   "desenho animado com ia",
+   "boneco animado ia",
+   "história interativa comente a ou b",
+   "voz grátis do gemini"
+  ],
+  "respostaCurta": "Para criar uma skill no Claude Code, abra o app do Claude na aba **Code**, escolha a pasta do projeto e peça a skill explicando **o nome, onde guardar, o que cada comando faz e como testar**. Ele cria a pasta `.claude/skills/nome-da-skill` com o arquivo **SKILL.md** (o manual) e os programas. Capriche no campo **description**: é ele que diz ao Claude quando usar a skill.",
+  "faq": [
+   {
+    "pergunta": "O que é uma skill no Claude Code?",
+    "resposta": "É uma pasta com um arquivo SKILL.md, que é o manual, e, se precisar, programas ao lado. O Claude lê só a descrição de cada skill e, quando o seu pedido combina com ela, abre o manual e segue."
+   },
+   {
+    "pergunta": "Qual a diferença entre skill pessoal e skill do projeto?",
+    "resposta": "A pessoal fica em `~/.claude/skills` (no Windows, `%USERPROFILE%\\.claude\\skills`) e vale em todos os seus projetos neste computador. A do projeto fica em `.claude/skills`, dentro da pasta do projeto, e vale só ali."
+   },
+   {
+    "pergunta": "Preciso saber programar para criar uma skill?",
+    "resposta": "Não. Você explica em português o que a skill deve fazer e o Claude Code escreve o SKILL.md e os programas. No vídeo foram mais de 2.400 linhas de código que eu não escrevi. O que você precisa é ler os pedidos de permissão antes de autorizar."
+   },
+   {
+    "pergunta": "Por que o Claude não usa a minha skill?",
+    "resposta": "Quase sempre é a description curta demais. Escreva o que a skill faz e liste as frases que devem ativá-la, como \"boneco animado\" ou \"história com escolha A ou B\". Você também pode chamar pelo nome, com uma barra: `/nome-da-skill`."
+   },
+   {
+    "pergunta": "A narração com a voz do Gemini é grátis?",
+    "resposta": "Na página oficial de preços da API do Gemini, os modelos de voz entram na cota gratuita, com limite por minuto e por dia. Na cota grátis o Google pode usar o que você manda para melhorar os produtos, então mande só o texto da história. Preços e limites podem mudar."
+   },
+   {
+    "pergunta": "Canal de desenho animado com IA pode ser monetizado?",
+    "resposta": "Pode, desde que não pareça produção em massa. A ajuda do YouTube diz que conteúdo repetitivo, todo no mesmo molde, não é monetizado. Manter o personagem e a tela de votação tudo bem; o que precisa mudar é a história, a escolha, o lugar e a abertura."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma skill ensina o Claude Code a fazer um trabalho do seu jeito, sempre igual, sem você explicar tudo de novo. Neste passo a passo eu crio uma **do zero**, na tela real, e ela vira um canal de **desenho animado com IA**: um boneco 2D que pisca, mexe os braços e termina a história com uma escolha **A ou B** para quem assiste comentar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Você leva o pedido completo para copiar, entende o arquivo **SKILL.md** e o campo que decide quando a skill é usada, gera a voz grátis do Gemini e ainda baixa **duas skills prontas**: a que nasceu no vídeo e a minha historia-escolha."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de começar",
+    "texto": "Gravei em 17/12/2026 no app do Claude para Windows, na aba **Code**, com o modelo **Sonnet**. Eu uso o plano Pro do Claude. Os programas da skill usam **Python**, **Pillow** e **ffmpeg**, que são gratuitos: o Claude confere se você tem e pergunta antes de instalar o que faltar. Planos e limites podem mudar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "1. O que é uma skill"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É uma pasta com um arquivo chamado **SKILL.md**, que é o manual, e, se precisar, programas ao lado. O Claude lê só a descrição de cada skill. Quando o seu pedido combina com ela, ele abre o manual e segue."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Skill pessoal:** fica em `~/.claude/skills` (no Windows, `%USERPROFILE%\\.claude\\skills`) e vale em todos os seus projetos neste computador.",
+     "**Skill do projeto:** fica em `.claude/skills`, dentro da pasta do projeto, e vale só ali. É a que eu criei no vídeo, porque fica fácil de achar."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Como a skill fica no projeto",
+    "linguagem": "texto",
+    "conteudo": "Desenhos-IA/\n  .claude/\n    skills/\n      boneco-animado/\n        SKILL.md\n        scripts/\n        modelos/\n  historias/"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2. Prepare o Claude Code"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Crie uma pasta vazia para o projeto. Eu usei uma na Área de Trabalho.",
+     "Abra o app do Claude e entre na aba **Code**.",
+     "Escolha a pasta do projeto.",
+     "Confira o modelo na barra de baixo. Eu deixei o **Sonnet**."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3. O pedido que cria a skill"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É a parte que decide tudo. Em vez de \"faz um vídeo\", explique a skill inteira: o nome, onde guardar, o que cada comando faz e como testar no final. São quatro comandos: **nova**, **montar**, **narrar** e **checar**."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido que eu usei",
+    "linguagem": "prompt",
+    "conteudo": "Crie uma skill do Claude Code chamada boneco-animado, dentro desta pasta do projeto (em .claude/skills/boneco-animado). Ela é para um canal de desenho animado com boneco 2D desenhado em código, sem fotos paradas. A skill deve: 1) comando nova com um tema: escrever uma história curta de 6 cenas, com um personagem original que tem uma marca registrada (objeto, cor e detalhe) e uma escolha A ou B no final, salvando tudo em historias/NOME/historia.json; 2) comando montar com a pasta da história: desenhar o boneco articulado (braços, olhos piscando, reações) e um cenário diferente por cena com Python e Pillow, juntar com ffmpeg num vídeo vertical 1080x1920 com legenda palavra por palavra e a tela final A ou B com contagem 3, 2, 1, usando a narração da pasta audio se ela existir; 3) um script de narração que usa a voz do Gemini pela chave GEMINI_API_KEY; 4) um script checar que compara a história nova com as anteriores e avisa se a estrutura, o final ou a escolha estiverem parecidos. Escreva um SKILL.md com uma descrição clara de quando usar a skill e deixe os programas em scripts separados. Depois teste: crie uma história de exemplo e monte um vídeo curto sem narração para provar que funciona."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cole, aperte Enter e deixe ele trabalhar. Na minha gravação foram uns **25 minutos**. Ele lê a pasta, escreve o SKILL.md, depois os programas, um de cada vez, e no fim roda os próprios testes."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Pedidos de permissão",
+    "texto": "Quando aparecer um pedido de permissão, leia o que ele quer fazer. Se fizer sentido para a skill, clique em permitir. Se não entender, pergunte a ele antes: \"o que esse comando faz?\"."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4. O que o Claude criou"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**SKILL.md:** o manual, com os quatro comandos.",
+     "**nova:** cria a história de 6 cenas com um personagem original.",
+     "**boneco e cenários:** desenham o boneco articulado e um cenário diferente por cena.",
+     "**montar:** junta tudo num vídeo vertical 1080x1920 com legenda palavra por palavra e a contagem 3, 2, 1.",
+     "**narrar:** faz a narração com a voz do Gemini.",
+     "**checar:** confere a história e compara com as anteriores."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "São mais de 2.400 linhas de código que eu não escrevi. Antes de entregar, ele testou: criou a história de exemplo **A Porta Verde do Tuco** e montou um vídeo de 52 segundos, ainda sem voz."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5. O campo description"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra o SKILL.md. O segredo está no campo **description**, lá no topo: é ele que diz ao Claude quando chamar a skill. Repare que a descrição que o Claude escreveu é comprida. Ela diz o que a skill faz e lista as frases que ativam:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Description da skill boneco-animado",
+    "linguagem": "texto",
+    "conteudo": "Cria Shorts verticais de desenho animado com um boneco 2D articulado desenhado em código (braços, olhos que piscam, reações, cenário novo a cada cena), sem fotos paradas. Escreve uma história curta de 6 cenas com personagem original (marca registrada: objeto, cor e detalhe) e uma escolha A ou B no final, narra com a voz do Gemini e monta o vídeo 1080x1920 com legenda palavra por palavra e tela final com contagem 3, 2, 1. Use quando pedirem \"boneco animado\", desenho animado feito em código, história com escolha A ou B, nova história do canal, montar o vídeo de uma história de historias/, narrar com a voz do Gemini ou checar se a história ficou parecida com as anteriores."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "O erro mais comum",
+    "texto": "Descrição curta demais, tipo \"faz vídeos\". Aí o Claude não sabe quando usar. Escreva o que a skill faz e as palavras que as pessoas usariam para pedir."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "6. O boneco com marca registrada"
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-criar-skill-claude-code-do-zero-desenho-animado/tuco-no-parque.webp",
+    "largura": 825,
+    "altura": 1350,
+    "alt": "Boneco Tuco desenhado em código, de cachecol rosa e curativo no rosto, andando num parque à noite",
+    "legenda": "O Tuco, desenhado por programa, numa das cenas do Short."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Tuco não é foto: é desenho feito por programa. Ele pisca, mexe os braços e reage com ponto de exclamação e de interrogação. A marca registrada dele é o **cachecol vermelho e rosa** e um **curativo no rosto**. Como ele é código, fica igual do começo ao fim, e o cenário muda de verdade a cada cena: quarto, rua à noite, parque, mata, caverna de cristais e o céu da Lua."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "7. A voz grátis do Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A skill usa as vozes do Gemini, e dá para fazer de dois jeitos:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**À mão:** no [Google AI Studio](https://aistudio.google.com/generate-speech), em Audio, escolha a voz e cole o texto. Eu escolhi a **Charon**, que o site descreve como informativa. Na minha conta, gerar o áudio direto no site pediu uma chave paga, então a voz do vídeo veio do programa.",
+     "**Pelo programa:** o comando narrar gera tudo sozinho com uma **chave de API**. No AI Studio, abra **Chaves de API** e clique em **Criar chave de API**."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para o programa achar a chave, guarde no Windows com este comando no terminal e depois feche e abra o terminal de novo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Guardar a chave no Windows",
+    "linguagem": "texto",
+    "conteudo": "setx GEMINI_API_KEY \"sua-chave\""
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A chave é uma senha",
+    "texto": "Nunca mostre a chave em vídeo, print, grupo ou pasta compartilhada. Na cota grátis o Google pode usar o que você manda para melhorar os produtos, então mande só o texto da história, nada pessoal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com a chave guardada, peça a narração e a montagem de novo:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para narrar e montar",
+    "linguagem": "prompt",
+    "conteudo": "Use a skill boneco-animado para narrar a história da pasta historias/NOME-DA-PASTA e depois monte o vídeo de novo com a voz."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As 13 falas saíram de primeira. O narrador usa a Charon e o Tuco usa a **Puck**, para dar para saber quem fala. O vídeo com voz ficou com 70 segundos e meio, e o próprio Claude avisou que estava acima do ideal para um Short. Se quiser mais curto, peça para ele diminuir as falas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "8. Não caia no conteúdo repetitivo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É a parte que protege o canal inteiro. A [ajuda oficial do YouTube](https://support.google.com/youtube/answer/1311392) diz que não monetiza conteúdo que parece produção em massa, toda história no mesmo molde. Manter o personagem e a tela de votação está liberado, é a identidade da série. O que precisa mudar é a **história**, o **tipo de escolha**, o **lugar** e a **abertura**."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-criar-skill-claude-code-do-zero-desenho-animado/tela-de-votacao-a-ou-b.webp",
+    "largura": 825,
+    "altura": 1350,
+    "alt": "Tela final do Short com a pergunta Tuco ajuda a Lua? e as opções A, ajudar a Lua, e B, voltar pra casa",
+    "legenda": "A tela de votação depois que o checar pediu uma pergunta diferente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A skill já cuida disso. O comando **checar** comparou a história nova com uma antiga da pasta e avisou que a pergunta \"o que o Tuco faz?\" era parecida demais com \"o que o Lucas faz?\". O Claude trocou por **\"Tuco ajuda a Lua?\"** e o aviso sumiu."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "9. Baixe as duas skills"
+   },
+   {
+    "tipo": "cta",
+    "titulo": "Skill boneco-animado (a do vídeo)",
+    "texto": "Zip grátis com a skill que o Claude Code criou na gravação: o SKILL.md, os programas e a história de exemplo do Tuco.",
+    "textoBotao": "Baixar boneco-animado (zip)",
+    "link": "/downloads/skill-boneco-animado.zip"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Essa foi feita para ficar **dentro do projeto**, como no vídeo. Para instalar:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Extraia o zip (botão direito, **Extrair tudo**).",
+     "Dentro da pasta do seu projeto, crie a pasta `.claude` e, dentro dela, `skills`.",
+     "Copie para `skills` a pasta **boneco-animado**, a que tem o `SKILL.md` direto dentro dela.",
+     "Abra a pasta do projeto no Claude Code e peça: \"use a skill boneco-animado para criar uma história sobre\" e o seu tema."
+    ]
+   },
+   {
+    "tipo": "cta",
+    "titulo": "Skill historia-escolha (a pronta)",
+    "texto": "Zip grátis com a minha skill pronta de história interativa, com instalador de dois cliques para Windows e o comando para fazer a parte 2 pelos votos.",
+    "textoBotao": "Baixar historia-escolha (zip)",
+    "link": "/downloads/skill-historia-escolha.zip"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra a pasta **Downloads** e clique com o botão direito em **skill-historia-escolha.zip**.",
+     "Escolha **Extrair tudo** e depois **Extrair**.",
+     "Na pasta que abrir, dê dois cliques no arquivo **INSTALAR**.",
+     "Quando aparecer \"Pronto! Skill instalada\", feche a janela e abra uma conversa nova no Claude Code."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Primeira história com a skill pronta",
+    "linguagem": "prompt",
+    "conteudo": "/historia-escolha nova \"mistério no condomínio\""
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A pasta .claude não aparece?",
+    "texto": "Ela fica escondida. No Explorador de Arquivos, clique em **Exibir**, depois **Mostrar** e marque **Itens ocultos**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "10. Publicar e fazer a parte 2"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Público:** no YouTube Studio, marque que o vídeo **não é conteúdo para crianças**.",
+     "**Comentário fixado:** fixe um comentário com A e B para facilitar o voto.",
+     "**Parte 2:** com os votos, peça a continuação contando o resultado. A historia-escolha tem um comando para isso, e a parte 2 abre mostrando o que o público escolheu.",
+     "**Vídeo longo:** fechou cinco ou seis partes em Shorts? Junte tudo num vídeo de história completa."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Parte 2 pelos votos (skill historia-escolha)",
+    "linguagem": "prompt",
+    "conteudo": "/historia-escolha continuar historias/NOME-DA-PASTA A=62 B=38"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "6 ideias de canais de histórias em português"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Mistério no condomínio:** como um prédio inteiro sem luz e um interfone que toca sozinho.",
+     "**Turno da noite:** motorista de aplicativo às três da manhã ou mercado 24 horas.",
+     "**O último ônibus da madrugada** que desvia da rota.",
+     "**Golpes e dilemas do dia a dia:** um golpe do Pix em que a escolha diverte e ensina a se proteger.",
+     "**Folclore brasileiro na cidade moderna:** o Curupira bagunçando o GPS.",
+     "**Desafios de comédia em 30 dias:** os comentários mandam no próximo passo do personagem."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Tarefa de hoje: escolha uma das seis ideias, crie a sua skill ou instale a pronta e monte a parte 1. Depois me conta nos comentários do vídeo qual ideia você escolheu."
+   }
+  ]
+ },
+ {
   "slug": "planilha-vira-video-de-mapa-animado-antigravity",
   "cat": "IA & Google",
   "data": "2026-12-16",
