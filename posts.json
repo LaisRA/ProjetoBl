@@ -1,5 +1,304 @@
 [
  {
+  "slug": "como-fazer-desenho-animado-3d-com-ia-no-claude-code",
+  "cat": "IA & Google",
+  "data": "2026-12-18",
+  "min": 9,
+  "titulo": "Como fazer desenho animado 3D com IA no Claude Code: passo a passo do zero, com a skill grátis",
+  "tituloSeo": "Desenho animado 3D com IA no Claude Code: passo a passo",
+  "descricaoSeo": "Faça um desenho animado 3D com IA no Claude Code: o que instalar, a chave grátis do Gemini, a skill para baixar e como não perder a monetização.",
+  "resumo": "Um desenho animado 3D inteiro feito no Claude Code: roteiro, voz, cenas, legenda e conferência, do zero até o Short pronto. Aqui está o que instalar, a chave grátis do Gemini, a skill historia-escolha para baixar e os comandos do vídeo.",
+  "tituloVideo": "Como fazer desenho animado 3D com IA no Claude Code (passo a passo do zero)",
+  "palavras": [
+   "desenho animado 3d com ia",
+   "desenho animado com ia grátis",
+   "claude code desenho animado",
+   "skill claude code",
+   "short animado com ia",
+   "boneco 2d em mundo 3d",
+   "voz grátis do gemini",
+   "remotion three.js",
+   "monetização conteúdo com ia youtube"
+  ],
+  "respostaCurta": "Para fazer desenho animado 3D com IA no Claude Code, instale o **Node.js**, o **Python** e o **ffmpeg**, crie a **chave grátis do Gemini** para a voz, **baixe a skill historia-escolha**, extraia o zip e rode o **INSTALAR**. Depois, numa pasta nova, escreva `/historia-escolha nova` com o seu tema: a skill pesquisa os fatos, escreve o roteiro, gera a voz, monta as cenas em 3D e confere o vídeo quadro por quadro.",
+  "faq": [
+   {
+    "pergunta": "Preciso pagar alguma coisa?",
+    "resposta": "O Claude Code vem nos planos pagos do Claude, e é isso que você paga. O Node.js, o Python e o ffmpeg são gratuitos, e a voz do Gemini saiu de graça no nível grátis. Preços e limites podem mudar."
+   },
+   {
+    "pergunta": "Quanto tempo leva um episódio?",
+    "resposta": "No meu computador, do comando até o vídeo pronto foram uns 50 minutos, sem eu mexer em nada. Cada render completo de um Short leva uns 5 minutos; o resto é a skill pensando e conferindo."
+   },
+   {
+    "pergunta": "Preciso saber programar?",
+    "resposta": "Não. Você escreve o tema em português. A skill escreve o código das cenas, roda os programas e mostra o que falta instalar, pedindo o seu ok antes."
+   },
+   {
+    "pergunta": "Usa gerador de vídeo por IA?",
+    "resposta": "Não. O desenho é feito em código, com three.js e Remotion. A IA entra no roteiro, na voz (Gemini) e na conferência."
+   },
+   {
+    "pergunta": "Preciso marcar \"Uso de IA\" no YouTube?",
+    "resposta": "O YouTube pede o campo quando o conteúdo parece real e foi gerado ou alterado com IA. Desenho animado não parece real, mas a voz é de IA, então seja transparente e escreva na descrição que o desenho e a voz foram feitos com IA. A skill já coloca essa linha no texto que entrega."
+   },
+   {
+    "pergunta": "Funciona no Mac?",
+    "resposta": "Eu gravei e testei no Windows, e o instalador de dois cliques é para Windows. No Mac, copie a pasta historia-escolha para a pasta .claude/skills do seu usuário."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse desenho animado foi feito inteiro no **Claude Code**: os bonecos, a cidade em 3D, a câmera, a voz e a legenda. Neste passo a passo você vê o caminho completo, do zero até o Short pronto no seu computador, com a skill que eu uso para baixar de graça."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O estilo é um boneco recortado num mundo 3D colorido contando uma **curiosidade real**. Tem canal que só posta desenhos assim, com 247 mil inscritos e Short com mais de 36 milhões de visualizações (conferi na página do canal em 18/12/2026)."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-fazer-desenho-animado-3d-com-ia-no-claude-code/boneco-do-micro-ondas.webp",
+    "largura": 720,
+    "altura": 1280,
+    "alt": "Capa do Short: boneco assustado de boné com raio, segurando uma barra de doce derretida, com a frase Nasceu de um doce derretido e a etiqueta EUA, 1945",
+    "legenda": "A capa que a skill entregou para o episódio do micro-ondas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que a skill faz"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma skill é um pacote de instruções que ensina o Claude Code a fazer uma tarefa sempre do mesmo jeito. A **historia-escolha** faz o trabalho de um estúdio inteiro:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Fatos:** pesquisa o tema e abre as fontes.",
+     "**Roteiro:** um Short de 35 a 60 segundos, com gancho no começo e uma tirada no final.",
+     "**Voz e sons:** narração grátis do Gemini e efeitos sonoros feitos em código.",
+     "**Cenas 3D:** cenários e objetos em código, com three.js e Remotion, sem gerador de vídeo.",
+     "**Conferência:** assiste o vídeo quadro por quadro procurando erro e corrige sozinha."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Você só escreve o tema."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "1. O que você precisa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Claude Code:** vem nos planos pagos do Claude ([preços](https://claude.com/pricing)).",
+     "**Node.js:** baixe no [site oficial](https://nodejs.org) a versão **LTS**, a mais estável.",
+     "**Python:** no [python.org](https://www.python.org/downloads/), no botão amarelo de download.",
+     "**ffmpeg:** não precisa caçar. Quando você rodar a skill, ela confere o que falta e mostra o comando certo para instalar.",
+     "**Chave do Gemini:** grátis, para a voz. O passo a passo está logo abaixo."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2. A chave grátis do Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na [página de preços do Gemini](https://ai.google.dev/gemini-api/docs/pricing), o modelo de voz aparece como gratuito no nível grátis. Só saiba que, no nível grátis, o Google pode usar o que você manda para melhorar os produtos dele."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Abra a [página de chaves do Gemini](https://ai.google.dev/gemini-api/docs/api-key) e clique em **Get API key**.",
+     "No AI Studio, clique em **Create API key** e copie a chave.",
+     "Na busca do Windows, procure **variáveis de ambiente** e abra a janela.",
+     "Clique em **Nova**, escreva o nome `GEMINI_API_KEY` e cole a chave no valor.",
+     "Dê **OK** e feche e abra o Claude Code de novo."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A chave é como uma senha",
+    "texto": "Nunca cole a chave no chat do Claude e nunca mostre na tela, em print ou em vídeo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3. Instale a skill"
+   },
+   {
+    "tipo": "cta",
+    "titulo": "Baixe a skill historia-escolha",
+    "texto": "Zip grátis com a skill completa, o instalador de dois cliques para Windows e o episódio de exemplo do semáforo.",
+    "textoBotao": "Baixar a skill (zip)",
+    "link": "/downloads/skill-historia-escolha.zip"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "O erro que mais trava",
+    "texto": "Não abra o INSTALAR de dentro do zip. Extraia o zip primeiro."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Clique com o botão direito em **skill-historia-escolha.zip** e escolha **Extrair tudo**.",
+     "Na pasta que abrir, dê dois cliques no **INSTALAR**.",
+     "Quando aparecer **Pronto!**, a skill já está no seu Claude Code."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4. O primeiro episódio"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Crie uma pasta só para os seus desenhos e abra o Claude Code nela. A minha se chama Meu Canal. Escreva o comando com a palavra **nova** e o tema entre aspas:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando que eu usei",
+    "linguagem": "prompt",
+    "conteudo": "/historia-escolha nova \"Por que o micro-ondas existe por causa de um doce que derreteu no bolso?\""
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Escolha uma curiosidade real com um momento engraçado ou surpreendente no meio. É isso que segura quem assiste."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Como a pasta estava vazia, a skill preparou tudo antes do episódio: instalou o motor de animação (Remotion com three.js) e fez um teste, um **cubo vermelho com sombra**. Se o cubo aparece, o 3D funciona no seu computador. Depois desenhou a ficha dos bonecos e renderizou o episódio de exemplo do semáforo. Para só preparar a pasta, sem episódio:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Só preparar a pasta",
+    "linguagem": "prompt",
+    "conteudo": "/historia-escolha iniciar"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Ela pede antes de instalar",
+    "texto": "Antes de instalar qualquer coisa, a skill mostra a lista do que falta e espera o seu ok. Leia e autorize."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5. Os fatos e o roteiro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Primeiro, os fatos. E aqui aconteceu um problema de verdade: das cinco páginas que a skill tentou abrir, três falharam. Ela ficou com duas páginas da Wikipédia, uma sobre o inventor e outra sobre o forno de micro-ondas, e onde as duas não batiam, escreveu a fala de um jeito que vale para as duas. Nenhuma diz de que era o doce, então o vídeo fala só \"barra de doce\"."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O roteiro saiu com 157 palavras, menos de um minuto. O gancho: **\"o micro-ondas da sua casa só existe porque um homem estragou o bolso da calça\"**. E a última frase volta para o bolso, fechando a piada do começo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "6. A voz, os sons e as cenas"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Voz:** a skill usa a voz **Puck** do Gemini, rápida e animada, e passa o áudio no **Whisper**, um programa que transcreve e confere se as palavras batem com o roteiro. Aqui deram 94%, e é isso que deixa a legenda certinha, palavra por palavra.",
+     "**Sons:** o estouro da pipoca, o zumbido, o ding e o splat do ovo, todos feitos em código.",
+     "**Boneco:** ganhou uma barra de doce no bolso, ovo na cara e um raio no boné.",
+     "**Cenas:** a cozinha, o laboratório, a escola, a pipoca, a chaleira e o forno gigante, escritos do zero em código. Foram 14 cenas, cada uma começando numa palavra da narração, por isso a imagem muda junto com a voz."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "7. A conferência quadro a quadro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A parte que faz a diferença. A skill monta uma folha com quadros do vídeo inteiro e olha um por um:"
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-fazer-desenho-animado-3d-com-ia-no-claude-code/folha-de-conferencia-quadro-a-quadro.webp",
+    "largura": 1400,
+    "altura": 1316,
+    "alt": "Folha com 29 quadros do episódio do semáforo, um a cada 1,5 segundo, com a palavra da legenda em cada quadro",
+    "legenda": "A folha de conferência do episódio de exemplo do semáforo, um quadro a cada 1,5 segundo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No episódio do micro-ondas, na primeira folha ela mesma achou problemas: uma cena mostrava só a parede, outra cortava o boneco na borda, as ondas cobriam o rosto dele e tinha poeira grande demais na frente da câmera. Ela corrigiu e olhou de novo. Foram **três renders** até ficar bom, e no fim ainda esfriou as sombras, que estavam quentes demais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Além do Short, ela entrega a capa e um arquivo de texto com o título, a descrição, as hashtags e os fatos com a fonte de cada um. É só copiar na hora de postar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Se der erro"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Não achou o Node ou o ffmpeg depois de instalar:** feche e abra o Claude Code de novo. Ele só enxerga programa novo depois que reabre.",
+     "**Não achou a chave do Gemini:** confira se o nome está exatamente `GEMINI_API_KEY`, tudo em maiúsculas, e reabra o Claude Code.",
+     "**Quer mudar o desenho:** peça do seu jeito, em português, por exemplo \"deixe a voz mais rápida\" ou \"a cena do ovo ficou curta\". Ela ajusta e renderiza de novo."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3 dicas para o desenho ficar bom"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Fatos que dá para conferir:** pergunte sempre de onde veio cada número.",
+     "**Uma virada:** prefira histórias com um momento em que algo dá errado ou surpreende, como o ovo explodindo na cara do colega.",
+     "**Gancho diferente** em cada episódio."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como não perder a monetização"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Li as regras oficiais do YouTube nas [políticas de monetização](https://support.google.com/youtube/answer/1311392) e na página de [uso de IA](https://support.google.com/youtube/answer/14328491), conferidas em 18/12/2026:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Original e autêntico:** se usar material de outra pessoa, precisa mudar de forma significativa. Nada de clipe de outro canal; os bonecos e as histórias têm que ser seus.",
+     "**Nada produzido em massa, genérico ou repetitivo:** desde julho de 2025 essa regra se chama conteúdo não original. Por isso a skill compara cada episódio novo com os cinco anteriores (estrutura, lugares, câmeras, gancho e final) e avisa antes de gerar a voz.",
+     "**O canal inteiro é avaliado:** os revisores olham o tema do canal, os vídeos mais vistos e os mais recentes, títulos, miniaturas, descrições e a seção Sobre. Varie título e capa e escreva uma descrição de verdade, com a fonte dos fatos.",
+     "**Uso de IA:** o campo do upload é para conteúdo que parece real. Desenho não parece, mas a voz é de IA, então escreva na descrição que o desenho e a voz foram feitos com IA."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O caminho todo"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Instale o Node.js, o Python e o ffmpeg.",
+     "Guarde a chave do Gemini.",
+     "Extraia o zip e rode o INSTALAR.",
+     "Numa pasta nova, escreva `/historia-escolha nova` com o seu tema."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Desafio para hoje: instale a skill e rode o teste do cubo vermelho. Se o cubo aparecer, o resto vai funcionar. E me conta nos comentários do vídeo qual curiosidade você quer ver virar desenho animado no canal."
+   }
+  ]
+ },
+ {
   "slug": "planilha-vira-video-de-mapa-animado-antigravity",
   "cat": "IA & Google",
   "data": "2026-12-16",
