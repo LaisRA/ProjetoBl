@@ -32,7 +32,7 @@
    },
    {
     "pergunta": "Preciso saber programar?",
-    "resposta": "Não. Você escreve o tema em português. A skill escreve o código das cenas, roda os programas e mostra o que falta instalar, pedindo o seu ok antes."
+    "resposta": "Não. Você escreve o tema em português. A skill escreve o código das cenas e roda os programas."
    },
    {
     "pergunta": "Usa gerador de vídeo por IA?",
@@ -41,10 +41,6 @@
    {
     "pergunta": "Preciso marcar \"Uso de IA\" no YouTube?",
     "resposta": "O YouTube pede o campo quando o conteúdo parece real e foi gerado ou alterado com IA. Desenho animado não parece real, mas a voz é de IA, então seja transparente e escreva na descrição que o desenho e a voz foram feitos com IA. A skill já coloca essa linha no texto que entrega."
-   },
-   {
-    "pergunta": "Funciona no Mac?",
-    "resposta": "Eu gravei e testei no Windows, e o instalador de dois cliques é para Windows. No Mac, copie a pasta historia-escolha para a pasta .claude/skills do seu usuário."
    }
   ],
   "blocos": [
@@ -54,7 +50,7 @@
    },
    {
     "tipo": "paragrafo",
-    "texto": "O estilo é um boneco recortado num mundo 3D colorido contando uma **curiosidade real**. Tem canal que só posta desenhos assim, com 247 mil inscritos e Short com mais de 36 milhões de visualizações (conferi na página do canal em 18/12/2026)."
+    "texto": "O estilo é um boneco recortado num mundo 3D colorido contando uma **curiosidade real**. Tem canal que só posta desenhos assim, com 247 mil inscritos e Short com mais de 36 milhões de visualizações."
    },
    {
     "tipo": "imagem",
@@ -98,7 +94,7 @@
      "**Claude Code:** vem nos planos pagos do Claude ([preços](https://claude.com/pricing)).",
      "**Node.js:** baixe no [site oficial](https://nodejs.org) a versão **LTS**, a mais estável.",
      "**Python:** no [python.org](https://www.python.org/downloads/), no botão amarelo de download.",
-     "**ffmpeg:** não precisa caçar. Quando você rodar a skill, ela confere o que falta e mostra o comando certo para instalar.",
+     "**ffmpeg:** programa grátis que junta a voz e as imagens ([site oficial](https://ffmpeg.org/download.html)).",
      "**Chave do Gemini:** grátis, para a voz. O passo a passo está logo abaixo."
     ]
    },
@@ -180,21 +176,16 @@
     "conteudo": "/historia-escolha iniciar"
    },
    {
-    "tipo": "dica",
-    "titulo": "Ela pede antes de instalar",
-    "texto": "Antes de instalar qualquer coisa, a skill mostra a lista do que falta e espera o seu ok. Leia e autorize."
-   },
-   {
     "tipo": "subtitulo",
     "texto": "5. Os fatos e o roteiro"
    },
    {
     "tipo": "paragrafo",
-    "texto": "Primeiro, os fatos. E aqui aconteceu um problema de verdade: das cinco páginas que a skill tentou abrir, três falharam. Ela ficou com duas páginas da Wikipédia, uma sobre o inventor e outra sobre o forno de micro-ondas, e onde as duas não batiam, escreveu a fala de um jeito que vale para as duas. Nenhuma diz de que era o doce, então o vídeo fala só \"barra de doce\"."
+    "texto": "Primeiro, os fatos. E aqui aconteceu um problema de verdade: das cinco páginas que a skill tentou abrir, três falharam. Ela ficou com duas páginas da Wikipédia, uma sobre o inventor e outra sobre o forno de micro-ondas,. Nenhuma diz de que era o doce, então o vídeo fala só \"barra de doce\"."
    },
    {
     "tipo": "paragrafo",
-    "texto": "O roteiro saiu com 157 palavras, menos de um minuto. O gancho: **\"o micro-ondas da sua casa só existe porque um homem estragou o bolso da calça\"**. E a última frase volta para o bolso, fechando a piada do começo."
+    "texto": "O roteiro saiu com 157 palavras, menos de um minuto de narração."
    },
    {
     "tipo": "subtitulo",
@@ -206,8 +197,8 @@
     "itens": [
      "**Voz:** a skill usa a voz **Puck** do Gemini, rápida e animada, e passa o áudio no **Whisper**, um programa que transcreve e confere se as palavras batem com o roteiro. Aqui deram 94%, e é isso que deixa a legenda certinha, palavra por palavra.",
      "**Sons:** o estouro da pipoca, o zumbido, o ding e o splat do ovo, todos feitos em código.",
-     "**Boneco:** ganhou uma barra de doce no bolso, ovo na cara e um raio no boné.",
-     "**Cenas:** a cozinha, o laboratório, a escola, a pipoca, a chaleira e o forno gigante, escritos do zero em código. Foram 14 cenas, cada uma começando numa palavra da narração, por isso a imagem muda junto com a voz."
+     "**Boneco:** ganhou uma barra de doce derretida e um raio no boné.",
+     "**Cenas:** 14 cenas escritas do zero em código, cada uma começando numa palavra da narração, por isso a imagem muda junto com a voz."
     ]
    },
    {
@@ -232,7 +223,7 @@
    },
    {
     "tipo": "paragrafo",
-    "texto": "Além do Short, ela entrega a capa e um arquivo de texto com o título, a descrição, as hashtags e os fatos com a fonte de cada um. É só copiar na hora de postar."
+    "texto": "Além do Short, ela entrega a capa e um arquivo de texto com o título e a descrição. É só copiar na hora de postar."
    },
    {
     "tipo": "subtitulo",
