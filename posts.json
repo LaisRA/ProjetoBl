@@ -1,5 +1,198 @@
 [
  {
+  "slug": "gemini-helium-x-hydrogen-teste-app-antigravity",
+  "cat": "IA & Google",
+  "data": "2026-12-19",
+  "min": 8,
+  "titulo": "Gemini Helium x Hydrogen: testei os dois criando o mesmo app no Antigravity",
+  "tituloSeo": "Gemini Helium x Hydrogen: teste criando o mesmo app",
+  "descricaoSeo": "Testei o Gemini Helium, lançado em 18/12/2026, contra o Hydrogen com o mesmo pedido no Antigravity: tempo, limite gasto, placar, preço e o pedido para copiar.",
+  "resumo": "No dia do lançamento, coloquei o Gemini Helium contra o Gemini Hydrogen com o mesmo pedido: um app de encomendas para uma doceria, feito no Antigravity. Tempo, quanto cada rodada gastou do limite, o que cada app trouxe, o placar e qual eu escolho, mais o Helium no app do Gemini.",
+  "tituloVideo": "Gemini Helium x Hydrogen: testei os dois criando o mesmo app",
+  "palavras": [
+   "gemini helium",
+   "gemini helium x hydrogen",
+   "gemini helium antigravity",
+   "modelo novo do google",
+   "gemini helium preço api",
+   "thinking effort antigravity",
+   "gemini helium grátis",
+   "criar app com ia"
+  ],
+  "respostaCurta": "No meu teste, o **Hydrogen** terminou o app em uns **4 minutos** e gastou **1%** do limite de 5 horas, mas veio sem botão de editar. O **Helium no High** levou uns **7 minutos** e gastou **3%**, só que **testou o próprio app sozinho**, consertou um botão e conferiu a tela do celular. Para criar app, eu fico com o **Helium no High**; com o limite no fim, o **Medium** é o meio-termo.",
+  "faq": [
+   {
+    "pergunta": "Precisa pagar para usar o Gemini Helium?",
+    "resposta": "No app do Gemini, quem usa de graça recebe o Helium pelo modo automático, quando o próprio Gemini acha que ele é o modelo certo. No AI Studio existe o nível grátis. No Antigravity eu testei na assinatura Google AI Pro."
+   },
+   {
+    "pergunta": "Onde vejo quanto sobrou do meu limite no Antigravity?",
+    "resposta": "No seletor de modelos, em View Usage. Ali aparecem o limite da semana, o de cinco horas e quanto falta para cada um recomeçar."
+   },
+   {
+    "pergunta": "Onde o app criado fica salvo?",
+    "resposta": "O arquivo fica na pasta do projeto, que aparece embaixo da caixa de mensagem. As encomendas que você digita ficam guardadas no navegador, separadas por endereço: o que você salva no endereço do teste não aparece quando abre o arquivo direto."
+   },
+   {
+    "pergunta": "Quanto custa o Gemini Helium na API?",
+    "resposta": "Pela documentação do AI Studio, conferida em 19/12/2026, US$ 1,50 por milhão de tokens de entrada e US$ 7,50 por milhão de saída. No nível grátis do AI Studio, o Google pode usar as suas mensagens para melhorar os produtos dele."
+   },
+   {
+    "pergunta": "Por que o nome do Hydrogen mudou?",
+    "resposta": "No meio da tarde do lançamento, o Antigravity tirou o número 4 dos nomes: agora aparecem Gemini Neon, Gemini Carbon e Gemini Hydrogen. Se o seu ainda mostra o número, é o mesmo modelo."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Seu app feito por IA vem pela metade? No dia em que o Google lançou o **Gemini Helium**, 18/12/2026, eu coloquei ele contra o **Gemini Hydrogen**, o modelo que ele veio substituir, com o mesmo pedido e no mesmo programa, o **Antigravity**. Cronometrei cada rodada e anotei quanto ela gastou do meu limite."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Sobre o teste",
+    "texto": "Gravei numa conta **Google AI Pro**. A Doceria da Ana, as clientes e os valores são inventados. Os tempos são aproximados e de um teste só, então o seu pode variar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o Gemini Helium e onde ele está"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No [anúncio oficial do Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), o Helium é o modelo novo feito para velocidade, baixo custo e tarefas em grande volume. Ele está chegando ao app do Gemini, ao Google AI Studio, ao Antigravity, ao Gemini das contas de empresa e ao Modo IA da busca, que nesse caso é para quem assina o Google AI Pro ou o Ultra."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem usa o Gemini de graça também recebe, pelo modo automático: o próprio Gemini escolhe o Helium quando acha que ele é o modelo certo para o pedido."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O Helium no app do Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Gemini, clique no seletor dentro da caixa de mensagem, onde está escrito **Auto**. O Helium aparece com o nome **Ajuda no dia a dia** e a etiqueta Novo. Abaixo vêm o Neon, para análise mais profunda, e o Carbon, para programação e tarefas complexas."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido que eu usei no app do Gemini",
+    "linguagem": "prompt",
+    "conteudo": "Tenho uma doceria pequena. Monte um cardápio de Natal com 5 bolos, com preço sugerido para cada um, e escreva uma mensagem curta e simpática para eu mandar no WhatsApp das clientes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A resposta ficou pronta em poucos segundos, com tabela, faixa de preço e a mensagem com espaço para o nome da cliente. Mas o primeiro bolo veio com dois nomes, e a descrição não combinava com nenhum deles. Rápido é ótimo, mas leia antes de mandar para as clientes."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "No Antigravity: o que é Thinking effort"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao lado do seletor de modelos fica o **Thinking effort**, o esforço de raciocínio, com quatro níveis: Low, Medium, High e Extra High. Quanto mais alto, mais tempo e mais limite ele gasta pensando, mas acerta mais em problema difícil. O Helium vem marcado no High e o Hydrogen, no Medium."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Antes de começar:** abra **View Usage** no seletor de modelos para ver quanto sobrou do limite da semana e do de 5 horas.",
+     "**Uma pasta para cada rodada:** em **New Project**, clique em **Add Folder**, escolha uma pasta vazia e clique em **Next**. Assim um teste não mistura com o outro, nem com os seus arquivos."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido que eu usei no Antigravity (o mesmo nas 3 rodadas)",
+    "linguagem": "prompt",
+    "conteudo": "Crie um app de uma página só (HTML, CSS e JavaScript) para a Doceria da Ana anotar encomendas de bolo. Quero: cadastrar cliente, sabor, data de entrega e valor; ver as encomendas da semana em cartões, da mais próxima para a mais distante; marcar como entregue; mostrar o total do mês; e guardar tudo no navegador. Tudo em português, visual bonito e fácil de usar no celular. No fim, abra o app no navegador para eu ver."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Rodada 1: Helium no High"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele olhou a pasta, montou uma lista de quatro tarefas e abriu o app no navegador do próprio Antigravity. Aí, sem eu pedir, cadastrou uma encomenda de teste, conferiu se o total do mês subia, recarregou a página para ver se os dados continuavam salvos e achou um problema: no computador, o texto do botão **Marcar como entregue** quebrava em duas linhas. Ele consertou, conferiu no tamanho de celular e de computador e apagou o pedido de teste."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ficou pronto em uns **7 minutos**, com botões de editar e de excluir, opção de desfazer, setas para trocar de mês e quatro encomendas de exemplo. Gastou **3%** do limite de 5 horas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Rodada 2: Hydrogen no Medium"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Bem mais rápido: uns **4 minutos** e só **1%** do limite de 5 horas. Separou o app em três arquivos e também testou no navegador. Ficou bonito, mas mais simples: tem marcar como entregue, com desfazer, e excluir, só que **não tem botão de editar**. Se a cliente trocar o sabor, você apaga e cadastra de novo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Rodada 3: Helium no Medium, para comparar de igual para igual"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Comparar o Helium pensando mais com o Hydrogen pensando menos não seria justo, então rodei o Helium no Medium. Ele começou respondendo em inglês e depois voltou para o português. E veio o erro mais interessante: o app da rodada 1 ainda estava rodando na mesma porta (o endereço do app dentro do computador), e o navegador abriu o app velho. O Helium percebeu, trocou de porta e conferiu a versão certa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Levou uns **6 minutos e meio** e gastou **2%** do limite. O app saiu pensado primeiro para o celular: as encomendas da semana aparecem logo no topo e o formulário sobe de baixo, como um painel."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O placar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Tempo:** Hydrogen, uns 4 minutos; Helium no Medium, 6 e meio; Helium no High, 7.",
+     "**Limite de 5 horas:** 1%, 2% e 3%.",
+     "**Botão de editar:** só o Helium no High.",
+     "**Setas para trocar de mês:** os dois Helium.",
+     "**Celular:** os dois Helium mostram as encomendas primeiro; o Hydrogen começa pelo formulário.",
+     "**Teste antes de entregar:** os três testaram o próprio app."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que o Google promete e o preço na API"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O anúncio diz que, no nível padrão, o Helium empata com a nota mais alta do Hydrogen usando **mais de 40% menos tokens de saída** (token é um pedacinho de texto que a IA gera), e que em programação o custo estimado cai de 20% a 30%. Esses números são de testes internos do próprio Google. No meu teste, de um pedido só, o Hydrogen terminou antes: o Helium demorou mais porque fez mais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pela [documentação do AI Studio](https://aistudio.google.com/docs/whats-new-gemini-helium), conferida em 19/12/2026, o preço na API é de **US$ 1,50 por milhão de tokens de entrada e US$ 7,50 por milhão de saída**. Pela API existe ainda o nível de raciocínio **minimal**, para respostas na hora, como um chat simples. No nível grátis do AI Studio, o Google pode usar as suas mensagens para melhorar os produtos dele."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Qual modelo escolher"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Carbon:** o mais difícil, como arquitetura, caça a erros e segurança.",
+     "**Neon:** programação de ponta e trabalho de conhecimento.",
+     "**Helium:** o que pede velocidade e muito volume, inclusive programação do dia a dia."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Eu fiquei assim: para pergunta do dia a dia, como o cardápio, o Helium no app do Gemini resolve rápido. Para criar app no Antigravity, fico com o **Helium no High**: demora uns minutos a mais, mas devolve uma coisa que eu não preciso consertar. Com o limite no fim, o Medium é o meio-termo."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A dica para testar hoje",
+    "texto": "No fim do seu pedido, escreva **teste no tamanho de celular antes de me entregar**. O Helium no High fez isso sozinho, mas qualquer modelo entende esse pedido, e ele evita surpresa quando a cliente abre no telefone."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E no seu caso, o que pesa mais: a resposta chegar rápido ou o app vir pronto, sem conserto?"
+   }
+  ]
+ },
+ {
   "slug": "como-usar-notion-2027-do-zero-novidades-ia",
   "cat": "IA & Google",
   "data": "2026-12-17",
