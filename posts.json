@@ -1,5 +1,235 @@
 [
  {
+  "slug": "como-usar-notion-2027-do-zero-novidades-ia",
+  "cat": "IA & Google",
+  "data": "2026-12-17",
+  "min": 9,
+  "titulo": "Como usar o Notion em 2027 do zero: Central minimalista pronta para a IA e as novidades do ano",
+  "tituloSeo": "Como usar o Notion em 2027 do zero (guia + novidades de IA)",
+  "descricaoSeo": "Monte do zero no Notion grátis uma Central 2027 minimalista, com uma só tabela de tarefas, contexto para a IA, prompt pronto e o que mudou nos planos.",
+  "resumo": "Em vez de um modelo gigante que você abandona em fevereiro, uma página só: três prioridades, caixa de entrada, contexto para a IA e uma tabela de tarefas. Com o prompt pronto para copiar, as novidades do Notion conferidas no site oficial e a comparação dos planos.",
+  "tituloVideo": "Como Usar o Notion em 2027 do Zero (Guia + Novidades de IA)",
+  "palavras": [
+   "como usar o notion",
+   "notion 2027",
+   "notion do zero",
+   "tutorial notion português",
+   "notion ai",
+   "agentes de ia notion",
+   "planner notion 2027",
+   "notion grátis ou pago"
+  ],
+  "respostaCurta": "Para usar o Notion em 2027 sem abandonar em fevereiro, crie **uma página só**, a **Central 2027**: no topo, **3 prioridades do trimestre** e uma **caixa de entrada**; embaixo, uma lista alternante com **4 linhas de contexto sobre você** para a IA e **uma única tabela de tarefas** com 6 colunas. Tudo isso funciona no **plano grátis**; a IA completa e os agentes ficam no plano Business.",
+  "faq": [
+   {
+    "pergunta": "Dá para fazer tudo no plano grátis do Notion?",
+    "resposta": "A Central, as listas alternantes, a tabela e as visualizações em quadro funcionam no grátis. A IA do Notion no grátis é só um teste limitado. Você pode copiar a Central e colar no Gemini ou no ChatGPT com o prompt deste post."
+   },
+   {
+    "pergunta": "Qual plano do Notion tem os agentes de IA?",
+    "resposta": "Pela página oficial de preços, conferida em 17/12/2026, o Notion Agent e os Custom Agents aparecem no Business, a partir de US$ 20 por pessoa por mês, e no Enterprise. No Grátis e no Plus a IA aparece como teste limitado. Preços mudam, então confira antes de assinar."
+   },
+   {
+    "pergunta": "Por que uma página só em vez de um modelo pronto?",
+    "resposta": "Porque o modelo cheio de páginas dá mais trabalho para atualizar do que as próprias tarefas. Com uma página e uma tabela, tudo fica num lugar só, e a IA também lê tudo de uma vez."
+   },
+   {
+    "pergunta": "O que é o Contexto Pessoal para a IA?",
+    "resposta": "São quatro linhas sobre você: o que faz, o objetivo do ano, o tom que prefere e suas regras. Quando a IA lê essas linhas antes de responder, ela acerta mais o plano para a sua rotina."
+   },
+   {
+    "pergunta": "O modo apresentação e o painel estão no grátis?",
+    "resposta": "Não. Pela ajuda oficial do Notion, o modo apresentação é dos planos Plus, Business e Enterprise, e a visualização de painel (Dashboard) é do Business e do Enterprise."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Você já baixou um modelo de Notion cheio de capas bonitas e dezenas de páginas, usou por três dias em janeiro e abandonou porque atualizar dava mais trabalho do que fazer as tarefas? Neste guia do zero você monta o contrário: uma **Central 2027** de uma página só, no **plano grátis**, já organizada para a IA do Notion ler e ajudar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O exemplo do vídeo é a Renata, uma pessoa inventada, com rotina de trabalho, finanças, estudos e vida pessoal na mesma Central."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que vai ter na Central 2027"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**1 página principal** chamada Central 2027, em largura total.",
+     "**2 colunas no topo:** 3 Prioridades do Trimestre e Captura Rápida (a caixa de entrada).",
+     "**2 listas alternantes:** Contexto Pessoal para a IA e Revisão Semanal de 15 minutos.",
+     "**1 só tabela de tarefas** (Plano de Ação 2027), com 6 colunas."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "1. Crie a página e deixe em largura total"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Crie sua conta grátis em notion.com e confira se o idioma está em **Português (Brasil)** nas configurações.",
+     "Na barra lateral, clique em **+** para criar uma página e dê o nome **Central 2027**.",
+     "Nos **três pontinhos** do canto de cima, ative **Largura total**."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Página e bloco, sem complicar",
+    "texto": "No Notion, tudo é bloco: cada linha de texto, cada lista e cada tabela. Digite **/** em uma linha vazia para ver os blocos que dá para criar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2. Duas colunas no topo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Escreva o título **3 Prioridades do Trimestre** e, embaixo, três itens de lista. Do lado, escreva **Captura Rápida**: é onde você joga qualquer ideia ou pedido na hora, sem pensar onde guardar. Para pôr um bloco ao lado do outro, segure a alça **⋮⋮** à esquerda do bloco e arraste até a borda direita do outro, até aparecer a linha azul vertical."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3. As listas alternantes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma lista alternante esconde o conteúdo debaixo de uma setinha, e a página fica limpa. Digite **/alternante** (ou /toggle) e crie duas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Revisão Semanal (15 min):** o que você confere toda semana, por exemplo esvaziar a Captura Rápida, mover tarefas e escolher as 3 da semana.",
+     "**Contexto Pessoal para a IA:** quatro linhas sobre você, preenchidas uma vez só."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Contexto Pessoal para a IA (preencha com os seus dados)",
+    "linguagem": "texto",
+    "conteudo": "- Quem sou eu / Área de atuação: [Ex.: Profissional autônoma, criadora de conteúdo, analista...]\n- Objetivo principal em 2027: [Ex.: Ganhar 5h livres por semana e manter rotina constante]\n- Tom de voz preferido: Direto ao ponto, acolhedor, sem jargões técnicos, em português do Brasil\n- Regras de ouro: Sempre propor no máximo 3 prioridades por dia e evitar planos complexos demais"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Por que isso ajuda a IA",
+    "texto": "A IA não sabe quem você é. Com essas quatro linhas na mesma página das tarefas, ela já começa sabendo o seu objetivo e o tamanho de plano que cabe na sua rotina."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4. A tabela Plano de Ação 2027"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Digite **/tabela** e escolha a opção de base de dados na página (inline). Dê o nome **Plano de Ação 2027** e crie estas colunas:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Tarefa:** o nome da tarefa (é a primeira coluna, já vem pronta).",
+     "**Status:** tipo Status, com A fazer, Em andamento e Concluído.",
+     "**Área:** tipo Selecionar, com Trabalho, Finanças, Estudos e Pessoal.",
+     "**Trimestre:** tipo Selecionar, com T1, T2, T3 e T4.",
+     "**Prioridade:** tipo Selecionar, com Alta, Média e Baixa.",
+     "**Delegar para IA:** tipo Caixa de seleção, para marcar o que a IA pode adiantar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois, em **+** ao lado do nome da visualização, crie um **Quadro** agrupado por Status para ver as tarefas em colunas (o famoso Kanban). Use **Filtro** para ver só uma Área ou só o trimestre atual. É a mesma tabela, vista de jeitos diferentes, sem duplicar nada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5. O prompt pronto para planejar a semana"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Use no **Notion AI** com a Central aberta. No plano grátis a IA do Notion é só um teste, então você também pode copiar a página e colar no Gemini ou no ChatGPT junto com o pedido:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Planejamento semanal na Central 2027",
+    "linguagem": "prompt",
+    "conteudo": "Leia meu bloco \"Contexto Pessoal para a IA\" e minha tabela \"Plano de Ação 2027\".\n1. Identifique quais tarefas estão atrasadas ou sem prioridade clara.\n2. Sugira um plano enxuto para os próximos 7 dias com no máximo 3 ações principais por dia.\n3. Me avise se alguma meta do trimestre estiver sem nenhuma tarefa ligada a ela.\nResponda em formato de checklist curto e direto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Leia a resposta antes de mover qualquer tarefa: a IA sugere, quem decide é você."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que mudou no Notion em 2026 e o que esperar de 2027"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Conferi no site oficial do Notion, nas páginas de novidades e de ajuda, em 17/12/2026:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Custom Agents:** agentes de IA que você monta para fazer tarefas de vários passos no seu espaço, inclusive chamando outros agentes.",
+     "**Auto:** um seletor de modelos que escolhe sozinho o modelo de IA para cada tarefa. Também dá para ligar uma assinatura do ChatGPT ao seu agente pessoal.",
+     "**Visualização Dashboard:** junta tabelas, quadros, calendários e gráficos de uma base numa tela só. Fica nos planos Business e Enterprise.",
+     "**Modo apresentação:** transforma uma página em slides, separados pelos divisores (digite ---). Fica nos planos Plus, Business e Enterprise.",
+     "**Permissões por coluna e MCP:** dá para escolher quem vê ou edita cada coluna de uma base, e conectar agentes de fora ao Notion pelo MCP."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Grátis, Plus ou Business?"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Grátis:** US$ 0. Upload de até 5 MB por arquivo, histórico de 7 dias e IA só em teste limitado. Dá conta da Central 2027.",
+     "**Plus:** a partir de US$ 10 por pessoa por mês. Upload de até 5 GB, histórico de 30 dias e modo apresentação. A IA continua em teste limitado.",
+     "**Business:** a partir de US$ 20 por pessoa por mês. Histórico de 90 dias, Notion Agent, Custom Agents e créditos mensais de IA.",
+     "**Enterprise:** preço sob consulta, com IA e agentes e controles para empresas."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Preços da [página oficial de preços do Notion](https://www.notion.com/pricing) em 17/12/2026, que diz que o plano anual sai até 20% mais barato. Preços e limites mudam, então confira antes de assinar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2 armadilhas que fazem abandonar o Notion"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Modelo gigante:** se atualizar o sistema dá mais trabalho do que a tarefa, você para de usar. Uma página e uma tabela bastam.",
+     "**Uma página para cada coisa:** tarefas espalhadas em 20 páginas somem. Tudo na mesma tabela, separado pela coluna Área."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Sua tarefa de 10 minutos"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Crie a página **Central 2027** em largura total.",
+     "Anote suas **3 prioridades do primeiro trimestre**.",
+     "Preencha as **4 linhas** do Contexto Pessoal.",
+     "Cadastre **5 tarefas reais** na tabela Plano de Ação 2027 e rode o prompt."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Se você quer modelos prontos para começar, veja os [modelos grátis de Notion aqui no blog](/planilhas-e-modelos-gratis/)."
+   }
+  ]
+ },
+ {
   "slug": "como-fazer-desenho-animado-3d-com-ia-no-claude-code",
   "cat": "IA & Google",
   "data": "2026-12-18",
