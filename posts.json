@@ -190,7 +190,8 @@
     "tipo": "paragrafo",
     "texto": "E no seu caso, o que pesa mais: a resposta chegar rápido ou o app vir pronto, sem conserto?"
    }
-  ]
+  ],
+  "youtubeId": "fEJKGC4czgM"
  },
  {
   "slug": "como-usar-notion-2027-do-zero-novidades-ia",
@@ -420,7 +421,9 @@
     "tipo": "paragrafo",
     "texto": "Se você quer modelos prontos para começar, veja os [modelos grátis de Notion aqui no blog](/planilhas-e-modelos-gratis/)."
    }
-  ]
+  ],
+  "youtubeId": "15XfhBU3RbY",
+  "dataVideo": "2026-12-20"
  },
  {
   "slug": "como-fazer-desenho-animado-3d-com-ia-no-claude-code",
@@ -710,7 +713,8 @@
     "tipo": "paragrafo",
     "texto": "Desafio para hoje: instale a skill e rode o teste do cubo vermelho. Se o cubo aparecer, o resto vai funcionar. E me conta nos comentários do vídeo qual curiosidade você quer ver virar desenho animado no canal."
    }
-  ]
+  ],
+  "youtubeId": "z17lefCqncU"
  },
  {
   "slug": "planilha-vira-video-de-mapa-animado-antigravity",
@@ -1250,7 +1254,9 @@
     "tipo": "paragrafo",
     "texto": "Preços conferidos na página do AppSheet em 16/12/2026. Tarefa de hoje: pegue a sua planilha de clientes, renomeie a aba e publique o app só para você. Qual outra planilha você transformaria em app?"
    }
-  ]
+  ],
+  "youtubeId": "OUq7QtoU388",
+  "dataVideo": "2026-12-20"
  },
  {
   "slug": "fechamento-do-mes-com-ia-gemini-planilhas-docs-slides",
@@ -1878,7 +1884,8 @@
     "texto": "Anote dez gastos seus com data, tipo e valor, formate como tabela, use a SOMA e depois a SOMASE para um tipo só. Leva uns quinze minutos, e aí você entende de verdade. Me conte nos comentários do vídeo qual conta da sua vida você ainda faz na calculadora."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "2Gu_HsR5Q54"
  },
  {
   "slug": "claude-duet-como-usar-tutorial-completo",
@@ -4385,7 +4392,8 @@
     "texto": "Qual foi o primeiro pedido que você fez para o Gemini? Me conta nos comentários do vídeo. Se ficou alguma dúvida, pergunta lá também."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "Lt35s3i0TtU"
  },
  {
   "slug": "tarefas-no-gemini-agente-de-ia-gratis-como-usar",
