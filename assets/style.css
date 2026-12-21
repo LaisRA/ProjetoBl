@@ -369,3 +369,19 @@ img{max-width:100%;height:auto}
 .trilha-bloco li a{color:var(--tinta)}
 .trilha-bloco li a:hover{color:var(--vinho)}
 .trilha-links{margin:0;font-weight:600;font-size:14px}
+
+/* Botões grandes: Modelos de planilhas e Modelos do Notion */
+.faixa-atalhos{padding-top:40px}
+.faixa-atalhos .eyebrow{text-align:center;margin-bottom:14px}
+.cab-pagina .atalhos-modelos{margin-top:28px}
+.atalhos-modelos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.atalho-modelo{display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:var(--raio);background:var(--bruma);border:1px solid transparent;color:var(--tinta);transition:border-color .15s ease,transform .15s ease,box-shadow .15s ease}
+.atalho-modelo:hover{text-decoration:none;border-color:var(--vinho);transform:translateY(-2px);box-shadow:0 10px 22px rgba(209,42,71,.12)}
+.atalho-notion{background:var(--cartao);border-color:var(--borda)}
+.atalho-icone{flex:0 0 auto}
+.icone-n{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--tinta);color:var(--papel);font-family:Georgia,serif;font-weight:700;font-size:26px;line-height:1}
+.atalho-txt{display:flex;flex-direction:column;gap:2px;flex:1;text-align:left}
+.atalho-txt h2,.atalho-txt h3{margin:0;font-size:20px;line-height:1.2;font-weight:800;letter-spacing:-.01em}
+.atalho-txt small{font-size:14px;color:var(--texto2)}
+.atalho-seta{font-size:22px;color:var(--vinho);font-weight:700}
+.ancora-modelos{scroll-margin-top:80px}

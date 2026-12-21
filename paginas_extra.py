@@ -290,7 +290,8 @@ def _pagina_planilha(p, pagina):
 # ---------------- Página "Planilhas e modelos grátis" e cards que levam para ela
 HUB_URL = "/planilhas-e-modelos-gratis/"
 # Modelos para o Notion: o link é a página publicada no Notion (com "Duplicar como modelo" ligado).
-# Um modelo sem link não aparece no site.
+# Um modelo sem link não aparece no site. Para um modelo novo, copie um item abaixo e troque
+# nome, icone, resumo e link: a contagem, os botões e as páginas se atualizam sozinhos.
 MODELOS = [
     {"nome": "Planner semanal com hábitos", "icone": "🗓️",
      "resumo": "Foco da semana, tarefas por dia num quadro, controle de hábitos e revisão da semana.",
@@ -328,6 +329,33 @@ def _card_planilha(p, tag="h3"):
 </a>"""
 
 
+def atalhos_modelos(tag="h2", base=HUB_URL):
+    """Dois botões grandes: Modelos de planilhas e Modelos do Notion (Home e página de grátis)."""
+    notion = ""
+    if MODELOS:
+        notion = f"""<a class="atalho-modelo atalho-notion" href="{base}#notion">
+<span class="atalho-icone icone-n" aria-hidden="true">N</span>
+<span class="atalho-txt"><{tag}>Modelos do Notion</{tag}><small>{len(MODELOS)} modelos grátis para duplicar no seu Notion</small></span>
+<span class="atalho-seta" aria-hidden="true">→</span>
+</a>"""
+    return f"""<nav class="atalhos-modelos" aria-label="Modelos grátis">
+<a class="atalho-modelo" href="{base}#planilhas">
+<span class="atalho-icone mini-gratis-icone" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="atalho-txt"><{tag}>Modelos de planilhas</{tag}><small>{len(PLANILHAS)} planilhas grátis para Excel e Google Planilhas</small></span>
+<span class="atalho-seta" aria-hidden="true">→</span>
+</a>
+{notion}
+</nav>"""
+
+
+def secao_atalhos_home():
+    """Faixa logo abaixo da abertura da Home, para quem entra ver os modelos grátis."""
+    return f"""<section class="container faixa-atalhos">
+<p class="eyebrow">Grátis para baixar e duplicar</p>
+{atalhos_modelos(tag="h2")}
+</section>"""
+
+
 def cartao_hub(tag="h2"):
     """Card grande que leva para a página de planilhas e modelos grátis (Comece aqui)."""
     nomes = ", ".join(p["nome"].split(" para ")[0].lower() for p in PLANILHAS[:-1]) + " e " + PLANILHAS[-1]["nome"].split(" para ")[0].lower()
@@ -343,7 +371,7 @@ def cartao_hub(tag="h2"):
 
 def secao_gratis_home():
     """Seção da página inicial com 3 cards pequenos."""
-    cards = "".join(_card_planilha(p) for p in PLANILHAS[:3])
+    cards = "".join(_card_planilha(p) for p in PLANILHAS[:3]) + "".join(_card_modelo(m) for m in MODELOS[:3])
     return f"""<section class="secao container revela">
 <div class="cab-secao">
 <div><p class="eyebrow">Grátis para baixar</p><h2>Planilhas e modelos <span class="serif">grátis</span></h2></div>
@@ -376,7 +404,7 @@ def hub(pagina, site):
     cards = "".join(_card_planilha(p) for p in PLANILHAS)
     modelos = ""
     if MODELOS:
-        modelos = f"""<div class="cab-secao"><div><p class="eyebrow">Modelos</p><h2>{len(MODELOS)} modelos para o Notion</h2></div></div>
+        modelos = f"""<div class="cab-secao"><div><p class="eyebrow">Notion</p><h2>Modelos do Notion: {len(MODELOS)} para duplicar grátis</h2></div></div>
 <p class="nota-notion">Clique no modelo e depois em <b>Duplicar</b>, no canto de cima. A cópia vai para o seu Notion. Precisa de uma conta grátis no Notion.</p>
 <div class="posts">
 {"".join(_card_modelo(m) for m in MODELOS)}
@@ -388,15 +416,16 @@ def hub(pagina, site):
 <p class="eyebrow">Grátis para baixar</p>
 <h1>Planilhas e modelos <span class="serif">grátis</span></h1>
 <p>Planilhas prontas para organizar as finanças e o seu negócio. Baixe sem cadastro e use no Google Planilhas ou no Excel. Cada uma vem com uma aba que explica como usar.{" Tem também modelos para duplicar no Notion." if MODELOS else ""}</p>
+{atalhos_modelos(tag="h2", base="")}
 </div>
 </section>
-<section class="secao container">
-<div class="cab-secao"><div><p class="eyebrow">Planilhas</p><h2>{len(PLANILHAS)} planilhas para baixar</h2></div></div>
+<section class="secao container ancora-modelos" id="planilhas">
+<div class="cab-secao"><div><p class="eyebrow">Planilhas</p><h2>Modelos de planilhas: {len(PLANILHAS)} para baixar</h2></div></div>
 <div class="posts">
 {cards}
 </div>
 </section>
-<section class="secao container" style="padding-top:0">
+<section class="secao container ancora-modelos" id="notion">
 {modelos}
 <div class="acoes" style="justify-content:center;margin-top:{'36px' if MODELOS else '0'}">
 <a class="btn btn-secundario" href="/comece-aqui/">Aprender planilhas do zero</a>

@@ -326,6 +326,8 @@ def home(posts):
 </div>
 </section>
 
+{paginas_extra.secao_atalhos_home()}
+
 <section class="secao container revela" id="sobre">
 <div class="sobre-bloco">
 {lado_visual()}
