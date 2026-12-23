@@ -1,5 +1,251 @@
 [
  {
+  "slug": "google-vids-como-usar-do-zero-tutorial-completo",
+  "cat": "IA & Google",
+  "data": "2026-12-23",
+  "min": 9,
+  "titulo": "Google Vids: como usar do zero, com IA, avatar e narração em português",
+  "tituloSeo": "Google Vids: como usar do zero (tutorial completo)",
+  "descricaoSeo": "Google Vids do zero: cena, modelo, documento para vídeo, vozes em português, avatar, clipe e música com IA. O que é grátis e o que é do AI Pro.",
+  "resumo": "Fiz um vídeo institucional de uma empresa inventada, a Sol Forte Energia Solar, inteiro no Google Vids, sem câmera e sem a minha voz. Aqui está o passo a passo, os pedidos que eu usei, o que é grátis e o que é do Google AI Pro, e os três erros reais da gravação com o conserto de cada um.",
+  "tituloVideo": "Google Vids: Como Usar do Zero (Tutorial Completo com IA, Avatar e Narração)",
+  "palavras": [
+   "google vids",
+   "como usar google vids",
+   "google vids tutorial",
+   "google vids grátis",
+   "google vids português",
+   "google vids avatar",
+   "google vids narração",
+   "vozes google vids",
+   "documentos para vídeo",
+   "vídeo institucional com ia"
+  ],
+  "respostaCurta": "O **Google Vids** abre de graça em **vids.new**, no navegador do computador. No grátis você tem o editor, os modelos, a gravação, a legenda e a exportação, e a IA funciona por **50 créditos por mês**. No **Google AI Pro** a narração fica ilimitada e você ganha **25 avatares**, **500 segundos de clipes com IA** e música feita por IA por mês.",
+  "faq": [
+   {
+    "pergunta": "O Google Vids é grátis?",
+    "resposta": "O editor é grátis para qualquer conta Google pessoal. A página de ajuda do Google diz que a conta pessoal recebe 50 créditos de IA por mês: cada narração com IA gasta 1. Avatar e clipe com IA são poucos por mês no grátis. Os limites voltam no dia 1 de cada mês."
+   },
+   {
+    "pergunta": "Tem voz com sotaque do Brasil?",
+    "resposta": "Sim. No dia da gravação, o filtro Português mostrou 38 vozes: 4 do Brasil (Lix, Mata, Riko e Wesi), 4 de Portugal e 30 multilíngues. O filtro de região tem Brasileiro e Peninsular."
+   },
+   {
+    "pergunta": "Funciona no celular ou no Safari?",
+    "resposta": "Use no computador, no Chrome, Firefox ou Edge. No Safari o Vids só reproduz, não edita."
+   },
+   {
+    "pergunta": "Quanto custa o Google AI Pro?",
+    "resposta": "No dia da gravação, 20/12/2026, R$ 96,99 por mês no Brasil. Confira o valor atual na página de assinatura do Google antes de assinar."
+   },
+   {
+    "pergunta": "Exportar para o YouTube publica o vídeo?",
+    "resposta": "Não. O vídeo sobe na hora, sem perguntar nada, mas como privado: só você vê, e dá para revisar antes de publicar."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer fazer vídeo de empresa sem câmera e sem editor pago? Eu fiz um vídeo institucional para a **Sol Forte Energia Solar**, uma empresa que eu inventei, inteiro no **Google Vids**: apresentadora, narração em português, cena feita por IA e música. Sem ligar a câmera e sem gravar a minha voz."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Sobre o teste",
+    "texto": "Gravei numa conta **Google AI Pro** em 20/12/2026. A Sol Forte e os dados são inventados. Limites e preços podem mudar: confira na [página de ajuda do Google](https://support.google.com/docs/answer/15609411)."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o Google Vids e onde abrir"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Vids é um app do Google, da família do Docs e das Planilhas, só que para vídeo. O vídeo fica salvo no seu Drive, dá para compartilhar e editar junto com outra pessoa, e cada vídeo pode ter até 30 minutos. Para abrir, digite **vids.new** na barra do navegador. Use no computador, no Chrome, Firefox ou Edge: no Safari ele só reproduz."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Grátis ou Google AI Pro: o que muda"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Grátis:** editor, cenas, textos, banco de imagens e vídeos, modelos, gravação, legenda e exportação. A IA funciona por 50 créditos por mês: uma narração com IA gasta 1. Avatar e clipe com IA são poucos por mês.",
+     "**Google AI Pro (R$ 96,99 por mês no dia da gravação):** narração ilimitada, 25 avatares, 500 segundos de clipes com IA, 30 imagens e música feita por IA por mês.",
+     "**Limites:** voltam no dia 1 de cada mês."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Conhecendo a tela"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A primeira janela pergunta o formato: **paisagem** (YouTube), **retrato** (Reels e Shorts) ou **quadrado** (feed). Em cima ficam os cartões de IA: Criar vídeos com IA, Editar vídeos, Avatar de IA, Documentos para vídeo e Slides para vídeo. Embaixo: Gravar, Fazer upload, Modelos e Vídeo em branco."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No meio fica a cena, embaixo a linha do tempo e na lateral os recursos. Pense num Google Apresentações que anda: cada cena é como um slide, com tempo, movimento e som."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Montando uma cena à mão"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "No painel **Texto**, clique em **Adicionar um título**. Para trocar o texto, dê dois cliques dentro da caixa, aperte **Ctrl+A** e digite. Fora da caixa, o Ctrl+A não seleciona nada.",
+     "No **Banco de mídia**, busque o tema (eu usei energia solar) e arraste uma foto para a cena.",
+     "Com a foto selecionada, abra **Formatar > Animação** e escolha uma entrada, como **Deslizar**.",
+     "Em **Cena > Duplicar cena**, copie a cena pronta e só troque o texto.",
+     "Em **Cena > Transição**, escolha uma, como **Dissolver**. A transição come um pedaço das duas cenas, então o vídeo fica um pouco mais curto."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Tudo isso funciona no grátis."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Começando por um modelo pronto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em **Modelos** dá para filtrar por função: marketing, vendas, operações, finanças, suporte, administração e RH. O nome dos modelos e os textos de exemplo vêm em inglês, mesmo com o Vids em português. Eu usei o **Product intro** e cliquei em **Inserir todas as cenas**. Para trocar as cores e as fontes do vídeo inteiro de uma vez, use o painel **Estilos**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Do documento para o vídeo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em **Documentos para vídeo**, escolha um documento do Drive. Depois são três escolhas: o tipo (resumo, pitch de venda ou guia explicativo), a duração (30 segundos, 1 minuto ou 2 a 3 minutos) e o estilo visual (minimalismo retrô, ilustração 3D ou ilustração gráfica pop). Ele mostra o roteiro cena por cena antes de criar."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "O que eu escolhi",
+    "linguagem": "prompt",
+    "conteudo": "Fonte: documento DEMO Sol Forte - Procedimento de instalação\nTipo: Pitch de venda\nDuração: 1 minuto\nEstilo: Ilustração 3D\nVoz: Mata (Português, Brasil)"
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Erro 1: a IA inventou uma promessa",
+    "texto": "Nas duas tentativas, a IA escreveu **visita técnica gratuita** no roteiro, e isso não estava no documento. Apaguei à mão antes de criar. Leia o roteiro que a IA escreve, principalmente promessa, preço e prazo. O tipo **guia explicativo** ficou mais fiel ao documento: para treinamento de equipe, eu começaria por ele."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Narração e as 216 vozes novas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em 18/12/2026 o [Google anunciou 186 vozes novas](https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html) no Vids, chegando a 216 vozes em 84 idiomas e 47 regiões. Para escolher, clique no lápis ao lado da narração da cena e filtre por idioma."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Português, no dia da gravação:** 38 vozes.",
+     "**Do Brasil:** Lix, Mata, Riko e Wesi.",
+     "**Outras:** 4 de Portugal e 30 multilíngues.",
+     "**Filtro de região:** Brasileiro e Peninsular."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Passe o mouse em cima de uma voz para ouvir a amostra. No grátis, cada narração gasta 1 crédito; no AI Pro, é ilimitada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Um avatar apresenta por você"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No painel **Avatar**, clique em **Alterar** e escolha uma apresentadora (eu usei a **Sofia**, da seção Realista). O texto vem da narração da cena. Clique em **Aplicar tags de áudio** para a fala ganhar ênfase e pausas, depois em **Prévia** e em **Gerar**. Levou uns 48 segundos, com a aba aberta. No AI Pro são 25 avatares por mês."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Erro 2: duas vozes ao mesmo tempo",
+    "texto": "O avatar entrou falando por cima da narração da cena e tapando o título. O conserto: apague a narração daquela cena, porque o avatar já fala o texto, e arraste o avatar para o canto, diminuindo o tamanho."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Cena feita por IA"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em **Vídeo com IA**, descreva a cena e clique em **Criar**. O meu clipe, no modelo Omni, saiu com 10 segundos em 720p, em uns 30 segundos, e gastou 10 dos 500 segundos do AI Pro. Ele veio com falas em português que eu não pedi: se não quiser fala, peça sem diálogo ou tire o som do clipe. O clipe que você não inserir é descartado quando fecha o painel."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido do clipe",
+    "linguagem": "prompt",
+    "conteudo": "Painéis solares sendo instalados no telhado de uma casa brasileira, em um dia de sol, câmera se aproximando devagar, imagem realista."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Música com IA"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As trilhas do banco do Vids não gastam crédito. No AI Pro, dá para pedir uma música à IA, com o modelo Lyria. A minha ficou pronta em uns 20 segundos, com 1 minuto e 4 segundos."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido da música",
+    "linguagem": "prompt",
+    "conteudo": "Trilha instrumental calma e confiante para vídeo de empresa de energia, sem voz, 1 minuto."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Erro 3: música alta demais",
+    "texto": "A música vem com **volume 100%** e a **Redução automática de volume desativada**, então cobre a narração. Abra o painel de som da trilha, ponha o volume em **25%** e ligue a opção **Fundo**, que abaixa a música enquanto a voz toca."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Gravar a tela e legendas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em **Gravar** as opções são câmera, câmera e tela, só a tela e só a narração. Gravar é grátis. Em **Legendas**, na barra lateral, tem estilos prontos: o **Ênfase na palavra** destaca a palavra falada e funcionou com a narração em português. Em cena sem fala aparece um aviso de que não há áudio falado, o que é normal."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Baixar e publicar no YouTube"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Arquivo > Baixar > MP4:** o meu levou uns 15 segundos e saiu em 1080p. O Vids coloca no final um cartão Made in Google Vids.",
+     "**Arquivo > Exportar para o YouTube:** ele não pergunta nada, o vídeo sobe na hora como privado, e só você vê.",
+     "**Compartilhar:** como no Docs, a pessoa pode só assistir, comentar ou editar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os clipes feitos por IA levam uma marca invisível do Google, chamada SynthID."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Três dicas antes de começar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Insira na linha do tempo tudo o que a IA gerar: o clipe e o avatar que você não inserir são descartados.",
+     "Leia o roteiro da IA, principalmente promessa, preço e prazo.",
+     "Abra o painel de som antes de exportar, porque a música vem em 100%."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E você, que vídeo de empresa faria primeiro: a partir de um documento ou de um modelo pronto?"
+   }
+  ]
+ },
+ {
   "slug": "gemini-helium-x-hydrogen-teste-app-antigravity",
   "cat": "IA & Google",
   "data": "2026-12-19",
