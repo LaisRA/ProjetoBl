@@ -729,6 +729,11 @@ def main():
     shutil.copytree(RAIZ / "assets", DIST / "assets")
     if (RAIZ / "downloads").exists():
         shutil.copytree(RAIZ / "downloads", DIST / "downloads")
+    # Páginas prontas com visual próprio (ex.: páginas de venda): cada pasta em paginas/ vira /nome-da-pasta/
+    pasta_paginas = RAIZ / "paginas"
+    paginas_soltas = sorted(d.name for d in pasta_paginas.iterdir() if d.is_dir()) if pasta_paginas.exists() else []
+    for nome in paginas_soltas:
+        shutil.copytree(pasta_paginas / nome, DIST / nome)
     gravar("index.html", home(posts))
     gravar("blog/index.html", blog(posts))
     gravar("sobre/index.html", sobre())
@@ -750,7 +755,7 @@ def main():
         gravar(f"artigo/{p['slug']}/index.html", artigo(p, anterior, proximo, posts))
     recente = max((p.get("atualizado") or p["data"]) for p in posts) if posts else None
     urls = [("/", recente), ("/blog/", recente), ("/comece-aqui/", recente), ("/planilhas-e-modelos-gratis/", None), ("/sobre/", None), ("/privacidade/", None)] + [
-        (url_categoria(c), max(p.get("atualizado") or p["data"] for p in posts if p["cat"] == c)) for c in CATEGORIAS if any(p["cat"] == c for p in posts)] + [(u, None) for _, _, u in paginas_planilha] + [
+        (url_categoria(c), max(p.get("atualizado") or p["data"] for p in posts if p["cat"] == c)) for c in CATEGORIAS if any(p["cat"] == c for p in posts)] + [(u, None) for _, _, u in paginas_planilha] + [(f"/{n}/", None) for n in paginas_soltas] + [
         (f"/artigo/{p['slug']}/", p.get("atualizado") or p["data"]) for p in posts]
     prints = {f"/artigo/{p['slug']}/": [b["src"] for b in p.get("blocos", []) if b["tipo"] == "imagem"] for p in posts}
     gravar("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'

@@ -21,4 +21,5 @@ Para ver no computador: `python3 build.py` e abra a pasta `dist/` com um servido
 - `assets/style.css` e `assets/site.js`: visual, modo escuro, animações, cookies e Google Analytics (só com consentimento).
 - `content/_privacidade.html`: texto da Política de Privacidade.
 - `ads.txt`: autorização do Google AdSense.
+- `paginas/`: páginas prontas com visual próprio (como a página de venda). Cada pasta vira um endereço do site, por exemplo `paginas/sua-equipe-de-ia/` vira `/sua-equipe-de-ia/`, e entra no sitemap.
 - A versão anterior do site (React/Vite, com o Hub de Prompts) está guardada na branch `site-antigo`.
