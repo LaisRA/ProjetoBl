@@ -1,5 +1,197 @@
 [
  {
+  "slug": "agente-do-gemini-no-workspace-gmail-drive-como-usar",
+  "cat": "Google Workspace",
+  "data": "2026-12-23",
+  "min": 9,
+  "titulo": "Agente do Gemini no Gmail e no Drive: testei 6 tarefas de uma construtora no Workspace",
+  "tituloSeo": "Agente do Gemini no Workspace: como usar no Gmail e Drive",
+  "descricaoSeo": "Testei o agente do Gemini no Google Workspace com 6 tarefas de uma construtora: Drive, bolsa, agenda, Gmail, relatório e Forms. Pedidos para copiar e o placar.",
+  "resumo": "Entreguei 6 tarefas de uma construtora e imobiliária inventada para o agente do Gemini no Workspace: carteira de clientes no Drive, dólar e bolsa, reunião, caixa de entrada, relatório para o sócio e formulário de visitas. Os pedidos para copiar, o placar e o que ele não fez.",
+  "tituloVideo": "Agente do Gemini no Gmail e Drive: como usar no Workspace",
+  "palavras": [
+   "agente do gemini",
+   "gemini agent workspace",
+   "agente do gemini no gmail",
+   "gemini no google drive",
+   "google workspace gemini",
+   "gemini workspace business",
+   "ia no gmail",
+   "minis gemini"
+  ],
+  "respostaCurta": "O **agente do Gemini no Workspace** recebe um objetivo e faz o trabalho em vários apps: cria planilha e documento no **Drive**, organiza a **caixa de entrada** com rascunhos e marca reunião na **Agenda**. No meu teste ele acertou a maior parte, mas **não reservou sala** e **criou o formulário sem publicar**. Ele só aparece em **conta paga do Google Workspace**.",
+  "faq": [
+   {
+    "pergunta": "Quem tem o agente do Gemini?",
+    "resposta": "Pelo anúncio do Google de 9/12/2026: clientes novos do Business Standard e do Business Plus têm o agente dentro dos apps; o Business Starter tem só o agente avulso na web e no celular. Clientes antigos recebem aos poucos ou pelo programa Gemini Beta. Educação, Enterprise Starter e contas pessoais ficaram de fora."
+   },
+   {
+    "pergunta": "Ele manda e-mail sozinho?",
+    "resposta": "Pelo Google, o agente pede a sua aprovação antes de ações para fora, como enviar e-mail ou convite. No meu teste eu pedi para não enviar nada, e ele deixou só rascunhos."
+   },
+   {
+    "pergunta": "Qual a diferença para o Gemini comum?",
+    "resposta": "Nenhuma página oficial compara os dois. O Google diz que o agente trabalha em vários passos, continua na nuvem e tem habilidades, minis, conectores e memória. No meu teste, pedir e ver pronto ficou parecido com o Gemini com Tarefas; habilidades, minis e conectores externos eu ainda não testei."
+   },
+   {
+    "pergunta": "Funciona na minha conta pessoal do Gmail?",
+    "resposta": "Não. Esse agente é do Google Workspace pago. Na minha conta pessoal ele não apareceu."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Imagine o dono de uma construtora e imobiliária numa quinta-feira cheia de e-mails, visitas e cobranças. Entreguei o dia dele para o **agente do Gemini no Google Workspace**: seis tarefas no Drive, no Gmail, na Agenda, no Docs e no Forms. Mostro o pedido de cada uma, o placar e o que ele não fez."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Sobre o teste",
+    "texto": "Gravei em 17/12/2026 numa conta **Google Workspace Business**. A Construtora Horizonte, os clientes e os valores são inventados. Cotações de bolsa e câmbio são de um dia e horário, só informação, não é recomendação de investimento."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o agente e quem tem"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No [anúncio oficial do Google](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace), de 9/12/2026, o agente recebe um objetivo e faz o trabalho em vários passos, usando Gmail, Docs, Planilhas, Slides, Drive e Chat. O Google também cita habilidades (processos que viram receita reaproveitável), minis (agentes especializados), conectores com outros sistemas, memória e tarefas que continuam na nuvem."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Business Standard e Business Plus (clientes novos):** agente dentro dos apps e o agente avulso na web e no celular.",
+     "**Business Starter (clientes novos):** só o agente avulso, na web e no celular.",
+     "**Clientes antigos:** recebem aos poucos ou pelo programa Gemini Beta, que o administrador ativa.",
+     "**Fora deste lançamento:** Educação, Enterprise Starter e contas pessoais."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tarefa 1: carteira de clientes no Drive"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido",
+    "linguagem": "prompt",
+    "conteudo": "Sou dono de uma construtora e imobiliária. Crie no meu Drive uma pasta chamada DEMO Construtora Horizonte com uma planilha de 6 clientes inventados (nome, imóvel de interesse, valor e situação: pago ou em atraso) e, depois, um documento com um relatório curto dizendo quanto está em atraso e quem devo cobrar primeiro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele criou a pasta, a planilha e o relatório. Conferi a conta na tela: os três valores em atraso somavam o total que ele escreveu."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tarefa 2: dólar e bolsa numa planilha"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido",
+    "linguagem": "prompt",
+    "conteudo": "Quanto está o dólar e o euro agora em reais? Depois pesquise o preço de hoje e a variação no dia de PETR4, VALE3 e ITUB4 e monte no meu Drive uma planilha com esses valores e um gráfico. É só informação, não é recomendação de investimento."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele trouxe as cotações e montou a planilha com gráfico. O próprio agente avisou que o preço de hoje é calculado por fórmula, então o número muda conforme a hora em que você abre."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tarefa 3: reunião na agenda e sala"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido",
+    "linguagem": "prompt",
+    "conteudo": "Ache um horário livre amanhã à tarde na minha agenda, marque uma reunião de 1 hora chamada DEMO Alinhamento da equipe com link do Meet, sem convidados, e reserve uma sala de reunião."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A reunião ficou marcada com Meet, mas **sem sala**: ele respondeu que não havia salas disponíveis na organização. Provavelmente ninguém cadastrou salas nessa conta. Se a sua empresa usa salas, o administrador precisa cadastrá-las no Workspace antes."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tarefa 4: caixa de entrada"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido",
+    "linguagem": "prompt",
+    "conteudo": "Organize minha caixa de entrada de hoje: separe o que precisa de resposta hoje do que pode esperar, diga o que é cliente, fornecedor, banco e corretor, e deixe rascunhos de resposta prontos para os clientes, sem enviar nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele separou em duas listas, o que responder hoje e o que pode esperar, e deixou **rascunhos sem enviar nada**. Leia cada rascunho antes de mandar: quem responde à cliente é você."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tarefa 5: relatório para o sócio"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido",
+    "linguagem": "prompt",
+    "conteudo": "Leia meus e-mails de hoje e a planilha de clientes da pasta DEMO Construtora Horizonte no Drive e escreva, num documento do Docs chamado DEMO Relatório da semana, um resumo para o meu sócio com pendências, valores em atraso, visitas marcadas e o que decidir hoje."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele juntou Gmail, Drive, Planilhas e Docs num documento só, com a carteira, o que está pago, o que está em atraso e as decisões do dia."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tarefa 6: formulário de visitas"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido",
+    "linguagem": "prompt",
+    "conteudo": "Crie um formulário do Google Forms chamado DEMO Quero visitar com nome, telefone, imóvel de interesse e dia preferido, ligado a uma planilha de respostas no Drive, e me dê o link para eu colocar no site."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O formulário saiu com os 4 campos, mas **não ficou ligado à planilha nem publicado**. Esses dois passos você faz no próprio Forms: na aba Respostas, ligue ao Planilhas, e depois publique e copie o link."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Tarefa programada"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido",
+    "linguagem": "prompt",
+    "conteudo": "Todo dia às 9h, veja se chegou resposta nova no formulário DEMO Quero visitar e me avise por e-mail com um resumo dos novos interessados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ele criou a tarefa no menu Programado. Eu não cheguei a ver ela rodar, então não sei dizer se o aviso chega."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O placar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Carteira de clientes no Drive:** fez, com a conta certa.",
+     "**Dólar e bolsa:** fez a planilha com gráfico.",
+     "**Agenda:** marcou a reunião, mas não reservou sala.",
+     "**Caixa de entrada:** separou e deixou rascunhos, sem enviar.",
+     "**Relatório para o sócio:** fez.",
+     "**Formulário:** criou, mas não ligou a planilha nem publicou."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Antes de confiar",
+    "texto": "O agente escreve com segurança mesmo quando faltou um passo. Confira cada entrega, principalmente o que vai para fora: e-mail, convite e link de formulário."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Fonte oficial conferida em 23/12/2026: o [anúncio do agente do Gemini no Workspace](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace). Planos e recursos mudam, então confira o seu plano no Workspace."
+   }
+  ]
+ },
+ {
   "slug": "google-vids-como-usar-do-zero-tutorial-completo",
   "cat": "IA & Google",
   "data": "2026-12-23",
