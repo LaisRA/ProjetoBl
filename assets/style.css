@@ -358,6 +358,8 @@ img{max-width:100%;height:auto}
 .mini-pix-txt b{font-size:16px}
 .mini-pix-txt small{font-size:14px;color:var(--texto2)}
 .mini-pix .btn{min-height:42px;padding:0 18px;font-size:15px}
+.mini-produto{border-style:solid;background:var(--bruma)}
+.mini-produto .mini-pix-txt b a{color:var(--framboesa);text-decoration:underline;text-underline-offset:3px}
 
 /* Home: blocos por trilha */
 .trilhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}

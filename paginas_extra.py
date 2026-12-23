@@ -391,6 +391,17 @@ def cartao_pix():
 </aside>"""
 
 
+PRODUTO_URL = "/sua-equipe-de-ia/"
+
+
+def cartao_produto():
+    """Divulgação do PDF Sua Equipe de IA no fim de cada post, antes do Pix."""
+    return f"""<aside class="mini-pix mini-produto" aria-label="Sua Equipe de IA">
+<span class="mini-pix-txt"><b>Conheça a <a href="{PRODUTO_URL}">Sua Equipe de IA</a></b><small>Meu PDF com 12 agentes de IA prontos para instalar no Gemini e no Claude, sem programar.</small></span>
+<a class="btn btn-principal" href="{PRODUTO_URL}">Ver o PDF</a>
+</aside>"""
+
+
 def cartao_gratis_post():
     """Card pequeno no fim de cada post."""
     return f"""<a class="mini-gratis" href="{HUB_URL}">

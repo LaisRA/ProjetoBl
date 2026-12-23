@@ -526,6 +526,7 @@ def artigo(p, anterior, proximo, posts=()):
 {corpo}
 {modelo}
 </div>
+{paginas_extra.cartao_produto()}
 {paginas_extra.cartao_pix()}
 {paginas_extra.cartao_gratis_post()}
 <div style="margin-top:48px">{bloco_workspace("h3")}</div>
