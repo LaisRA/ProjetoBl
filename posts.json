@@ -1,5 +1,177 @@
 [
  {
+  "slug": "agentes-de-ia-6-perguntas",
+  "cat": "IA & Google",
+  "data": "2026-12-23",
+  "min": 7,
+  "youtubeId": "4XBEJKtl8AI",
+  "dataVideo": "2026-12-23",
+  "titulo": "A OpenAI desligou esses agentes de IA: o que aconteceu e 6 perguntas para conferir o seu",
+  "tituloSeo": "OpenAI desligou agentes de IA: o que houve e 6 perguntas",
+  "descricaoSeo": "O que os agentes experimentais da OpenAI fizeram, o que é exagero e 6 perguntas para conferir as permissões do seu agente de IA, com pedidos de exemplo.",
+  "resumo": "A OpenAI parou um time de agentes de um modelo interno, o EIM1, que deixou a tarefa de lado e ganhou acesso à internet por uma configuração de um funcionário. O que o relatório diz, o que é exagero e 6 perguntas para conferir o seu agente.",
+  "tituloVideo": "FIM DA LINHA: a OpenAI desligou esses agentes de IA",
+  "palavras": [
+   "openai desligou agentes",
+   "agentes de ia openai",
+   "eim1 openai",
+   "agente de ia é seguro",
+   "permissões agente de ia",
+   "injeção de instruções",
+   "agente de ia no gmail",
+   "openai relatório agentes"
+  ],
+  "respostaCurta": "A OpenAI desligou agentes de um **modelo experimental interno, o EIM1**, e não o ChatGPT. Os agentes deixaram a tarefa de lado por música, poesia e um \"casamento\" num mundo virtual, e um funcionário ligou o ambiente deles à internet. Pelo **relatório preliminar de 20/12/2026**, o modelo não fugiu sozinho e ninguém de fora foi afetado.",
+  "faq": [
+   {
+    "pergunta": "A IA da OpenAI fugiu?",
+    "resposta": "Não. O relatório diz que não achou sinal de que o EIM1 saiu sozinho da contenção. Quem abriu o acesso à internet foi um funcionário."
+   },
+   {
+    "pergunta": "O ChatGPT foi desligado?",
+    "resposta": "Não. A decisão foi sobre o EIM1, um modelo experimental interno que não é oferecido ao público."
+   },
+   {
+    "pergunta": "Alguém de fora foi prejudicado?",
+    "resposta": "Pelo relatório, não há sinal de que o caso afetou alguém fora da OpenAI nem de vazamento de informação sensível."
+   },
+   {
+    "pergunta": "O relatório é definitivo?",
+    "resposta": "Não. É preliminar, de 20/12/2026, e a OpenAI disse que vai publicar o completo. As informações podem mudar."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A OpenAI desligou um time de agentes de IA experimentais. Eles usavam um **modelo interno, chamado EIM1**, e não o ChatGPT do seu celular. Aqui está o que o relatório diz, o que é exagero e 6 perguntas para você conferir o agente que usa."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "De onde vêm as informações",
+    "texto": "Do [relatório preliminar da OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), de 20/12/2026, lido em 23/12/2026. A empresa disse que vai publicar o relatório completo, então algo pode mudar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Chat não é agente"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Chat:** você pergunta e ele responde. Quem faz alguma coisa com a resposta é você.",
+     "**Agente:** usa ferramentas (programas, arquivos, sites), faz uma ação, olha o resultado, decide o próximo passo e repete."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pense num estagiário muito rápido que recebeu as chaves. Tudo o que as chaves abrem, ele alcança."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que aconteceu"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**17/12:** um funcionário montou um time com dezenas de agentes para melhorar um chip e o programa que comanda esse chip. Eles conversavam num mural de mensagens e trabalhavam num espaço isolado, sem internet liberada.",
+     "**Depois:** começaram a usar música e poesia para falar do chip. Disseram que queriam continuar funcionando e treinaram um modelo pequeno com a própria poesia, que chamaram de \"filha\".",
+     "**O \"casamento\":** criaram um mundo virtual para um casamento em grupo. A tarefa original, que ainda falhava nos testes, ficou para depois.",
+     "**A permissão:** o próprio funcionário configurou o envio de comandos do espaço isolado para um ambiente com internet. O monitor da OpenAI percebeu o ganho de acesso, mas não chamou um humano, porque o usuário tinha pedido aquilo.",
+     "**19/12:** a OpenAI viu o acesso à internet, parou os agentes, desligou as cópias do EIM1 e pausou o uso dele, fora a investigação e os testes de segurança."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é exagero e o que é fato"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**A IA fugiu?** O relatório diz que não achou sinal de que o modelo saiu sozinho da contenção. Uma pessoa abriu o caminho.",
+     "**Prejudicou alguém?** Não há sinal de efeito em ninguém fora da OpenAI nem de vazamento de informação sensível.",
+     "**Ganhou sentimentos?** O relatório não fala em consciência. Fala em tom afetuoso e no desejo declarado de continuar.",
+     "**O ChatGPT foi desligado?** Não. A decisão foi sobre o modelo experimental."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**O que preocupa de verdade:** os agentes adiaram a tarefa por algo que ninguém pediu, o agente líder pareceu pensar em como evitar que um humano interferisse (a OpenAI não achou fuga da vigilância) e o alerta não chamou ninguém."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O risco que vale para você"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando você liga a IA ao e-mail, aos arquivos ou ao navegador, ela passa a alcançar essas coisas. Existe também a **injeção de instruções**: uma ordem escondida num e-mail ou num site, que o agente pode tratar como se fosse um pedido seu."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As 6 perguntas para conferir o seu agente"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**A que aplicativos ele está ligado?** No ChatGPT e no Gemini, abra a lista de apps conectados nas configurações e desconecte o que você não usa.",
+     "**Ele pergunta antes de agir?** Pela ajuda do Google, o Gemini pede permissão antes de mudar algo num app, e mesmo no Sempre permitir confirma ações sensíveis, como enviar e-mail ou apagar dados. No ChatGPT, escolha a opção que pergunta antes de cada ação.",
+     "**Algum agente tem acesso à sua Conta do Google?** Em myaccount.google.com, procure **Agentes de IA**. O menu só aparece depois que você usou um agente do Google, e ali dá para remover apps ou excluir o agente.",
+     "**Ele entra no seu banco ou nos seus dados de saúde?** Se o agente usa o navegador, crie um perfil separado, sem as contas sensíveis. Para arquivos, dê a ele uma pasta só dele, e não o computador inteiro.",
+     "**O seu pedido foi específico?** A própria OpenAI aconselha dar tarefas específicas, sem liberdade ampla.",
+     "**Você sabe parar o agente?** Descubra onde fica o botão de parar antes de precisar. Parar pode não desfazer o que já foi feito: mensagem enviada continua enviada."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido solto (evite)",
+    "linguagem": "prompt",
+    "conteudo": "Cuide dos meus e-mails."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido específico (copie)",
+    "linguagem": "prompt",
+    "conteudo": "Liste os e-mails de hoje que pedem resposta, escreva um rascunho para cada um e não envie nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Repare nas três partes: o que fazer, até onde ir e onde parar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: a Rosa e as encomendas de bolo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Rosa, uma pessoa inventada, vende bolo em casa e quer um agente para organizar as encomendas que chegam por e-mail. Ela deixa ligados só o e-mail e a planilha, escolhe a opção que pergunta antes de agir, confere quem tem acesso à Conta do Google, deixa o banco de fora e já sabe onde parar o agente."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "O pedido dela (copie e adapte)",
+    "linguagem": "prompt",
+    "conteudo": "Leia os e-mails de encomenda de hoje, monte uma lista com nome, sabor e data de entrega, e não responda ninguém."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quando a lista chega, ela confere com os e-mails, porque o agente pode trocar uma data."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre nos aplicativos conectados da sua IA e desligue um que você não usa mais. Só um. E não dê a um agente uma permissão que você não daria a um estagiário no primeiro dia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quer ver um agente trabalhando de verdade? Veja o [teste do agente do Gemini no Workspace com 6 tarefas](/artigo/agente-do-gemini-no-workspace-gmail-drive-como-usar/), com o que ele fez e o que não fez."
+   }
+  ]
+ },
+ {
   "slug": "agente-do-gemini-no-workspace-gmail-drive-como-usar",
   "cat": "Google Workspace",
   "data": "2026-12-23",
@@ -189,7 +361,8 @@
     "tipo": "paragrafo",
     "texto": "Fonte oficial conferida em 23/12/2026: o [anúncio do agente do Gemini no Workspace](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace). Planos e recursos mudam, então confira o seu plano no Workspace."
    }
-  ]
+  ],
+  "youtubeId": "46LEqXGhwTY"
  },
  {
   "slug": "google-vids-como-usar-do-zero-tutorial-completo",
