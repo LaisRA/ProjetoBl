@@ -1,5 +1,386 @@
 [
  {
+  "slug": "como-saber-se-alguem-entrou-na-sua-conta-google",
+  "cat": "IA & Google",
+  "data": "2026-12-24",
+  "min": 7,
+  "titulo": "Como saber se alguém entrou na sua conta Google: 3 telas para conferir e o que desligar hoje",
+  "tituloSeo": "Alguém entrou na sua conta Google? 3 telas e o que desligar",
+  "descricaoSeo": "Veja como saber se alguém usa sua conta Google, o que fazer se achar algo estranho e o que conferir no Gmail, no Gemini e no Google Fotos.",
+  "resumo": "Três telas da Conta do Google mostram quem entrou e quais apps têm acesso. Depois, um checklist com o que conferir no Gmail, no histórico do Gemini, nos anúncios e no Google Fotos, com os caminhos de cada tela.",
+  "palavras": [
+   "como saber se alguém está usando minha conta google",
+   "conta google invadida",
+   "ver dispositivos conectados conta google",
+   "verificação de segurança google",
+   "gmail quem acessou",
+   "desativar histórico do gemini",
+   "o que o google sabe sobre mim",
+   "google takeout"
+  ],
+  "respostaCurta": "Abra **myaccount.google.com**, vá em **Segurança** e confira três telas: **Seus dispositivos** (cada aparelho conectado, com local aproximado), **Atividades de segurança recentes** (logins e apps novos dos últimos 28 dias) e a **Verificação de segurança**, que marca em amarelo o que precisa arrumar. Não reconhece um aparelho? Toque nele e escolha **Sair**.",
+  "faq": [
+   {
+    "pergunta": "Como saber se alguém está usando minha conta Google?",
+    "resposta": "Em myaccount.google.com, Segurança, abra Seus dispositivos e Atividades de segurança recentes. Se aparecer um aparelho ou login que você não reconhece, saia dele e troque a senha."
+   },
+   {
+    "pergunta": "O Gmail mostra quem acessou minha conta?",
+    "resposta": "Sim. No fim da caixa de entrada, no computador, clique em Detalhes. Aparecem os últimos acessos, até 10 endereços, com o tipo e o local aproximado."
+   },
+   {
+    "pergunta": "Pessoas leem minhas conversas com o Gemini?",
+    "resposta": "Segundo a Central de privacidade do Gemini, uma parte das conversas é analisada por revisores humanos, e essas ficam guardadas por até 3 anos mesmo se você apagar. Por isso o Google pede para não colocar informação confidencial."
+   },
+   {
+    "pergunta": "Baixar meus dados no Google Takeout apaga alguma coisa?",
+    "resposta": "Não. O Takeout só faz uma cópia. Nada é apagado da sua conta."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Dá para descobrir se alguém entrou na sua Conta do Google sem instalar nada. São **3 telas** da própria conta. Depois delas, eu deixei um checklist com o que vale conferir no Gmail, no Gemini, nos anúncios e no Google Fotos. Eu conferi cada tela numa conta de teste em 24/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As 3 telas que mostram se alguém entrou"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Seus dispositivos:** em myaccount.google.com, **Segurança**, **Seus dispositivos**. Aparece cada celular e computador em que a conta está ou esteve conectada nas últimas semanas, com o local aproximado. Não reconhece um? Toque nele e escolha **Sair**. Vários com o mesmo nome? Saia de todos para garantir.",
+     "**Atividades de segurança recentes:** na mesma página de Segurança. Mostra os últimos 28 dias: cada login novo e cada app que ganhou acesso à conta. Viu algo estranho? Clique em **Notou alguma atividade desconhecida?**.",
+     "**Verificação de segurança:** em myaccount.google.com/security-checkup. Numa tela só, o Google marca em amarelo o que precisa arrumar."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-saber-se-alguem-entrou-na-sua-conta-google/verificacao-de-seguranca.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Tela da Verificação de segurança da Conta do Google com a seção Seus apps vinculados em amarelo e o botão Remover o acesso",
+    "legenda": "Na conta de teste, a Verificação de segurança achou um app não verificado com acesso ao Google Docs."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Achou um acesso que não é seu?",
+    "texto": "Saia do aparelho em Seus dispositivos, troque a senha e siga a ajuda oficial [Proteger uma conta invadida](https://support.google.com/accounts/answer/6294825?hl=pt-BR). Ela também manda conferir o encaminhamento e os filtros do Gmail, que estão no checklist abaixo."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Checklist do Gmail: 4 coisas para conferir"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Imagens:** em **Configurações**, **Ver todas as configurações**, **Imagens**, marque **Perguntar antes de exibir imagens externas** e salve. Pela ajuda do Gmail, às vezes o remetente consegue saber quando você abre um e-mail com imagem.",
+     "**Apps vinculados:** na Conta do Google, abra **Apps vinculados** e remova o acesso do que você não usa mais.",
+     "**Encaminhamento e filtros:** em **Encaminhamento e POP/IMAP**, não pode haver endereço que você não colocou. Em **Filtros e endereços bloqueados**, nenhuma regra que você não criou. É assim que um invasor continua recebendo seus e-mails depois que você troca a senha.",
+     "**Detalhes:** no fim da caixa de entrada, no computador, clique em **Detalhes**. Aparecem os últimos acessos da conta, até 10 endereços, com o tipo e o local aproximado."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Gemini e anúncios: o que desligar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo a [Central de privacidade do Gemini](https://support.google.com/gemini/answer/13594961?hl=pt-BR), uma parte das conversas é analisada por revisores humanos, e essas conversas ficam guardadas por **até 3 anos**, mesmo se você apagar. Confira:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Histórico do Gemini:** em myactivity.google.com/product/gemini. Veja se está ativado, o prazo de exclusão (na conta de teste, 18 meses) e a caixa **Ajude a treinar modelos de IA generativa com**, que estava marcada.",
+     "**Minha Central de Anúncios:** em myadcenter.google.com aparecem os temas que o Google usa para escolher seus anúncios e o botão de anúncios personalizados.",
+     "**Temas sensíveis:** na aba **Sensível** da Central de Anúncios, dá para limitar anúncios de encontros, gravidez e criação de filhos, e perda de peso (foram esses que apareceram para a conta no Brasil).",
+     "**Histórico do YouTube:** em myactivity.google.com/product/youtube, ative a exclusão automática. Na conta de teste, ela estava desativada."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-saber-se-alguem-entrou-na-sua-conta-google/historico-do-gemini.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Tela Histórico do Gemini ativada, excluindo histórico com mais de 18 meses e caixa de conteúdo das conversas marcada para treinar modelos",
+    "legenda": "Histórico do Gemini na conta de teste: ativado e com a caixa de treinar a IA marcada."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Nunca coloque no Gemini",
+    "texto": "Senha, número de cartão, dados de saúde ou informação confidencial do trabalho. O próprio Google pede isso na Central de privacidade."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que o Google guarda de você (e onde ver)"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Rostos no Google Fotos:** em photos.google.com/settings, **Agrupar por reconhecimento facial**. Pela ajuda do Google Fotos, desativar exclui os grupos, os modelos de rosto e os marcadores.",
+     "**Local das fotos:** o Google Fotos estima onde a foto foi tirada pelos pontos turísticos e pelas suas outras fotos. Em **Configurações**, **Local**, dá para desligar **Considerar locais ausentes**.",
+     "**Minha Atividade:** em **Atividade na web e de apps** ficam suas pesquisas e sites visitados. Veja se a exclusão automática está desativada e escolha um prazo, por exemplo 3 meses.",
+     "**Google Takeout:** em takeout.google.com você baixa uma cópia dos seus dados. Baixar não apaga nada."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: a conta do escritório da Márcia"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Márcia, uma pessoa inventada, é contadora e usa o mesmo Gmail no computador do escritório e no celular. Em Seus dispositivos, ela acha um notebook de uma estagiária que saiu há meses. Ela escolhe **Sair**, troca a senha e, no Gmail, confere se não tem encaminhamento para outro endereço. Em 5 minutos, a conta só abre nos aparelhos dela."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Abra **Seus dispositivos** agora e saia de um aparelho que você não usa mais. Só um. Quer liberar espaço da conta também? Veja [como liberar espaço no Drive, Gmail e Fotos sem perder nada](/artigo/como-liberar-espaco-google-drive-gmail-sem-perder-nada/)."
+   }
+  ]
+ },
+ {
+  "slug": "como-saber-se-um-link-e-seguro-antes-de-clicar",
+  "cat": "IA & Google",
+  "data": "2026-12-24",
+  "min": 5,
+  "titulo": "Como saber se um link é seguro antes de clicar: 4 sites para conferir sem abrir o link",
+  "tituloSeo": "Como saber se um link é seguro antes de clicar: 4 sites",
+  "descricaoSeo": "Recebeu link suspeito? 4 sites para conferir sem abrir: VirusTotal, urlscan.io, Status do site do Google e WhereGoes, com o cuidado de cada um.",
+  "resumo": "Quatro sites conferem um link suspeito sem você abrir: o VirusTotal passa o endereço por dezenas de serviços de segurança, o urlscan.io visita a página por você, o Status do site do Google diz se ele é perigoso agora e o WhereGoes mostra o destino final de um link encurtado.",
+  "palavras": [
+   "como saber se um link é seguro",
+   "verificar link suspeito",
+   "link é golpe",
+   "virustotal como usar",
+   "urlscan",
+   "verificar site google",
+   "link encurtado destino",
+   "link do whatsapp é seguro"
+  ],
+  "respostaCurta": "**Não clique.** Copie o link (segure o dedo em cima dele, sem tocar) e cole no **VirusTotal**, na aba URL, ou no **Status do site** do Google. Se for um link encurtado, o **WhereGoes** mostra para onde ele leva. Nenhum desses sites garante 100%: na dúvida, entre no site da empresa digitando o endereço você mesmo.",
+  "faq": [
+   {
+    "pergunta": "Como verificar um link sem abrir?",
+    "resposta": "Copie o link sem tocar nele e cole no VirusTotal (aba URL), no urlscan.io ou no Status do site do Google. Eles analisam o endereço por você."
+   },
+   {
+    "pergunta": "Se o VirusTotal disser que está limpo, posso clicar?",
+    "resposta": "Não é garantia. Um golpe novo pode ainda não estar nas listas. Se a mensagem pede pressa, senha ou pagamento, desconfie mesmo com o resultado limpo."
+   },
+   {
+    "pergunta": "Posso colar qualquer link no VirusTotal?",
+    "resposta": "Evite colar links com dados pessoais, como os de banco ou de recuperação de senha. O VirusTotal compartilha o que é enviado com a comunidade de segurança."
+   },
+   {
+    "pergunta": "Como saber para onde vai um link encurtado?",
+    "resposta": "Cole no WhereGoes. Ele segue cada redirecionamento até o destino final, sem você abrir."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Chegou um link estranho no WhatsApp, no SMS ou no e-mail? Dá para conferir **sem abrir**. Estes são 4 sites que eu testei em 24/12/2026. Use antes de clicar, nunca depois."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Antes de tudo: copie sem abrir"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No celular, **segure o dedo** em cima do link e escolha **Copiar**. No computador, clique com o botão direito e escolha **Copiar endereço do link**. Não toque no link."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os 4 sites"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**VirusTotal (virustotal.com):** cole o link na aba **URL**. Ele mostra o que cada serviço de segurança achou. No teste com google.com, foram 92 serviços e nenhum alerta. É grátis para uso pessoal.",
+     "**urlscan.io:** ele visita o site por você, tira um print da página e mostra com quais endereços ela conversa. Bom para ver se a página imita um banco ou uma loja.",
+     "**Status do site, do Google:** em transparencyreport.google.com/safe-browsing/search. A Navegação segura do Google analisa bilhões de endereços por dia e diz se o site é considerado perigoso agora.",
+     "**WhereGoes (wheregoes.com):** para link encurtado. Ele segue cada redirecionamento até o destino final e mostra o caminho todo."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/como-saber-se-um-link-e-seguro-antes-de-clicar/virustotal.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Relatório do VirusTotal para google.com com 0 de 92 serviços de segurança apontando problema e a lista de serviços marcados como Clean",
+    "legenda": "O VirusTotal mostra o resultado de cada serviço de segurança. Aqui, google.com: 0 de 92."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado com o que você cola",
+    "texto": "Não cole links com dados pessoais, como link de banco, de rastreio com seu nome ou de recuperação de senha. O VirusTotal avisa na própria página que o link enviado é compartilhado com a comunidade de segurança."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Resultado limpo não é garantia"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Golpe novo pode não estar em nenhuma lista ainda. Desconfie da mensagem, não só do link: pressa (\"sua conta será bloqueada hoje\"), pedido de senha ou código, prêmio que você não pediu ou boleto de algo que você não comprou. Na dúvida, entre no site da empresa **digitando o endereço você mesmo** ou pelo aplicativo oficial."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: o SMS da entrega"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Paulo, uma pessoa inventada, recebe um SMS dizendo que a encomenda dele está retida e precisa pagar uma taxa. O link é encurtado. Ele copia sem abrir e cola no WhereGoes: o destino final é um endereço com o nome dos Correios escrito errado. Ele nem cola no VirusTotal. Apaga o SMS e confere o rastreio no aplicativo oficial."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Salve este post nos favoritos e mande para aquela pessoa da família que clica em tudo. Para proteger a conta também, veja [como saber se alguém entrou na sua conta Google](/artigo/como-saber-se-alguem-entrou-na-sua-conta-google/)."
+   }
+  ]
+ },
+ {
+  "slug": "programas-gratis-github-substituem-apps-pagos",
+  "cat": "IA & Google",
+  "data": "2026-12-24",
+  "min": 8,
+  "titulo": "14 programas grátis do GitHub que substituem apps pagos: PDF, print, ditado, IA offline no PC e automação",
+  "tituloSeo": "14 programas grátis do GitHub que substituem apps pagos",
+  "descricaoSeo": "Programas grátis do GitHub para Windows: editor de PDF, print e gravação de tela, ditado sem internet, IA offline no PC e automação.",
+  "resumo": "Uma lista conferida no GitHub em dezembro de 2026, dividida pelo que você quer fazer: editar PDF, gravar a tela, mandar arquivo do celular para o PC, ditar texto sem internet, rodar IA offline no computador e automatizar tarefas. Com o que cada um faz e o cuidado de cada um.",
+  "palavras": [
+   "programas grátis github",
+   "programas open source que substituem pagos",
+   "alternativa grátis",
+   "ia offline no pc",
+   "chatgpt offline",
+   "ollama",
+   "editor de pdf grátis",
+   "powertoys",
+   "localsend",
+   "n8n"
+  ],
+  "respostaCurta": "Os mais úteis para começar: **PowerToys** (31 ferramentas extras para o Windows, da própria Microsoft), **Stirling PDF** (edita PDF sem mandar o arquivo para a internet), **LocalSend** (celular para o PC sem cabo), **ShareX** (print e gravação de tela) e **Ollama** ou **Jan** para ter uma IA rodando offline no seu computador. Todos são grátis; baixe sempre pela página oficial.",
+  "faq": [
+   {
+    "pergunta": "Programa do GitHub é seguro?",
+    "resposta": "Os desta lista são projetos grandes e conhecidos, mas baixe sempre pela página oficial (a aba Releases do projeto ou o site dele) e desconfie de cópias em outros sites."
+   },
+   {
+    "pergunta": "Dá para ter um ChatGPT offline no PC?",
+    "resposta": "Dá. O Jan e o GPT4All funcionam como um chat no seu computador, e o Ollama baixa modelos como DeepSeek, Gemma e Qwen. A velocidade depende do seu computador."
+   },
+   {
+    "pergunta": "Preciso saber programar?",
+    "resposta": "Não para PowerToys, ShareX, OBS, LocalSend, Jan e GPT4All, que têm instalador comum. O n8n e o Open WebUI são mais técnicos."
+   },
+   {
+    "pergunta": "O número de estrelas muda?",
+    "resposta": "Muda todo dia. Os números deste post foram vistos nas páginas do GitHub em 21/12 e 24/12/2026."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Estes programas são grátis, de código aberto, e fazem o trabalho de aplicativos pagos. Separei pelo que você quer fazer. As estrelas (as \"curtidas\" do GitHub) foram vistas nas páginas oficiais em 21/12 e 24/12/2026."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Baixe só pela página oficial",
+    "texto": "No GitHub, o instalador fica em **Releases**, do lado direito da página do projeto. Site que \"oferece\" o mesmo programa com outro nome pode trazer vírus."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Para o dia a dia no Windows"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**PowerToys (143 mil estrelas):** da própria Microsoft. São 31 ferramentas extras, como redimensionar várias imagens de uma vez e organizar janelas.",
+     "**ShareX (42,5 mil):** print, gravação de tela, GIF e até copia o texto de uma imagem.",
+     "**OBS Studio (81,4 mil):** grava a tela e faz transmissão ao vivo.",
+     "**Stirling PDF (99,4 mil):** junta, divide, assina, converte e comprime PDF, sem mandar o arquivo para serviços de fora. Bom para contrato e documento pessoal.",
+     "**LocalSend (105 mil):** manda arquivos do celular para o computador pelo Wi-Fi, sem cabo e sem internet. Funciona em Android, iPhone, Windows e Mac."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Voz e ditado no seu computador"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Handy (43,7 mil):** aperta um atalho, fala, e o texto aparece. Funciona sem internet: a voz não sai do computador.",
+     "**Voicebox (63,5 mil):** estúdio de voz com IA, com leitura de texto e ditado no seu computador. O próprio projeto se diz alternativa grátis ao ElevenLabs."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Clonar voz",
+    "texto": "Use só a sua voz ou a de quem autorizou por escrito. Clonar a voz de outra pessoa sem permissão pode virar golpe e problema na Justiça."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "IA offline no PC (um ChatGPT só seu)"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Ollama (191 mil):** baixa modelos como DeepSeek, Gemma e Qwen direto no computador. Windows, Mac e Linux.",
+     "**Jan (46,8 mil):** se apresenta como alternativa ao ChatGPT que roda 100% offline. Tem instalador para Windows.",
+     "**AnythingLLM (69,5 mil):** você coloca seus documentos e conversa com eles, tudo no seu PC.",
+     "**GPT4All (77,3 mil):** roda em notebook comum, sem placa de vídeo. A última versão é do ano passado, então o projeto anda parado.",
+     "**Pinokio (8,5 mil):** instala projetos de IA com um clique, sem mexer em código.",
+     "**Open WebUI (162 mil):** uma tela no estilo do ChatGPT para usar várias IAs, inclusive as que rodam no seu computador. Mais técnico de instalar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "**O que esperar:** a IA no seu PC é mais lenta e menos esperta que o Gemini ou o ChatGPT na nuvem. A vantagem é que nada sai do seu computador. Comece por um modelo pequeno."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Automação"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**n8n (215 mil):** automação de tarefas com IA num editor visual, que você pode hospedar no seu servidor. A licença é \"fair-code\": grátis para usar, com limites para revender."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: o escritório de advocacia da Renata"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Renata, uma pessoa inventada, tem um escritório pequeno e não quer mandar contrato de cliente para site de PDF. Ela instala o **Stirling PDF** para juntar e assinar os contratos, o **LocalSend** para passar as fotos de documentos do celular para o PC, e o **Jan** para pedir resumo de petição sem o texto sair do computador. Antes de usar o resumo, ela confere com o original, porque a IA pode errar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Escolha **um** programa desta lista que substitui algo que você paga hoje e teste por uma semana. Quer outros sites úteis? Veja também [como juntar PDFs grátis sem instalar programa](/artigo/como-juntar-pdf-gratis-sem-instalar-programa/)."
+   }
+  ]
+ },
+ {
   "slug": "agentes-de-ia-6-perguntas",
   "cat": "IA & Google",
   "data": "2026-12-23",
