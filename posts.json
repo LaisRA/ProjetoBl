@@ -989,7 +989,9 @@
     "tipo": "paragrafo",
     "texto": "E você, que vídeo de empresa faria primeiro: a partir de um documento ou de um modelo pronto?"
    }
-  ]
+  ],
+  "youtubeId": "CoiT1cjloOo",
+  "dataVideo": "2026-12-22"
  },
  {
   "slug": "gemini-helium-x-hydrogen-teste-app-antigravity",
@@ -2528,7 +2530,9 @@
     "tipo": "paragrafo",
     "texto": "Comece pequeno: uma planilha com cinco clientes inventados, peça só o e-mail de cobrança de um deles e compare nome e valor com a planilha antes de copiar. Depois peça o relatório anexando o arquivo, e só então a apresentação. Um passo de cada vez mostra onde o seu escritório mais perde tempo."
    }
-  ]
+  ],
+  "youtubeId": "1KAGzykP30c",
+  "dataVideo": "2026-12-21"
  },
  {
   "slug": "excel-basico-ao-intermediario-com-ia-formulas-do-dia-a-dia",
@@ -4320,7 +4324,9 @@
     "texto": "Que conversa você faria com dois personagens assim? Conta nos comentários do vídeo, que a mais criativa pode virar o próximo teste."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "CdVKo7vKoSs",
+  "dataVideo": "2026-12-22"
  },
  {
   "slug": "criar-app-com-ia-no-gemini-canvas-sem-programar",
@@ -5656,7 +5662,9 @@
     "texto": "Comece com coisas simples, como resumo de e-mail e pesquisa, e só depois passe para tarefas maiores. Qual tarefa chata você vai passar primeiro para o Gemini? Me conta nos comentários do vídeo."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "rGLUJoVqQCk",
+  "dataVideo": "2026-12-24"
  },
  {
   "slug": "prompt-foto-anos-80-caricatura-desenho-nano-banana-3",
@@ -8799,7 +8807,7 @@
   "tituloSeo": "Gemini Notebook para concurso: resumo, quiz e cartões",
   "descricaoSeo": "Suba o edital e a apostila no Gemini Notebook, o antigo NotebookLM, e gere guia de estudos, quiz e cartões de memorização de graça, com a fonte citada.",
   "resumo": "Veja como usar o Gemini Notebook, o antigo NotebookLM, para transformar o edital e a apostila do concurso em guia de estudos, quiz e cartões, tudo em cima do seu material.",
-  "tituloVideo": "Joguei o edital no Gemini Notebook e ele fez resumo, quiz e cartões",
+  "tituloVideo": "O edital virou resumo, quiz e cartões",
   "palavras": [
    "Gemini Notebook para concurso",
    "NotebookLM concurso",
@@ -8993,7 +9001,10 @@
      "[NotebookLM agora é Gemini Notebook (Blog do Google)](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/)"
     ]
    }
-  ]
+  ],
+  "youtubeId": "vq1JztqFeA4",
+  "dataVideo": "2026-12-15",
+  "videoVertical": true
  },
  {
   "slug": "restaurar-foto-antiga-com-ia-gemini-sem-mudar-rosto",
@@ -10588,7 +10599,10 @@
     "titulo": "Fontes oficiais",
     "texto": "Conferi na ajuda do Google: [traduzir documentos no Google Tradutor](https://support.google.com/translate/answer/2534559?hl=pt-BR), [converter PDF em texto no Drive](https://support.google.com/drive/answer/176692?hl=pt-BR) e [traduzir documentos no Google Docs](https://support.google.com/docs/answer/187189?hl=pt-BR)."
    }
-  ]
+  ],
+  "youtubeId": "N99GwhznId0",
+  "tituloVideo": "Como editar e traduzir PDF",
+  "dataVideo": "2020-07-18"
  },
  {
   "slug": "como-compartilhar-google-agenda-com-equipe",
@@ -10708,7 +10722,10 @@
     "titulo": "Fonte oficial",
     "texto": "Conferi na ajuda do Google: [compartilhar o Google Agenda com outras pessoas](https://support.google.com/calendar/answer/37082?hl=pt-BR)."
    }
-  ]
+  ],
+  "youtubeId": "T5vPjGpGSnM",
+  "tituloVideo": "Como Trabalhar Melhor Com Google Agenda (Algumas Configurações",
+  "dataVideo": "2019-04-20"
  },
  {
   "slug": "gemini-notebook-notebooklm-resumo-em-audio",
@@ -10981,7 +10998,11 @@
     "texto": "Conferi na [ajuda do Google sobre a função PROCV](https://support.google.com/docs/answer/3093318?hl=pt-BR)."
    }
   ],
-  "atualizado": "2026-12-12"
+  "atualizado": "2026-12-12",
+  "youtubeId": "IZ5JJo5es0s",
+  "tituloVideo": "Como usar PROCV no Google Sheets #shorts",
+  "dataVideo": "2026-12-13",
+  "videoVertical": true
  },
  {
   "slug": "email-com-dominio-proprio-google-workspace",
@@ -11130,7 +11151,10 @@
    }
   ],
   "tituloSeo": "E-mail com domínio próprio no Gmail: passo a passo",
-  "descricaoSeo": "Crie um e-mail com o nome da sua empresa no Gmail pelo Google Workspace: cadastro, verificação do domínio, criação dos e-mails e registro MX."
+  "descricaoSeo": "Crie um e-mail com o nome da sua empresa no Gmail pelo Google Workspace: cadastro, verificação do domínio, criação dos e-mails e registro MX.",
+  "youtubeId": "BAw56ze49pM",
+  "tituloVideo": "Como Configurar o G-SUÍTE Com Domínio Existente/Verificar o Domínio (TXT e Cname) Criar Registro MX",
+  "dataVideo": "2019-04-16"
  },
  {
   "slug": "como-recuperar-arquivos-excluidos-google-drive",
@@ -11250,7 +11274,10 @@
    }
   ],
   "tituloSeo": "Como recuperar arquivos excluídos do Google Drive",
-  "descricaoSeo": "Recupere arquivos apagados do Google Drive: onde procurar, como restaurar da lixeira, o que fazer depois dos 30 dias e como o administrador restaura."
+  "descricaoSeo": "Recupere arquivos apagados do Google Drive: onde procurar, como restaurar da lixeira, o que fazer depois dos 30 dias e como o administrador restaura.",
+  "youtubeId": "xptAu2ZlUTE",
+  "tituloVideo": "GOOGLE DRIVE Recuperar arquivos excluídos permanentemente . Atualizado",
+  "dataVideo": "2023-10-07"
  },
  {
   "slug": "como-liberar-espaco-google-drive-gmail-sem-perder-nada",
@@ -11376,7 +11403,11 @@
    }
   ],
   "tituloSeo": "Armazenamento do Google cheio? Como liberar espaço",
-  "descricaoSeo": "Os 15 GB grátis acabaram? Veja como liberar espaço no Gmail, no Drive e no Google Fotos sem perder nada, com pesquisas prontas para achar o que ocupa mais."
+  "descricaoSeo": "Os 15 GB grátis acabaram? Veja como liberar espaço no Gmail, no Drive e no Google Fotos sem perder nada, com pesquisas prontas para achar o que ocupa mais.",
+  "youtubeId": "p7dqInictBw",
+  "tituloVideo": "Gmail Sem Espaço? 3 Comandos Secretos para Liberar GBs Sem Apagar Fotos! #shorts",
+  "dataVideo": "2026-12-10",
+  "videoVertical": true
  },
  {
   "slug": "como-criar-assinatura-gmail-com-imagem",
@@ -11513,7 +11544,10 @@
    }
   ],
   "tituloSeo": "Como criar assinatura no Gmail com imagem ou logo",
-  "descricaoSeo": "Crie e edite a assinatura do Gmail no computador, coloque sua foto ou o logo da empresa, use mais de uma assinatura e resolva o erro de assinatura longa."
+  "descricaoSeo": "Crie e edite a assinatura do Gmail no computador, coloque sua foto ou o logo da empresa, use mais de uma assinatura e resolva o erro de assinatura longa.",
+  "youtubeId": "FAKn-N53ocw",
+  "tituloVideo": "Configurar o Rodapé ou assinatura das mensagens no Gmail/ Inserir imagem Direto do PC",
+  "dataVideo": "2019-04-17"
  },
  {
   "slug": "gemini-google-planilhas-controle-de-gastos-sem-formulas",

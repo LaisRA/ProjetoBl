@@ -533,7 +533,8 @@ def artigo(p, anterior, proximo, posts=()):
     vid = (p.get("youtubeId") or "").strip()
     video = ""
     if vid:
-        video = (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{e(vid)}" title="Vídeo: {e(p["titulo"])}" '
+        classe_video = "video vertical" if p.get("videoVertical") else "video"
+        video = (f'<div class="{classe_video}"><iframe src="https://www.youtube-nocookie.com/embed/{e(vid)}" title="Vídeo: {e(p["titulo"])}" '
                  'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>'
                  f'<div class="inscreva"><p>Gostou do vídeo? <b>Inscreva-se no canal @laisranieletech</b> para ver os próximos tutoriais.</p>'
                  f'<a class="btn btn-principal" href="{YOUTUBE}?sub_confirmation=1" rel="noopener">Inscrever-se no canal</a>'
