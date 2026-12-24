@@ -447,6 +447,47 @@ def miniatura_video(vid):
     return f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
 
 
+_CAPITULOS = None
+
+
+def segundos(tempo):
+    """Converte "MM:SS" ou "H:MM:SS" em segundos."""
+    s = 0
+    for parte in tempo.strip().split(":"):
+        s = s * 60 + int(parte)
+    return s
+
+
+def dados_capitulos(vid):
+    """Duração e capítulos (momentos-chave) do vídeo, tirados da descrição no YouTube (capitulos.json)."""
+    global _CAPITULOS
+    if _CAPITULOS is None:
+        arq = RAIZ / "capitulos.json"
+        _CAPITULOS = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
+    info = _CAPITULOS.get(vid)
+    if not info:
+        return {}
+    extra = {}
+    total = segundos(info["duracao"]) if info.get("duracao") else None
+    if total:
+        m, s = divmod(total, 60)
+        h, m = divmod(m, 60)
+        extra["duration"] = "PT" + (f"{h}H" if h else "") + (f"{m}M" if m else "") + f"{s}S"
+    caps = info.get("capitulos") or []
+    clips = []
+    for i, (tempo, nome) in enumerate(caps):
+        ini = segundos(tempo)
+        fim = segundos(caps[i + 1][0]) if i + 1 < len(caps) else total
+        clip = {"@type": "Clip", "name": nome, "startOffset": ini,
+                "url": f"https://www.youtube.com/watch?v={vid}&t={ini}s"}
+        if fim and fim > ini:
+            clip["endOffset"] = fim
+        clips.append(clip)
+    if clips:
+        extra["hasPart"] = clips
+    return extra
+
+
 def texto_puro(t):
     """Tira a marcação **, ` e [rótulo](link) para usar o texto em dados estruturados."""
     t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r"\1", t)
@@ -575,6 +616,7 @@ def artigo(p, anterior, proximo, posts=()):
             "url": f"https://www.youtube.com/watch?v={vid}",
             "inLanguage": "pt-BR",
             "author": {"@id": f"{SITE}/#lais"},
+            **dados_capitulos(vid),
         })
     if faq:
         dados.append({
