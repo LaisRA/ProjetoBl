@@ -1,5 +1,654 @@
 [
  {
+  "slug": "sites-gratis-que-parecem-ilegais-mas-sao-legais",
+  "cat": "IA & Google",
+  "data": "2026-12-28",
+  "min": 6,
+  "titulo": "9 sites grátis que parecem ilegais, mas são legais: aviões ao vivo, Wi-Fi do mundo, rádio de qualquer cidade e mais",
+  "tituloSeo": "9 sites grátis que parecem ilegais, mas são legais",
+  "descricaoSeo": "Sites grátis que parecem proibidos de tão úteis: Radio Garden, Wayback Machine, Photopea, Have I Been Pwned, ADSB.lol, WiGLE, TinEye e mais.",
+  "resumo": "As partes 1 e 2 dos Shorts numa lista só: 9 sites grátis e legais que parecem proibidos. Rádio ao vivo do mundo inteiro, sites que já saíram do ar, editor de fotos no navegador, vazamento de e-mail, aviões ao vivo, mapa de Wi-Fi, busca por foto e rastreadores escondidos.",
+  "palavras": [
+   "sites que parecem ilegais",
+   "sites que parecem proibidos",
+   "sites úteis grátis",
+   "radio garden",
+   "wayback machine",
+   "photopea",
+   "have i been pwned",
+   "tineye",
+   "wigle",
+   "adsb"
+  ],
+  "respostaCurta": "São sites grátis e legais que mostram coisas que parecem secretas: **Radio Garden** (rádio ao vivo de qualquer cidade), **Wayback Machine** (como um site era anos atrás), **Squoosh** e **Photopea** (fotos no navegador), **Have I Been Pwned** (se seu e-mail vazou), **ADSB.lol** (aviões ao vivo), **WiGLE** (mapa de redes Wi-Fi), **TinEye** (onde uma foto aparece) e **Blacklight** (rastreadores de um site).",
+  "faq": [
+   {
+    "pergunta": "Esses sites são legais?",
+    "resposta": "Sim. Todos mostram informação pública ou feita pela comunidade, e são usados por jornalistas e pesquisadores. Use para consultar, nunca para invadir conta ou perseguir alguém."
+   },
+   {
+    "pergunta": "Como saber se meu e-mail vazou?",
+    "resposta": "Digite o e-mail no Have I Been Pwned. Se aparecer em um vazamento, troque a senha daquele serviço e de onde você usava a mesma senha. Digite o endereço certo: já existiram sites falsos imitando ele."
+   },
+   {
+    "pergunta": "Como descobrir se uma foto de perfil é falsa?",
+    "resposta": "Mande a foto no TinEye. Se ela aparece em outros sites com outro nome, desconfie do perfil."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Estes sites parecem proibidos de tão úteis, mas são grátis e legais. Juntei aqui as **partes 1 e 2** dos Shorts. Os números foram vistos nos próprios sites em 22/12 e 24/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Parte 1: 5 sites para o dia a dia"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Radio Garden (radio.garden):** você gira o globo e ouve rádio ao vivo de qualquer cidade do mundo.",
+     "**Wayback Machine (web.archive.org):** mostra como um site era anos atrás, inclusive muitas páginas que já saíram do ar.",
+     "**Squoosh (squoosh.app):** do Google. Diminui o tamanho da foto sem estragar a qualidade, direto no navegador.",
+     "**Photopea (photopea.com):** editor de fotos completo no navegador. Abre até arquivo do Photoshop e tira o fundo da foto.",
+     "**Have I Been Pwned (haveibeenpwned.com):** você coloca seu e-mail e descobre se ele apareceu em algum vazamento de dados. Apareceu? Troque a senha."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Cuidado com sites falsos",
+    "texto": "Já existiram sites imitando o Have I Been Pwned para roubar e-mail. Digite o endereço você mesmo, sem clicar em link de mensagem."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Parte 2: 4 sites que parecem de filme"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**ADSB.lol (adsb.lol):** aviões ao vivo, com dados sem filtro, de receptores da comunidade. Quando eu abri, eram mais de 8.600 aviões no ar.",
+     "**WiGLE (wigle.net):** voluntários já mapearam mais de **2 bilhões de redes Wi-Fi** e mais de 31 milhões de torres de celular.",
+     "**TinEye (tineye.com):** manda uma foto e ele procura onde ela aparece, entre mais de 87 bilhões de imagens. O site diz que não guarda as fotos enviadas. Bom para checar perfil suspeito.",
+     "**Blacklight (themarkup.org/blacklight):** da redação The Markup. Cole o endereço de um site e ele mostra os rastreadores dali, até script que grava o que você digita."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/sites-gratis-que-parecem-ilegais-mas-sao-legais/wigle-estatisticas.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Página de estatísticas do WiGLE com mais de 2,18 bilhões de redes Wi-Fi únicas e gráfico de crescimento",
+    "legenda": "Estatísticas do WiGLE em 24/12/2026: mais de 2,18 bilhões de redes Wi-Fi no banco."
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/sites-gratis-que-parecem-ilegais-mas-sao-legais/tineye.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Página inicial do TinEye com a busca reversa de imagem em 87,3 bilhões de imagens",
+    "legenda": "O TinEye procura a sua foto entre mais de 87 bilhões de imagens."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: o perfil da vaga de emprego"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Júlia, uma pessoa inventada, recebe no LinkedIn uma proposta de vaga de uma \"recrutadora\" com foto de perfil perfeita. Ela salva a foto e manda no TinEye: a mesma imagem aparece num banco de fotos, com outro nome. Ela não manda os documentos e denuncia o perfil."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Coloque seu e-mail no Have I Been Pwned hoje. Se ele vazou, veja também [como saber se alguém entrou na sua conta Google](/artigo/como-saber-se-alguem-entrou-na-sua-conta-google/). Para conferir um link antes de abrir, use os [4 sites para saber se um link é seguro](/artigo/como-saber-se-um-link-e-seguro-antes-de-clicar/)."
+   }
+  ]
+ },
+ {
+  "slug": "truques-de-pesquisa-no-google-e-googles-escondidos",
+  "cat": "IA & Google",
+  "data": "2026-12-28",
+  "min": 7,
+  "titulo": "Pesquisa avançada no Google: 9 truques que quase ninguém usa e 3 Googles escondidos",
+  "tituloSeo": "9 truques de pesquisa no Google e 3 Googles escondidos",
+  "descricaoSeo": "Aspas, sinal de menos, site:, filetype:, after:, filtro Web sem IA, src: no Imagens, Creative Commons e 3 buscadores escondidos do Google.",
+  "resumo": "As partes 1 e 2 dos Shorts de pesquisa no Google num post só: 9 truques oficiais para achar exatamente o que você procura, inclusive o filtro que tira a visão de IA, e 3 buscadores do Google que quase ninguém conhece.",
+  "palavras": [
+   "pesquisa avançada google",
+   "truques de pesquisa no google",
+   "operadores de pesquisa google",
+   "filetype pdf",
+   "after before google",
+   "pesquisar no google sem ia",
+   "filtro web google",
+   "fact check explorer",
+   "google dataset search"
+  ],
+  "respostaCurta": "Use **aspas** para a frase exata, **-palavra** para tirar um termo, **site:** para pesquisar dentro de um site, **filetype:pdf** para só PDF e **after:** ou **before:** com uma data. Para ver só links, sem a visão de IA, clique em **Web** depois de pesquisar.",
+  "faq": [
+   {
+    "pergunta": "Como pesquisar no Google sem a resposta de IA?",
+    "resposta": "Depois de pesquisar, clique na aba Web, ao lado de Imagens e Vídeos. A visão de IA, os vídeos e as imagens somem e ficam só os links."
+   },
+   {
+    "pergunta": "Como pesquisar notícias de uma data no Google?",
+    "resposta": "Escreva after: seguido da data no formato ano-mês-dia, por exemplo reforma tributária after:2026-12-01. Com before: aparecem só páginas de antes da data."
+   },
+   {
+    "pergunta": "Como achar só arquivos PDF no Google?",
+    "resposta": "Escreva o assunto seguido de filetype:pdf, por exemplo apostila de excel filetype:pdf."
+   },
+   {
+    "pergunta": "Como saber se uma notícia é falsa?",
+    "resposta": "Digite o assunto no Fact Check Explorer, do Google. Ele mostra quais agências já checaram e o veredito de cada uma."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Google tem comandos oficiais que deixam a pesquisa muito mais certeira. Juntei as **partes 1 e 2** dos Shorts e, no fim, 3 buscadores do Google que quase ninguém usa. Tudo está na [ajuda oficial do Google](https://support.google.com/websearch/answer/2466433?hl=pt-BR) e foi testado em 22/12 e 24/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Parte 1: 5 comandos básicos"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Aspas:** o Google procura exatamente aquela frase, na mesma ordem.",
+     "**Sinal de menos:** tira dos resultados a palavra que você não quer ver.",
+     "**site:** pesquisa só dentro de um site, por exemplo só nas páginas do governo.",
+     "**filetype:pdf:** mostra só arquivos em PDF. Ótimo para modelos, apostilas e manuais.",
+     "**after: e before:** você escolhe a data e o Google mostra só o que é mais novo, ou só o que é mais antigo."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Exemplos para copiar",
+    "linguagem": "texto",
+    "conteudo": "\"nota fiscal de serviço\" site:gov.br\nmodelo de contrato de prestação de serviço filetype:pdf\nreforma tributária after:2026-12-01\nreceita de bolo -chocolate"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Parte 2: 4 truques que quase ninguém usa"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Filtro Web:** depois de pesquisar, clique em **Web**. Somem a visão de IA, os vídeos e as imagens. Ficam só os links.",
+     "**after: com data exata:** na busca \"reforma tributária after:2026-12-01\", o Google mostrou só resultados de horas antes.",
+     "**src:** no Google Imagens, escreva src: e o endereço de uma foto. Aparecem as páginas que usam aquela imagem. Só funciona no Imagens.",
+     "**Creative Commons:** no Google Imagens, abra **Ferramentas**, **Direitos de uso** e escolha **Licenças Creative Commons**. Aparecem imagens com licença, muitas sem custo, mas que pedem crédito ao autor."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/truques-de-pesquisa-no-google-e-googles-escondidos/filtro-web.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Resultado do Google para reforma tributária after:2026-12-01 com a aba Web selecionada e só links, sem visão de IA",
+    "legenda": "Com a aba Web, ficam só os links. A busca usa after: para mostrar só o que saiu depois de 1/12."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3 Googles escondidos"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Google Trends, Em alta (trends.google.com/trending):** mostra o que o Brasil está pesquisando agora, com o volume e quando começou. Segundo o Google, atualiza em média a cada 10 minutos.",
+     "**Fact Check Explorer (toolbox.google.com/factcheck/explorer):** digite o boato que chegou no WhatsApp, como a taxação do Pix, e veja quem já checou e o veredito. Abre sem login.",
+     "**Google Dataset Search (datasetsearch.research.google.com):** um buscador só de bases de dados. Na busca \"população municípios brasil\", ele achou 80 conjuntos."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/truques-de-pesquisa-no-google-e-googles-escondidos/fact-check-explorer.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Fact Check Explorer do Google com checagens da Aos Fatos e da AFP Checamos marcadas como Falso para taxação do pix",
+    "legenda": "O Fact Check Explorer mostra quem já checou o boato. Aqui, taxação do Pix: Falso."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: o boato no grupo da família"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Roberto, uma pessoa inventada, recebe no grupo da família que o Pix vai ser taxado. Antes de repassar, ele digita \"taxação do pix\" no Fact Check Explorer e acha duas agências que marcaram como falso. Ele responde no grupo com o link da checagem."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na sua próxima pesquisa de trabalho, use **filetype:pdf** ou **site:**. Quer usar o Trends para achar ideias de conteúdo ou de venda? Veja [como usar o Google Trends](/artigo/google-trends-como-usar-descobrir-o-que-as-pessoas-procuram/)."
+   }
+  ]
+ },
+ {
+  "slug": "cursos-gratis-de-ia-e-programacao-anthropic-microsoft-github",
+  "cat": "IA & Google",
+  "data": "2026-12-28",
+  "min": 7,
+  "titulo": "Cursos grátis de IA e programação: Claude Academy, 5 cursos da Microsoft em português e os projetos mais estrelados do GitHub",
+  "tituloSeo": "Cursos grátis de IA: Anthropic, Microsoft e GitHub",
+  "descricaoSeo": "Cursos grátis de IA e programação: Claude Academy da Anthropic, 5 cursos da Microsoft com português e os maiores projetos do GitHub para estudar.",
+  "resumo": "Três Shorts num post só: os cursos grátis da Anthropic, a dona do Claude; os 5 cursos da Microsoft no GitHub com versão em português; e os 4 projetos mais estrelados do GitHub que ensinam de graça.",
+  "palavras": [
+   "curso grátis de ia",
+   "curso de inteligência artificial grátis",
+   "claude academy",
+   "curso grátis anthropic",
+   "microsoft ai for beginners",
+   "generative ai for beginners português",
+   "free programming books",
+   "roadmap.sh",
+   "aprender programação grátis"
+  ],
+  "respostaCurta": "Para IA, comece pelo **AI Fluency** da **Claude Academy** (grátis, 14 aulas, cerca de 4 horas, em inglês) ou pelo **Generative AI for Beginners** da Microsoft (21 aulas, com versão em português). Para programação, o **free-programming-books** tem livros e cursos grátis em português, e o **developer-roadmap** mostra o que estudar em cada carreira.",
+  "faq": [
+   {
+    "pergunta": "Os cursos da Anthropic são em português?",
+    "resposta": "Não. Em 24/12/2026 os cursos da Claude Academy estavam em inglês. Dá para assistir sem login; o login só salva o seu progresso."
+   },
+   {
+    "pergunta": "Como abrir os cursos da Microsoft em português?",
+    "resposta": "Na página de cada curso no GitHub, clique em Portuguese (Brazil) no começo do texto. É uma tradução automática mantida pela Microsoft."
+   },
+   {
+    "pergunta": "Preciso pagar alguma coisa?",
+    "resposta": "Não. Todos os materiais deste post são grátis. As aulas práticas da Microsoft usam Python ou JavaScript."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Tem curso de IA de graça, feito por quem faz as IAs. Juntei aqui três Shorts: a Anthropic, a Microsoft e os maiores projetos do GitHub para estudar. Tudo conferido nas páginas oficiais em 21/12 e 24/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A dona do Claude ensina de graça"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Claude Academy (academy.claude.com):** cursos grátis de Claude e IA, em inglês. O **AI Fluency** tem 14 aulas e cerca de 4 horas. Dá para assistir sem fazer login.",
+     "**Claude Cookbooks (no GitHub):** receitas prontas, em código, de como usar o Claude. Mais de 56 mil estrelas.",
+     "**Skills (no GitHub):** as habilidades que o Claude usa para criar Word, PDF, PowerPoint e Excel, abertas para estudar."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/cursos-gratis-de-ia-e-programacao-anthropic-microsoft-github/ai-fluency.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Página do curso AI Fluency na Claude Academy com Free course, 14 lessons e 4 horas",
+    "legenda": "O curso AI Fluency: grátis, 14 aulas e cerca de 4 horas."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5 cursos da Microsoft, com versão em português"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Generative AI for Beginners:** 21 aulas de IA generativa, do prompt até os agentes. 126 mil estrelas.",
+     "**AI for Beginners:** 12 semanas e 24 aulas para entender IA do zero.",
+     "**AI Agents for Beginners:** 18 aulas para aprender a criar agentes de IA.",
+     "**ML for Beginners:** 26 aulas de machine learning, com 52 quizzes.",
+     "**Web Dev for Beginners:** 24 aulas para criar sites e até jogos no navegador."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Para abrir em português",
+    "texto": "Na página do curso no GitHub, clique em **Portuguese (Brazil)** no começo do texto."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os 4 projetos mais estrelados do GitHub que ensinam"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**build-your-own-x (571 mil estrelas):** tutoriais para recriar do zero tecnologias famosas, como Git, banco de dados e rede neural.",
+     "**public-apis (506 mil):** lista coletiva de APIs grátis para usar nos seus projetos.",
+     "**free-programming-books (404 mil):** livros e cursos grátis de programação, com listas em português do Brasil.",
+     "**developer-roadmap (374 mil):** o mapa do que estudar em cada carreira de tecnologia, passo a passo (também em roadmap.sh)."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por onde começar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Quer usar IA melhor no trabalho:** AI Fluency, da Claude Academy.",
+     "**Quer entender IA do zero, em português:** Generative AI for Beginners.",
+     "**Quer virar programador:** developer-roadmap para o caminho e free-programming-books para o material."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Escolha **um** curso e faça só a primeira aula hoje. Quer começar a usar o Claude? Veja [quanto custa o Claude e como usar](/artigo/claude-ia-gratis-quanto-custa-como-usar/)."
+   }
+  ]
+ },
+ {
+  "slug": "troque-uma-palavra-no-link-do-github-ia-claude-code",
+  "cat": "IA & Google",
+  "data": "2026-12-28",
+  "min": 6,
+  "titulo": "GitHub com IA: troque uma palavra no link (GitMCP, Gitingest, GitHub1s, uithub) e 5 repositórios que turbinam o Claude Code",
+  "tituloSeo": "Troque uma palavra no link do GitHub e use com IA",
+  "descricaoSeo": "4 trocas no link do GitHub para mandar um projeto inteiro para a IA (GitMCP, Gitingest, GitHub1s, uithub) e 5 repositórios de skills para o Claude Code.",
+  "resumo": "Dois Shorts num post: as 4 trocas no link de um projeto do GitHub que transformam o código num texto pronto para a IA, e os 5 repositórios grátis que deixam o Claude Code mais esperto.",
+  "palavras": [
+   "troque uma palavra no link do github",
+   "gitingest",
+   "gitmcp",
+   "github1s",
+   "uithub",
+   "github para ia",
+   "skills claude code",
+   "superpowers claude code",
+   "repositórios claude code"
+  ],
+  "respostaCurta": "No link de um projeto público do GitHub, troque **github.com** por **gitmcp.io** (vira um servidor MCP), troque **hub** por **ingest** (o código vira um texto só para colar na IA), coloque **1s** depois de github (abre num editor igual ao VS Code) ou troque o **g** por **u** (uithub, o projeto em texto).",
+  "faq": [
+   {
+    "pergunta": "Funciona com qualquer projeto do GitHub?",
+    "resposta": "Com projetos públicos. Projeto privado precisa de login e as trocas não devem ser usadas nele."
+   },
+   {
+    "pergunta": "O GitHub1s é oficial do GitHub?",
+    "resposta": "Não. A própria página avisa que não é oficial. Ele só abre o código público para leitura."
+   },
+   {
+    "pergunta": "Como instalar o superpowers no Claude Code?",
+    "resposta": "Pelo marketplace oficial, com o comando /plugin install superpowers@claude-plugins-official, segundo a página do projeto em 22/12/2026."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Dá para mandar um projeto inteiro do GitHub para a IA trocando **uma palavra no link**. Depois, 5 repositórios que deixam o Claude Code mais esperto. Conferido nas páginas dos projetos em 22/12 e 24/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4 trocas no link do GitHub"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O exemplo usa o projeto nanoGPT, do Andrej Karpathy, mas vale para qualquer projeto público."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "O link original e as 4 trocas",
+    "linguagem": "texto",
+    "conteudo": "github.com/karpathy/nanoGPT\n\ngitmcp.io/karpathy/nanoGPT\ngitingest.com/karpathy/nanoGPT\ngithub1s.com/karpathy/nanoGPT\nuithub.com/karpathy/nanoGPT"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**GitMCP:** troque github.com por gitmcp.io. O projeto vira um servidor MCP, para a sua IA de programação entender o código.",
+     "**Gitingest:** troque hub por ingest. O código vira um texto só, pronto para colar no ChatGPT, no Gemini ou no Claude. No nanoGPT, foram 21 arquivos e cerca de 21 mil tokens.",
+     "**GitHub1s:** coloque 1s depois de github. O projeto abre num editor igual ao VS Code, no navegador. Não é oficial do GitHub.",
+     "**uithub:** troque o g por u. Ele entrega o projeto em texto para usar de contexto na IA."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/troque-uma-palavra-no-link-do-github-ia-claude-code/gitingest.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Resultado do Gitingest para karpathy/nanoGPT com resumo de 21 arquivos, estrutura de pastas e o conteúdo dos arquivos em texto",
+    "legenda": "O Gitingest juntou o nanoGPT num texto só, com botões de copiar e baixar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5 repositórios que turbinam o Claude Code"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**superpowers (341 mil estrelas):** em vez de sair fazendo, o Claude pergunta o que você quer, mostra o plano e só depois executa.",
+     "**skills oficiais da Anthropic (210 mil):** inclusive as que o Claude usa para criar Word, PowerPoint, Excel e PDF.",
+     "**awesome-claude-code (60 mil):** lista escolhida a dedo com skills, plugins, hooks e ferramentas.",
+     "**claude-skills (31 mil):** 410 skills prontas de engenharia, marketing, produto, finanças e mais.",
+     "**planning-with-files (28 mil):** salva o plano da tarefa em arquivo, então o Claude retoma de onde parou."
+    ]
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Instale só o que você entende",
+    "texto": "Skill e plugin rodam com as permissões do Claude Code no seu computador. Baixe só da página oficial e leia o que cada um faz antes de instalar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pegue um projeto do GitHub que você nunca entendeu, troque hub por ingest e peça para a IA explicar em 5 linhas o que ele faz. Quer ver o Claude Code em ação? Veja [como fazer desenho animado 3D com IA no Claude Code](/artigo/como-fazer-desenho-animado-3d-com-ia-no-claude-code/)."
+   }
+  ]
+ },
+ {
+  "slug": "qual-a-melhor-ia-hoje-rankings-de-ia",
+  "cat": "IA & Google",
+  "data": "2026-12-28",
+  "min": 5,
+  "titulo": "Qual é a melhor IA hoje? Os 3 rankings que os gringos olham e como escolher a sua",
+  "tituloSeo": "Qual é a melhor IA hoje? 3 rankings para conferir",
+  "descricaoSeo": "LiveBench, OpenRouter e Artificial Analysis: o que cada ranking de IA mede, por que o primeiro lugar muda e como escolher a melhor IA para o seu trabalho.",
+  "resumo": "Lá fora ninguém chuta qual é a melhor IA: o pessoal olha três rankings, e cada um mede uma coisa diferente. O que cada um mostra e como usar para escolher a IA certa para a sua tarefa.",
+  "palavras": [
+   "qual a melhor ia",
+   "melhor inteligência artificial hoje",
+   "ranking de ia",
+   "livebench",
+   "openrouter rankings",
+   "artificial analysis",
+   "comparar ias",
+   "melhor ia 2027"
+  ],
+  "respostaCurta": "Depende do que você quer fazer, e muda toda semana. Confira três rankings: o **LiveBench** dá trabalho de verdade e dá nota, o **OpenRouter** mostra quais IAs são mais usadas (em tokens) e o **Artificial Analysis** compara inteligência, preço e velocidade. Em 24/12/2026, o primeiro lugar não era o mesmo nos três.",
+  "faq": [
+   {
+    "pergunta": "Qual ranking é o melhor?",
+    "resposta": "Nenhum sozinho. O LiveBench mede qualidade em tarefas, o OpenRouter mede uso e o Artificial Analysis junta inteligência, preço e velocidade. Olhe os três."
+   },
+   {
+    "pergunta": "A melhor IA do ranking é a melhor para mim?",
+    "resposta": "Nem sempre. Teste a mesma tarefa sua em duas ou três IAs. A versão grátis também pode ser diferente da que aparece no ranking."
+   },
+   {
+    "pergunta": "Com que frequência muda?",
+    "resposta": "Toda semana pode mudar. Confira a data da atualização no próprio site antes de escolher."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Qual é a melhor IA hoje? A resposta muda conforme o ranking, e muda toda semana. Estes são os 3 que os canais de IA de fora mais olham. Eu conferi os três em 24/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Os 3 rankings"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**LiveBench (livebench.ai):** dá trabalho de verdade para as IAs, como apresentações, relatórios e correção de erros em programas, e dá nota no que elas entregam.",
+     "**OpenRouter Rankings (openrouter.ai/rankings):** mostra quais IAs mais trabalham, contando os tokens usados pelos programas que passam pelo OpenRouter. Na semana até 23/12/2026, o primeiro passou de 120 trilhões de tokens.",
+     "**Artificial Analysis (artificialanalysis.ai):** testes independentes de inteligência, preço e velocidade, com um índice de inteligência."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/qual-a-melhor-ia-hoje-rankings-de-ia/livebench.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Página do LiveBench com a descrição do teste de tarefas reais e a tabela de classificação das IAs",
+    "legenda": "O LiveBench em 24/12/2026, com a atualização de 16/12."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Por que o primeiro lugar muda"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cada ranking mede uma coisa. A IA mais usada no OpenRouter pode ser a mais barata, não a mais inteligente. E a que ganha no LiveBench pode ser cara demais para o seu dia a dia. Em 24/12/2026, o líder do OpenRouter era diferente do líder dos outros dois."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Como escolher a sua"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**Veja a data:** confira quando o ranking foi atualizado.",
+     "**Olhe a categoria:** no LiveBench, dá para ver a nota por tipo de tarefa, como programação ou análise de dados.",
+     "**Teste com a sua tarefa:** mande o mesmo pedido para duas ou três IAs e compare.",
+     "**Pense no preço:** o Artificial Analysis mostra quanto cada uma custa por uso."
+    ]
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido para testar as IAs (copie)",
+    "linguagem": "texto",
+    "conteudo": "Leia o texto abaixo e escreva um resumo de 5 linhas para o diretor, com os 3 números mais importantes e uma recomendação.\n\n[cole aqui o seu texto]"
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mande esse mesmo pedido para duas IAs que você usa e veja qual acertou os números. Para entender os planos do Claude, veja [quanto custa o Claude](/artigo/claude-ia-gratis-quanto-custa-como-usar/); para o Gemini, o [guia para iniciantes](/artigo/como-usar-o-gemini-do-zero-guia-para-iniciantes/)."
+   }
+  ]
+ },
+ {
+  "slug": "ia-que-roda-no-navegador-sem-instalar",
+  "cat": "IA & Google",
+  "data": "2026-12-28",
+  "min": 5,
+  "titulo": "IA que roda no navegador, sem instalar nada: WebLLM Chat, Whisper Web e Transformers.js",
+  "tituloSeo": "IA que roda no navegador, sem instalar nada: 3 opções",
+  "descricaoSeo": "IAs que rodam dentro da aba do navegador, sem mandar sua conversa para servidor: WebLLM Chat, Whisper Web para transcrever áudio e Transformers.js.",
+  "resumo": "Três IAs que rodam dentro da aba do navegador, sem instalar programa e sem mandar sua conversa para servidor: um chat, um transcritor de áudio e a biblioteca que está por trás de muitas delas.",
+  "palavras": [
+   "ia no navegador",
+   "ia sem instalar",
+   "ia offline navegador",
+   "webllm",
+   "whisper web",
+   "transcrever áudio grátis",
+   "transformers.js",
+   "ia privada grátis"
+  ],
+  "respostaCurta": "Abra o **WebLLM Chat** (chat.webllm.ai): ele baixa um modelo de IA e roda tudo dentro do navegador, usando a placa de vídeo. Para transformar áudio em texto, use o **Whisper Web**, no Hugging Face. Nos dois, a conversa e o áudio ficam no seu computador.",
+  "faq": [
+   {
+    "pergunta": "Funciona em qualquer computador?",
+    "resposta": "O WebLLM usa a placa de vídeo pelo WebGPU, que funciona nas versões recentes do Chrome e do Edge. Em computador fraco, fica lento ou não roda."
+   },
+   {
+    "pergunta": "Precisa de internet?",
+    "resposta": "Para abrir o site e baixar o modelo na primeira vez, sim. Depois, o processamento acontece no seu computador."
+   },
+   {
+    "pergunta": "É tão bom quanto o ChatGPT ou o Gemini?",
+    "resposta": "Não. Os modelos que cabem no navegador são pequenos. Servem para tarefas simples e para quando você não quer mandar o texto para fora."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Tem IA que roda dentro da aba do navegador, sem instalar nada e sem mandar sua conversa para servidor nenhum. Olha três que dá para abrir agora. Conferi as páginas em 24/12/2026."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "As 3 IAs"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "**WebLLM Chat (chat.webllm.ai):** um chat de IA que baixa o modelo e roda tudo dentro do navegador, sem servidor, usando a placa de vídeo. O projeto tem 19,5 mil estrelas no GitHub.",
+     "**Whisper Web (no Hugging Face):** você grava ou manda um áudio, e ele vira texto ali mesmo no navegador. Mais de 1.300 curtidas no Hugging Face.",
+     "**Transformers.js (no GitHub):** é a base de muitas dessas IAs de navegador. Roda os modelos direto no navegador. 16,5 mil estrelas. Para quem programa."
+    ]
+   },
+   {
+    "tipo": "imagem",
+    "src": "/assets/posts/ia-que-roda-no-navegador-sem-instalar/webllm-chat.webp",
+    "largura": 1080,
+    "altura": 992,
+    "alt": "Tela do WebLLM Chat com uma nova conversa e o modelo Llama 3.2 1B selecionado",
+    "legenda": "O WebLLM Chat em 24/12/2026, com um modelo pequeno já escolhido."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que esperar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Primeira vez é demorada:** o navegador baixa o modelo, que pode ter centenas de megabytes.",
+     "**Modelo pequeno:** é bom para resumir, reescrever e transcrever. Para tarefa difícil, a IA na nuvem ganha.",
+     "**Privacidade:** o texto e o áudio ficam no seu computador. Bom para reunião interna ou documento que você não quer mandar para fora."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Exemplo: a ata da reunião do condomínio"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Sônia, uma pessoa inventada, é síndica e gravou a reunião do condomínio no celular. Ela abre o Whisper Web, manda o áudio e recebe o texto. Depois, cola o texto no WebLLM Chat e pede uma ata com as decisões. Nada saiu do computador dela. Antes de mandar a ata, ela confere os nomes e os valores, porque a IA pode errar."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Grave só com aviso",
+    "texto": "Antes de gravar uma reunião, avise as pessoas que ela está sendo gravada."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "A sua tarefa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mande um áudio curto para o Whisper Web e veja o texto sair. Quer uma IA instalada no PC, mais forte? Veja os [programas grátis do GitHub com IA offline](/artigo/programas-gratis-github-substituem-apps-pagos/)."
+   }
+  ]
+ },
+ {
   "slug": "openbot-do-zero-instalar-usar-claude-antigravity",
   "cat": "IA & Google",
   "data": "2026-12-28",
