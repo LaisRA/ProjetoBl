@@ -1,5 +1,226 @@
 [
  {
+  "slug": "openbot-do-zero-instalar-usar-claude-antigravity",
+  "cat": "IA & Google",
+  "data": "2026-12-28",
+  "min": 9,
+  "youtubeId": "YtGu_DNmsE0",
+  "dataVideo": "2026-12-23",
+  "titulo": "OpenBot do zero: instalar no Windows e usar com Claude, Gemini e Antigravity (com as permissões certas)",
+  "tituloSeo": "OpenBot do zero: instalar e usar com Claude e Antigravity",
+  "descricaoSeo": "Passo a passo do OpenBot no Windows: instalar, ligar Claude e Gemini, ajustar as permissões, montar uma equipe de 4 agentes e ligar ao Claude Code e Antigravity.",
+  "resumo": "Instalei o OpenBot no Windows, liguei Claude e Gemini, conferi as permissões que já vêm abertas e montei uma equipe de quatro agentes que fez um site de encomendas. No fim, o Claude Code e o Antigravity passaram a pedir tarefas aos agentes. Com os comandos para copiar.",
+  "tituloVideo": "OpenBot do Zero: Instalar e Usar com Claude e Antigravity",
+  "palavras": [
+   "openbot",
+   "openbot tutorial",
+   "openbot windows",
+   "equipe de agentes de ia",
+   "openbot claude code",
+   "openbot antigravity",
+   "mcp claude code",
+   "agentes de ia no computador"
+  ],
+  "respostaCurta": "Para usar o OpenBot: baixe em **openbot.run**, instale no Windows, entre com o código enviado por e-mail e ligue o **Claude** e o **Gemini** (este pede Google AI Pro ou Ultra). Antes de pedir qualquer coisa, abra **Alterar agente > Permissões**: o agente vem em **Acesso total**, com uso do computador ligado. Para o Claude Code e o Antigravity pedirem tarefas aos agentes, ative o **MCP access** e use os comandos deste post.",
+  "faq": [
+   {
+    "pergunta": "O OpenBot é grátis?",
+    "resposta": "Pelo site oficial, o uso pessoal é gratuito, com todos os recursos. O uso comercial pede uma licença separada, então leia antes de usar no seu negócio. Os agentes usam o plano de IA que você já paga."
+   },
+   {
+    "pergunta": "Precisa de qual plano para o Gemini?",
+    "resposta": "O OpenBot pede o Google AI Pro ou o Ultra para o Gemini. Ele instala uma ferramenta própria do Antigravity, separada do Antigravity que você talvez já tenha."
+   },
+   {
+    "pergunta": "Usar a assinatura do Claude no OpenBot é permitido?",
+    "resposta": "A própria documentação do OpenBot avisa que a Anthropic não confirmou ao projeto que entrar com a assinatura por ali é permitido, e que o provedor pode limitar ou fechar a conta. Decida sabendo disso."
+   },
+   {
+    "pergunta": "O site da equipe pode ir para a internet?",
+    "resposta": "O site do teste roda só no computador. Antes de publicar com dados de cliente de verdade, peça a alguém que entende para revisar."
+   },
+   {
+    "pergunta": "Cada tarefa gasta o quê?",
+    "resposta": "A cota do plano que o agente usa. Comece pequeno: um agente, um pedido com dados inventados e as permissões conferidas."
+   }
+  ],
+  "blocos": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Quatro inteligências artificiais montaram um site de encomendas enquanto eu só clicava em Permitir. Uma fez a página, outra guardou os pedidos, e uma só procurava falha. Neste passo a passo eu instalo o **OpenBot** do zero no Windows, ligo o **Claude** e o **Gemini**, mostro uma permissão que já vem aberta e faço o **Claude Code** e o **Antigravity** pedirem tarefas aos agentes."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Sobre o teste",
+    "texto": "Gravei em 22 e 23/12/2026, com o OpenBot 0.95.0 no Windows 10 e dados de exemplo. A Ana e a confeitaria são inventadas. O OpenBot muda quase todo dia, então algum botão pode estar em outro lugar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "O que é o OpenBot"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Sabe quando você abre o Claude numa janela, o Gemini em outra e fica copiando resposta de um lado para o outro? O OpenBot é um aplicativo para o computador em que cada ajudante de IA vira um agente, com nome e conversa própria, usando um plano que você já paga. Pelo [site oficial](https://openbot.run), o uso pessoal é grátis; para usar no seu negócio, a licença pede autorização comercial."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "1. Baixar, instalar e entrar"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": true,
+    "itens": [
+     "Em openbot.run, clique em **Download for Windows**. Ele é para Windows 10 ou mais novo, de 64 bits. Baixe só pelo site oficial ou pelo GitHub do projeto.",
+     "Dê dois cliques no arquivo (uns 270 MB). O instalador abre em português: deixe a pasta sugerida, clique em **Próximo** e espere a barra verde.",
+     "Abra pelo menu **Iniciar**, em Adicionados recentemente.",
+     "Digite o seu e-mail e o código de uso único que chega nele. No meu teste, não achei como pular essa parte.",
+     "Na tela seguinte, **Ajude a melhorar o OpenBot** já vem marcado. Eu desmarquei."
+    ]
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "2. Ligar o Claude"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Escolha o plano que você paga (eu escolhi Claude). O navegador abre um pedido de autorização: leia a lista antes de aceitar, porque ela inclui acessar sessões do Claude Code, enviar arquivos em seu nome e mexer em plugins."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "Aviso da própria documentação",
+    "texto": "O OpenBot avisa que a Anthropic não confirmou ao projeto que entrar com a assinatura por ali é permitido. O provedor pode limitar ou fechar a conta. Decida sabendo disso."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Depois vêm perguntas rápidas sobre a tarefa e o seu nome. Na última tela, ele sugeriu agentes com base nas minhas conversas recentes no Claude Code, ou seja, leu esse histórico. Eu não marquei nenhum."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "3. A permissão escondida"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O agente me cumprimentou dizendo que sempre pergunta antes de alterar, enviar ou pagar. A configuração dizia outra coisa. Clique com o botão direito no agente, **Alterar agente**, e desça até **Permissões**: estava em **Acesso total**, com todos os arquivos e o **Uso do computador** ligado."
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Uso do computador:** desligue se a tarefa não precisa controlar seus programas.",
+     "**Acesso:** o mais limitado é **Espaço de trabalho**.",
+     "**Se der erro de sandbox:** a mensagem diz que o Claude não consegue usar a área fechada neste computador. As saídas são acesso total ou outro provedor. Só aceite acesso total num computador em que você topa que ele leia, altere e apague arquivos sem perguntar."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No primeiro teste, passei quatro gastos inventados (aluguel 800, luz 150, embalagens 90 e internet 100). Ele montou a tabela, somou 1.140 e apontou o aluguel como o maior gasto. Conferi, e bate."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "4. Ligar o Gemini"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Clique na engrenagem no canto de baixo, **Configurações do servidor > Provedores > Gemini**, clique em **Baixar** e depois em **Conectar**, entrando com o Google. O OpenBot instala uma ferramenta própria do Antigravity e pede o plano **Google AI Pro ou Ultra**."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "5. A equipe de quatro agentes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Ana faz bolo, anota encomenda no papel e perde pedido. Um agente sozinho até tenta fazer o site, mas quem confere o serviço dele? Então montei uma equipe em **+ > Novo agente**, todos com o Gemini:"
+   },
+   {
+    "tipo": "lista",
+    "ordenada": false,
+    "itens": [
+     "**Líder:** divide o trabalho e confere.",
+     "**Front:** faz o que o cliente vê.",
+     "**Back:** recebe o pedido e guarda.",
+     "**Segurança:** não constrói nada, só tenta achar furo."
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Escreva em cada um o que ele faz e o que não pode fazer. Coloquei os quatro numa pasta chamada Confeitaria e, em **+ > Novo canal**, na mesma sala. Antes de pedir, troquei a permissão de cada um para **Perguntar antes** e desliguei o uso do computador, porque eles também vieram em Acesso total."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Pedido ao Líder",
+    "linguagem": "prompt",
+    "conteudo": "Monte um site de encomendas para uma confeitaria, com os sabores, um formulário de pedido e uma lista dos pedidos que só a dona veja. Use dados inventados e não publique nada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Do pedido à entrega foram pouco mais de duas horas, porque a equipe para a cada comando e espera o seu Permitir. Leia antes de aceitar."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "6. O que o agente de Segurança achou"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Falha grave, não. Mas achou três ajustes médios: mandando dez senhas erradas ao mesmo tempo, as dez eram testadas, quando o bloqueio deveria parar na quinta; e o arquivo de pedidos podia crescer sem limite. O Líder devolveu o serviço para o Back e o Front, o Segurança conferiu de novo e os nove itens da lista foram aprovados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No teste, pedi Ninho com Morango, 2 kg, a estimativa deu R$ 250, recebi o número do pedido e ele apareceu no topo da Área da Ana como Novo. Lembre: esse site roda só no seu computador."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "7. Claude Code e Antigravity pedindo tarefas aos agentes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MCP é um jeito padrão de um programa de IA usar as ferramentas de outro. No OpenBot ele vem desligado. Em **Configurações do servidor > MCP access > New connection**, crie uma conexão chamada claude, deixe marcados só **enviar tarefas** e **parar tarefas**, e clique em Criar. Repita com o nome antigravity."
+   },
+   {
+    "tipo": "dica",
+    "titulo": "A chave aparece uma vez só",
+    "texto": "Ao criar a conexão, aparece uma chave que não volta a ser mostrada. Não mostre em print. Para cortar o acesso, use o botão **Revogar**."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No **Claude Code**, rode este comando no PowerShell, numa linha só, trocando SEUNOME pelo seu usuário do Windows. Precisa do Node instalado."
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Comando do Claude Code (PowerShell)",
+    "linguagem": "terminal",
+    "conteudo": "claude mcp add openbot-claude --scope user -e OPENBOT_MCP_DIR=\"C:\\Users\\SEUNOME\\AppData\\Roaming\\OpenBot\\mcp\" -- node \"C:\\Users\\SEUNOME\\AppData\\Local\\Programs\\OpenBot\\resources\\cli\\openbot-mcp.mjs\" serve claude"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No **Antigravity**, faça uma cópia do arquivo C:\\Users\\SEUNOME\\.gemini\\config\\mcp_config.json e cole este bloco dentro de mcpServers, sem apagar o que já existe:"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Bloco para o mcp_config.json",
+    "linguagem": "texto",
+    "conteudo": "\"openbot-antigravity\": {\n  \"command\": \"node\",\n  \"args\": [\"C:\\\\Users\\\\SEUNOME\\\\AppData\\\\Local\\\\Programs\\\\OpenBot\\\\resources\\\\cli\\\\openbot-mcp.mjs\", \"serve\", \"antigravity\"],\n  \"env\": {\"OPENBOT_MCP_DIR\": \"C:\\\\Users\\\\SEUNOME\\\\AppData\\\\Roaming\\\\OpenBot\\\\mcp\"}\n}"
+   },
+   {
+    "tipo": "codigo",
+    "titulo": "Teste final (no Claude Code ou no Antigravity, com o OpenBot aberto)",
+    "linguagem": "prompt",
+    "conteudo": "Liste os agentes do OpenBot e peça ao agente Gemini da lojinha para somar 800, 150, 90 e 100."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nos dois, ele listou os agentes e trouxe 1.140. Cada tarefa gasta a cota do plano que o agente usa."
+   },
+   {
+    "tipo": "subtitulo",
+    "texto": "Sua vez"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Comece pequeno: um agente, um pedido com dados inventados e a tela de permissões conferida. E você, daria acesso total a um agente no seu computador, ou só com pergunta antes?"
+   }
+  ]
+ },
+ {
   "slug": "como-saber-se-alguem-entrou-na-sua-conta-google",
   "cat": "IA & Google",
   "data": "2026-12-24",
@@ -989,7 +1210,8 @@
     "tipo": "paragrafo",
     "texto": "E você, que vídeo de empresa faria primeiro: a partir de um documento ou de um modelo pronto?"
    }
-  ]
+  ],
+  "youtubeId": "CoiT1cjloOo"
  },
  {
   "slug": "gemini-helium-x-hydrogen-teste-app-antigravity",
@@ -2528,7 +2750,8 @@
     "tipo": "paragrafo",
     "texto": "Comece pequeno: uma planilha com cinco clientes inventados, peça só o e-mail de cobrança de um deles e compare nome e valor com a planilha antes de copiar. Depois peça o relatório anexando o arquivo, e só então a apresentação. Um passo de cada vez mostra onde o seu escritório mais perde tempo."
    }
-  ]
+  ],
+  "youtubeId": "1KAGzykP30c"
  },
  {
   "slug": "excel-basico-ao-intermediario-com-ia-formulas-do-dia-a-dia",
@@ -3721,7 +3944,8 @@
     "texto": "Que regra da sua casa ou do seu trabalho merecia virar gibi? Conta nos comentários do vídeo, que eu quero testar uma ideia de vocês."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "cSzqC3tbYDo"
  },
  {
   "slug": "criar-musica-com-ia-com-voz-gemini-flow-music",
@@ -4010,7 +4234,8 @@
     "texto": "Para quem você faria uma música assim, e em que ritmo: samba, forró, sertanejo ou pagode? Conta nos comentários do vídeo."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "1aI2o5qEod4"
  },
  {
   "slug": "personagens-de-ia-conversando-voz-google-flow",
@@ -4320,7 +4545,8 @@
     "texto": "Que conversa você faria com dois personagens assim? Conta nos comentários do vídeo, que a mais criativa pode virar o próximo teste."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "CdVKo7vKoSs"
  },
  {
   "slug": "criar-app-com-ia-no-gemini-canvas-sem-programar",
@@ -4585,7 +4811,8 @@
     "texto": "Que tela você desenharia primeiro: agenda de horários, lista de compras ou controle de fiado? Conta nos comentários do vídeo."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "A8e7KM0kinA"
  },
  {
   "slug": "plugins-gemini-como-usar-gratis-passo-a-passo",
@@ -5656,7 +5883,8 @@
     "texto": "Comece com coisas simples, como resumo de e-mail e pesquisa, e só depois passe para tarefas maiores. Qual tarefa chata você vai passar primeiro para o Gemini? Me conta nos comentários do vídeo."
    }
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-16",
+  "youtubeId": "rGLUJoVqQCk"
  },
  {
   "slug": "prompt-foto-anos-80-caricatura-desenho-nano-banana-3",
